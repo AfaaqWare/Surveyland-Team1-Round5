@@ -11,7 +11,7 @@ export default function Title({
   size = "xl",
   variant = "primary",
   center = false,
-  className = "p-0 capitalize font-semibold",
+  className = "p-0 capitalize font-bold",
 }: Props) {
   const sizes = {
     sm: "text-base",

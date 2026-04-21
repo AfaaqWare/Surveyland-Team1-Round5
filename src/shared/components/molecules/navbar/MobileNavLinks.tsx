@@ -1,6 +1,6 @@
-import { ThemeToggle } from "@/components/atoms/ThemeButton";
+import { ThemeToggle } from "@/shared/components/atoms/ThemeButton";
 import NavLink from "../../atoms/navbar/NavLink";
-import Button from "@/components/atoms/Button";
+import Button from "@/shared/components/atoms/Button";
 import { useTranslations } from "next-intl";
 
 interface RouteItem {

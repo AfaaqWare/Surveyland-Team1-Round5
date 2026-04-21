@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import Text from "@/components/atoms/Text";
+import Text from "@/shared/components/atoms/Text";
 
 export default function HowItWorks() {
   const t = useTranslations();

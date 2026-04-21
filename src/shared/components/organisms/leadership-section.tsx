@@ -1,5 +1,5 @@
 import LeadershipCard from "../molecules/leadership-card";
-import { leadershipData } from "@/utils/data";
+import { leadershipData } from "@/shared/utils/data";
 
 export default function LeadershipSection() {
   return (

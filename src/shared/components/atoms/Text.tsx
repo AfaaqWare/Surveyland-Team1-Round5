@@ -1,13 +1,8 @@
 import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
-
-  size?: "sm" | "md" | "lg" | "xl" 
-  variant?:"secondary" | "disabled" ;
-
   size?: "sm" | "md" | "lg" | "xl";
   variant?: "secondary" | "disabled";
-
   center?: boolean;
   className?: string;
 }

@@ -1,5 +1,5 @@
 import { deleteUser } from "../api/deleteUserApi";
-import { useApiMutation } from "@/hooks/useApiMutation";
+import { useApiMutation } from "@/shared/hooks/useApiMutation";
 
 export function useDeleteUser() {
   return useApiMutation(deleteUser, {

@@ -1,5 +1,5 @@
 import { getUser } from "../api/getUserApi";
-import { useApiQuery } from "@/hooks/useApiQuery";
+import { useApiQuery } from "@/shared/hooks/useApiQuery";
 export default function useGetUser(id: number) {
   return useApiQuery({
     queryKey: ["user", id],
