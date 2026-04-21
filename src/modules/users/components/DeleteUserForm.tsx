@@ -1,5 +1,5 @@
 import { useDeleteUser } from "../hooks/useDeleteUser";
-import Button from "@/components/atoms/Button";
+import Button from "@/shared/components/atoms/Button";
 interface Props {
   id: number;
 }

@@ -1,4 +1,4 @@
-import Box from "@/components/molecules/Box";
+import Box from "@/shared/components/molecules/Box";
 import { dataBoxes } from "../utils/data";
 
 export default function SectionBoxes() {

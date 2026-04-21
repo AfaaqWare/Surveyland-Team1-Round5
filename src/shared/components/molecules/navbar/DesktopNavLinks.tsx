@@ -1,4 +1,4 @@
-import NavLink from "@/components/atoms/navbar/NavLink";
+import NavLink from "@/shared/components/atoms/navbar/NavLink";
 import { useTranslations } from "next-intl";
 export interface NavRoute {
   id: number;

@@ -1,5 +1,5 @@
 import Card from "@/components/molecules/Card";
-import { educationRowData } from "@/utils/data";
+import { educationRowData } from "@/shared/utils/data";
 
 export default function EducationSection() {
   return (

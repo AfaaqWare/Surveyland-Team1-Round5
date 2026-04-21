@@ -1,6 +1,6 @@
 import { X } from "lucide-react";
-import NavIconButton from "@/components/atoms/navbar/NavIconButton";
-import Logo from "@/components/atoms/logo";
+import NavIconButton from "@/shared/components/atoms/navbar/NavIconButton";
+import Logo from "@/shared/components/atoms/logo";
 
 export default function MobileNavHeader({ onClose }: { onClose: () => void }) {
   return (

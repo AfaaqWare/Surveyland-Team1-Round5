@@ -3,7 +3,7 @@ import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import AppProviders from "@/providers/AppProviders";
 import { NextIntlClientProvider } from "next-intl";
-import LocalSwitcher from "@/components/atoms/LocalSwitcher";
+import LocalSwitcher from "@/shared/components/atoms/LocalSwitcher";
 import { changeLocaleAction } from "@/i18n/locale";
 
 const inter = Inter({

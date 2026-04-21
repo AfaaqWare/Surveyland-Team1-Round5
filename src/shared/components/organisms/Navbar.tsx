@@ -1,15 +1,15 @@
 "use client";
 import { useEffect, useState } from "react";
 import { ListMinus } from "@/assets/icons/icons";
-import { Routes } from "@/utils/routes";
-import { cn } from "../../lib/cn";
+import { Routes } from "@/shared/utils/routes";
+import { cn } from "../../../lib/cn";
 import NavIconButton from "../atoms/navbar/NavIconButton";
 import DesktopNavLinks from "../molecules/navbar/DesktopNavLinks";
 import MobileNavHeader from "../molecules/navbar/MobileNavHeader";
 import MobileNavLinks from "../molecules/navbar/MobileNavLinks";
 import Button from "../atoms/Button";
 import Logo from "../atoms/logo";
-import { ThemeToggle } from "@/components/atoms/ThemeButton";
+import { ThemeToggle } from "@/shared/components/atoms/ThemeButton";
 import { useTranslations } from "next-intl";
 export default function Navbar() {
   const [open, setOpen] = useState(false);
