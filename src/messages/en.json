@@ -7,5 +7,17 @@
     "pricing": "Pricing",
     "login": "Login",
     "signup": "Sign Up"
+  },
+  "hero":{
+     "title1":"Turn",
+      "title2":"Questions",
+      "title3":"into Clarity and Transform",
+      "title4":"Responses",
+      "title5":"into Valuable Insights",
+      
+      "text":"Effortlessly build surveys that deliver the answers you need to grow, improve, and connect with your audience.",
+      "btn1":"Create Your Survey",
+      "btn2":"See How It Works"
+  
   }
 }
