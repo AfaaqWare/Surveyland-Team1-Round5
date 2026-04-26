@@ -2,7 +2,7 @@ import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
   size?: "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl";
-  variant?: "primary" | "alt";
+variant?: "primary" | "alt" | "dark";
   center?: boolean;
   className?: string;
 }
@@ -24,6 +24,7 @@ export default function Title({
   const variants = {
     primary: "ds-text-primary ",
     alt: "ds-text-alt",
+    dark: "text-[var(--color-text-primary)]"
   };
   return (
     <>
