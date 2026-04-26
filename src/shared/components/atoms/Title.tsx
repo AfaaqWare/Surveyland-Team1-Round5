@@ -3,7 +3,7 @@ interface Props {
   children: React.ReactNode;
   size?: "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl";
 variant?: "primary" | "alt" | "dark";
-  variant?: "primary" | "alt" | "secondary";
+
   center?: boolean;
   className?: string;
 }
