@@ -7,7 +7,7 @@ interface Props {
   /**
    * util classes defined in `/src/app/globals.css` under the
    * `.ds-text-*` utilities.  The default value uses the primary
-   * text colour from the design system.
+   * text color from the design system.
    */
   variant?: "primary" | "secondary" | "disabled";
   className?: string;
