@@ -1,3 +1,4 @@
+import FAQcard from "@/shared/components/molecules/FAQ card/FAQcard";
 import SectionHow from "@/shared/components/organisms/SectionHow";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import TopCard from "@/shared/components/molecules/TopCard";
