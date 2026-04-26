@@ -1,3 +1,4 @@
+import SectionHow from "@/shared/components/organisms/SectionHow";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import TopCard from "@/shared/components/molecules/TopCard";
 import Heading from "@/shared/components/molecules/Heading";
@@ -28,6 +29,7 @@ export default function page() {
       /> */
       }
       home
+      <SectionHow></SectionHow>
     </PublicTemplate>
   );
 }
