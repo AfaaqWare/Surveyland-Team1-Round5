@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
-  size?: "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl";
+  size?: "xs" | "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl";
 variant?: "primary" | "alt" | "dark";
 
   center?: boolean;
@@ -15,6 +15,7 @@ export default function Title({
   className = "p-0 capitalize font-bold",
 }: Props) {
   const sizes = {
+    xs: "text-xs",
     sm: "text-base",
     md: "text-2xl",
     lg: "text-3xl",
