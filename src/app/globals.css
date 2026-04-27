@@ -85,7 +85,7 @@
 
   /* ================= COLORS ================= */
   .ds-text-primary {
-    color: var(--color-primary);
+    color: var(--color-text-primary);
   }
   .ds-text-secondary {
     color: var(--color-text-secondary);
@@ -206,6 +206,8 @@
     /* ================= STATES ================= */
     .ds-hover {
       transition: opacity var(--motion-fast) var(--ease-out);
+            background-color:var(--color-primary-200);
+
     }
     .ds-hover:hover {
       opacity: var(--state-hover-opacity);

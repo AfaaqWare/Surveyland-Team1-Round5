@@ -8,12 +8,12 @@ interface HeadingProps {
 
 export default function Heading({ title, subtitle }: HeadingProps) {
   return (
-    <>
-      <Title variant="secondary" center>
+    <div className="flex flex-col gap-y-4">
+      <Title variant="primary" size ="xl" center>
         {title}
       </Title>
 
-      {subtitle && <Text>{subtitle}</Text>}
-    </>
+      {subtitle && <Text size="lg">{subtitle}</Text>}
+    </div>
   );
 }
