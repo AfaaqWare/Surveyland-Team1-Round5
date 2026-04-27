@@ -4,16 +4,12 @@ import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import TopCard from "@/shared/components/molecules/TopCard";
 import Heading from "@/shared/components/molecules/Heading";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
-import { SmallBox } from "@/shared/components/molecules/SmallBox";
+import TradingAction from "@/shared/components/organisms/TradingAction";
 export default function page() {
   return (
     <PublicTemplate>
 
-    <SmallBox 
-        value="$45,345,654" 
-        label="All Time Trade Value" 
-        className="mt-10"
-      />
+    <TradingAction />
 
 <FAQcard
   titleKey="faq.surveyLandTitle"
