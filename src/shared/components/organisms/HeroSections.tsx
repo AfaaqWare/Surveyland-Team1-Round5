@@ -17,9 +17,9 @@ export default function HeroSections({title,text,btn1,btn2,img}:props) {
   const t=useTranslations()
   return (
     <div className="flex items-center justify-between ">
-        <div className="flex flex-col gap-y-8 w-[640px] h-[402]  justify-center" >
+        <div className="flex flex-col gap-y-8 w-160 h-100  justify-center" >
             <Title >{title}</Title>
-            <Text size="lg" center={false} className="max-w-[456px]">{t(text)}</Text>
+            <Text size="lg" center={false} className="max-w-112">{t(text)}</Text>
             {/* btns */}
             <div className="flex gap-6">
                 <Button size="md">{t(btn1)}</Button>
