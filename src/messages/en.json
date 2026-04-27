@@ -7,7 +7,8 @@
     "pricing": "Pricing",
     "login": "Login",
     "signup": "Sign Up"
-  },   "faq": {
+  },
+  "faq": {
     "surveyLandTitle": "What is SurveyLand ?",
     "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn’t require you to write a single line of code."
   },
@@ -18,5 +19,20 @@
     "description2": "Send your survey via email, social media, or embed it in your website",
     "title3": "Analyze Responses",
     "description3": "Get instant insights with clean charts and downloadable reports"
+  },
+  "TradingAction": {
+    "title": "Trading Action",
+    "smallBox1": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    },
+    "smallBox2": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    },
+    "smallBox3": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    }
   }
 }
