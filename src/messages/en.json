@@ -7,5 +7,23 @@
     "pricing": "Pricing",
     "login": "Login",
     "signup": "Sign Up"
+  },
+  "imgCards": {
+    "card2": {
+      "title": "Brand Awareness Survey",
+      "text": "Measures how familiar people are with your brand"
+    },
+    "card3": {
+      "title": "Product Pricing Survey",
+      "text": "Gathers feedback on pricing acceptability"
+    },
+    "card4": {
+      "title": "Consumer Preferences Survey",
+      "text": "Identifies customer needs and wants"
+    },
+    "card5": {
+      "title": "Competitor Analysis Survey",
+      "text": "Compares your brand to competitors"
+    }
   }
 }
