@@ -19,5 +19,16 @@
       "btn1":"Create Your Survey",
       "btn2":"See How It Works"
   
+  },   "faq": {
+    "surveyLandTitle": "What is SurveyLand ?",
+    "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn’t require you to write a single line of code."
+  },
+  "box": {
+    "title1": "Create Your Survey",
+    "description1": "Choose a template or start from scratch using our easy-to-use builder",
+    "title2": "Share With Your Audience",
+    "description2": "Send your survey via email, social media, or embed it in your website",
+    "title3": "Analyze Responses",
+    "description3": "Get instant insights with clean charts and downloadable reports"
   }
 }
