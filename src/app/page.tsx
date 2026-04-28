@@ -1,3 +1,4 @@
+import HeroSection from "@/shared/components/organisms/HeroSection";
 import HeroSectionYara from "@/modules/landing/components/HeroSectionYara";
 import FAQcard from "@/shared/components/molecules/FAQ card/FAQcard";
 import SectionHow from "@/shared/components/organisms/SectionHow";
@@ -9,6 +10,7 @@ import { SmallBox } from "@/shared/components/molecules/SmallBox";
 export default function page() {
   return (
     <PublicTemplate>
+    <HeroSection/>
 
         <HeroSectionYara/>
     <SmallBox 
