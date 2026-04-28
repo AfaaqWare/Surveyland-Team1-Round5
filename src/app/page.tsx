@@ -1,3 +1,4 @@
+import SectionImgCards from "@/modules/landing/components/SectionImgCards";
 import HeroSection from "@/shared/components/organisms/HeroSection";
 import HeroSectionYara from "@/modules/landing/components/HeroSectionYara";
 import FAQcard from "@/shared/components/molecules/FAQ card/FAQcard";
@@ -11,6 +12,7 @@ import Pricing from "@/modules/landing/components/Pricing";
 export default function page() {
   return (
     <PublicTemplate>
+      <SectionImgCards />
   
   
   <Pricing/>  
