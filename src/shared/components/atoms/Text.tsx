@@ -1,8 +1,8 @@
 import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
-  size?: "sm" | "md" | "lg" | "xl";
-  variant?: "secondary" | "disabled";
+  size?: "xs" | "sm" | "md" | "lg" | "xl";
+variant?: "secondary" | "disabled" | "dark";
   center?: boolean;
   className?: string;
 }
@@ -14,6 +14,7 @@ export default function Title({
   className = "p-0 capitalize font-regular",
 }: Props) {
   const sizes = {
+    xs: "ds-text-xs",
     sm: "ds-text-sm",
     md: "ds-text-base",
     lg: "ds-text-lg",
@@ -22,6 +23,7 @@ export default function Title({
   const variants = {
     secondary: "ds-text-secondary ",
     disabled: "ds-text-disabled",
+    dark: "text-[var(--color-text-primary)]"
   };
   return (
     <>
