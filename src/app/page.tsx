@@ -1,3 +1,5 @@
+import HeroSection from "@/shared/components/organisms/HeroSection";
+import HeroSectionYara from "@/modules/landing/components/HeroSectionYara";
 import FAQcard from "@/shared/components/molecules/FAQ card/FAQcard";
 import SectionHow from "@/shared/components/organisms/SectionHow";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
@@ -19,6 +21,20 @@ export default function page() {
         titleKey="faq.surveyLandTitle"
         descriptionKey="faq.surveyLandDescription"
       />
+    <HeroSection/>
+
+        <HeroSectionYara/>
+    <SmallBox 
+        value="$45,345,654" 
+        label="All Time Trade Value" 
+        className="mt-10"
+      />
+
+<FAQcard
+  titleKey="faq.surveyLandTitle"
+  descriptionKey="faq.surveyLandDescription"
+/>
+  
     </PublicTemplate>
   );
 }

@@ -7,6 +7,23 @@
     "pricing": "Pricing",
     "login": "Login",
     "signup": "Sign Up"
+  },
+  "hero": {
+    "title": "Turn <highlight1>Questions</highlight1> into Clarity and Transform <highlight2>Responses</highlight2> into Valuable Insights",
+    "text": "Effortlessly build surveys that deliver the answers you need to grow, improve, and connect with your audience.",
+    "cta1": "Create Your Survey",
+    "cta2": "See How It Works"
+  "hero":{
+     "title1":"Turn",
+      "title2":"Questions",
+      "title3":"into Clarity and Transform",
+      "title4":"Responses",
+      "title5":"into Valuable Insights",
+      
+      "text":"Effortlessly build surveys that deliver the answers you need to grow, improve, and connect with your audience.",
+      "btn1":"Create Your Survey",
+      "btn2":"See How It Works"
+  
   },   "faq": {
     "surveyLandTitle": "What is SurveyLand ?",
     "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn’t require you to write a single line of code."

@@ -9,13 +9,32 @@ export interface SmallBoxProps {
   className?: string;
 }
 
-export const SmallBox: React.FC<SmallBoxProps> = ({ value, label, className = "" }) => {
+export const SmallBox: React.FC<SmallBoxProps> = ({
+  value,
+  label,
+  className = "",
+}) => {
   return (
-    <div className={cn("inline-flex flex-col items-center justify-center ds-bg ds-rounded-xl ds-shadow-md gap-1 px-[54px] py-[32px]", className)}>
-      <Title size="md" variant="dark" center={false} className="p-0 font-semibold normal-case">
+    <div
+      className={cn(
+        "inline-flex  flex-col items-center justify-center ds-bg ds-rounded-xl ds-shadow-md gap-1 px-[54px] py-[32px]",
+        className,
+      )}
+    >
+      <Title
+        size="md"
+        variant="dark"
+        center={false}
+        className="p-0 font-semibold normal-case"
+      >
         {value}
       </Title>
-      <Text size="sm" variant="dark" center={false} className="p-0 font-bold uppercase tracking-widest">
+      <Text
+        size="sm"
+        variant="dark"
+        center={false}
+        className="p-0 font-bold uppercase tracking-widest"
+      >
         {label}
       </Text>
     </div>

@@ -20,7 +20,7 @@ export default function Title({
     md: "text-2xl",
     lg: "text-3xl",
     xl: "text-4xl",
-    xxl: "text-5xl",
+    xxl: "ds-text-5xl",
     xxxl: "text-6xl",
   };
   const variants = {
