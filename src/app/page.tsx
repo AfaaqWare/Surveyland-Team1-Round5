@@ -1,3 +1,4 @@
+import HeroSectionYara from "@/modules/landing/components/HeroSectionYara";
 import FAQcard from "@/shared/components/molecules/FAQ card/FAQcard";
 import SectionHow from "@/shared/components/organisms/SectionHow";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
@@ -9,6 +10,7 @@ export default function page() {
   return (
     <PublicTemplate>
 
+        <HeroSectionYara/>
     <SmallBox 
         value="$45,345,654" 
         label="All Time Trade Value" 
