@@ -7,6 +7,14 @@ import TopCard from "@/shared/components/molecules/TopCard";
 import Heading from "@/shared/components/molecules/Heading";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import { SmallBox } from "@/shared/components/molecules/SmallBox";
+import Pricing from "@/modules/landing/components/Pricing";
+export default function page() {
+  return (
+    <PublicTemplate>
+  
+  
+  <Pricing/>  
+
 
 export default function page() {
   return (
@@ -34,7 +42,8 @@ export default function page() {
   titleKey="faq.surveyLandTitle"
   descriptionKey="faq.surveyLandDescription"
 />
-  
+
+
     </PublicTemplate>
   );
 }
