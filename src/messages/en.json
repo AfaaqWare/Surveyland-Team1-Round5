@@ -35,5 +35,26 @@
     "description2": "Send your survey via email, social media, or embed it in your website",
     "title3": "Analyze Responses",
     "description3": "Get instant insights with clean charts and downloadable reports"
+  },
+  "footer":{
+    "footerheader":{
+      "description":"Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
+      "inputtitle":"Stay informed by entering your email",
+      "button":"Enter"
+    },
+    "footerbody":{
+      "Home":"Home",
+      "Templates":"Templates",
+      "Pricing":"Pricing",
+      "Integrations":"Integrations",
+      "Help":"Help Center",
+      "Service":"Terms of Service",
+      "Privacy":"Privacy Policy",
+      "Refund":"Refund Policy",
+      "FAQs":"FAQs",
+      "email":"E-mail us at",
+      "follow":"Follow us"
+    },
+    "copyright":"@2025 SurveyLand.All rights reserved"
   }
 }
