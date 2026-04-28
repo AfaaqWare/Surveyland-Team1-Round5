@@ -7,6 +7,7 @@ import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import TopCard from "@/shared/components/molecules/TopCard";
 import Heading from "@/shared/components/molecules/Heading";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
+import TradingAction from "@/shared/components/organisms/TradingAction";
 import { SmallBox } from "@/shared/components/molecules/SmallBox";
 import Pricing from "@/modules/landing/components/Pricing";
 export default function page() {
@@ -33,6 +34,7 @@ export default function page() {
       />
     <HeroSection/>
 
+    <TradingAction />
         <HeroSectionYara/>
     <SmallBox 
         value="$45,345,654" 

@@ -8,6 +8,7 @@
     "login": "Login",
     "signup": "Sign Up"
   },
+  "faq": {
   "imgCards": {
     "card2": {
       "title": "Brand Awareness Survey",
@@ -53,6 +54,23 @@
     "title3": "Analyze Responses",
     "description3": "Get instant insights with clean charts and downloadable reports"
   },
+  "TradingAction": {
+    "titlePart1": "Trading",
+    "titlePart2": "Action",
+    "smallBox1": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    },
+    "smallBox2": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    },
+    "smallBox3": {
+      "value": "$45,345,654",
+      "label": "ALL TIME TRADE VALUE"
+    }
+  }
+}
   "pricing":{
     "title":"A Plan for Every Team's Journey",
     "subtitle":"No hidden fees. Choose the plan that fits your needs",

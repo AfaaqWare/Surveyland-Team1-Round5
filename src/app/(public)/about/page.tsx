@@ -1,5 +1,11 @@
-import React from "react";
+import TradingAction from "@/shared/components/organisms/TradingAction";
+import PublicTemplate from "@/shared/components/template/PublicTemplate";
 
 export default function page() {
-  return <div>page</div>;
+  return (
+    <PublicTemplate>
+      <TradingAction />
+    </PublicTemplate>
+  );
 }
+
