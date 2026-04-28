@@ -35,6 +35,7 @@
     /* Typography */
     --font-sans: "Inter", sans-serif;
     --font-heading: "Poppins", sans-serif;
+    --text-xs:0.75rem;
     --text-sm: 0.875rem;
     --text-base: 1rem;
 
@@ -45,8 +46,8 @@
     --font-semibold: 600;
     --font-bold: 700;
 
-    --text-lg: 1.125rem;
-    --text-xl: 2rem;
+    /* --text-lg: 1.125rem; */
+    /* --text-xl: 2rem; */
     --font-regular: 500;
     --font-semibold: 600 --font-bold: 700;
 
