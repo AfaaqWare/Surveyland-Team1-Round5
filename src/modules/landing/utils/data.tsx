@@ -19,23 +19,23 @@ export const dataBoxes = [
 export const pricingData=[
   {
     id:1,
-    title:"pricing.boxes.box1.title1",
-    text:"pricing.boxes.box1.text1",
-    subtext:"pricing.boxes.box1.subtext1",
-    btn:"pricing.boxes.box1.btn1"
+    title:"homePage.fourthSection.pricing.boxes.box1.title1",
+    text:"homePage.fourthSection.pricing.boxes.box1.text1",
+    subtext:"homePage.fourthSection.pricing.boxes.box1.subtext1",
+    btn:"homePage.fourthSection.pricing.boxes.box1.btn1"
   },
   {
     id:2,
-    title:"pricing.boxes.box2.title2",
-    text:"pricing.boxes.box2.text2",
-    subtext:"pricing.boxes.box2.subtext2",
-    btn:"pricing.boxes.box2.btn2"
+    title:"homePage.fourthSection.pricing.boxes.box2.title2",
+    text:"homePage.fourthSection.pricing.boxes.box2.text2",
+    subtext:"homePage.fourthSection.pricing.boxes.box2.subtext2",
+    btn:"homePage.fourthSection.pricing.boxes.box2.btn2"
   },
   {
     id:3,
-    title:"pricing.boxes.box3.title3",
-    text:"pricing.boxes.box3.text3",
-    subtext:"pricing.boxes.box3.subtext3",
-    btn:"pricing.boxes.box3.btn3"
+    title:"homePage.fourthSection.pricing.boxes.box3.title3",
+    text:"homePage.fourthSection.pricing.boxes.box3.text3",
+    subtext:"homePage.fourthSection.pricing.boxes.box3.subtext3",
+    btn:"homePage.fourthSection.pricing.boxes.box3.btn3"
   }
 ]

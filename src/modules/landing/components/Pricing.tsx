@@ -9,8 +9,8 @@ export default function Pricing() {
   return (
     <div className="flex flex-col justify-center items-center py-28">
         <Heading 
-        title={t("pricing.title")}
-        subtitle={t("pricing.subtitle")}
+        title={t("homePage.fourthSection.pricing.title")}
+        subtitle={t("homePage.fourthSection.pricing.subtitle")}
         />
         
         <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-20 gap-x-16 ">
@@ -21,7 +21,7 @@ export default function Pricing() {
             }
         </div>
 
-        <Button>{t("pricing.mainbtn")}</Button>
+        <Button>{t("homePage.fourthSection.pricing.mainbtn")}</Button>
     </div>
   )
 }
