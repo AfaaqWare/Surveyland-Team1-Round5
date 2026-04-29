@@ -12,20 +12,20 @@ export default function FooterBody() {
       <div className="w-25 h-33.5 flex flex-col gap-2.5 p-2.5">
         {titles.map((item, i) => (
           <Text key={i} size="sm" variant="dark" center={false}>
-            {t(`footer.footerbody.${item}`)}
+            {t(`homePage.footer.footerbody.${item}`)}
           </Text>
         ))}
       </div>
       <div className="w-33 h-41.5 flex flex-col gap-2.5 p-2">
         {services.map((item, i) => (
           <Text key={i} size="sm" variant="dark" center={false}>
-            {t(`footer.footerbody.${item}`)}
+            {t(`homePage.footer.footerbody.${item}`)}
           </Text>
         ))}
       </div>
       <div className="w-44 h-16.5 flex flex-col gap-2.5 p-2.5">
         <Title size="xs" variant="dark" className="p-0 normal-case font-bold">
-          {t("footer.footerbody.email")}
+          {t("homePage.footer.footerbody.email")}
         </Title>
         <Text
           size="sm"
@@ -42,7 +42,7 @@ export default function FooterBody() {
           variant="dark"
           className="p-0 normal-case font-semibold"
         >
-          {t("footer.footerbody.follow")}
+          {t("homePage.footer.footerbody.follow")}
         </Title>
         <div className="w-12 h-3 flex flex-row gap-6">
           <FaXTwitter />
