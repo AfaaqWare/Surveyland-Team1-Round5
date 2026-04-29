@@ -17,7 +17,7 @@ export const SmallBox: React.FC<SmallBoxProps> = ({
   return (
     <div
       className={cn(
-        "inline-flex  flex-col items-center justify-center ds-bg ds-rounded-xl ds-shadow-md gap-1 px-[54px] py-[32px]",
+        "inline-flex  flex-col items-center justify-center ds-bg ds-rounded-xl ds-shadow-md gap-1 px-13.5 py-8",
         className,
       )}
     >

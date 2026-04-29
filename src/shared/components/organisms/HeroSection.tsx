@@ -5,17 +5,15 @@ import TextHighlight from "../atoms/TextHighlight";
 import { HeroContent } from "../molecules/HeroContent";
 
 const HeroSection = () => {
-  const t = useTranslations("hero");
+  const t = useTranslations("homePage.heroSection");
 
   return (
     <div className="flex pt-10   pb-6 mt-20 ds-gap-6xl">
       <HeroContent
-        title={
-          t.rich("title", {
-            highlight1: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
-            highlight2: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
-          })
-        }
+        title={t.rich("title", {
+          highlight1: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
+          highlight2: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
+        })}
         text={t("text")}
         textB1={t("cta1")}
         textB2={t("cta2")}

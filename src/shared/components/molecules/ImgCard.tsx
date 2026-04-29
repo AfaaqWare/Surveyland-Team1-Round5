@@ -25,14 +25,14 @@ export default function ImgCard({
   const t = useTranslations();
 
   return (
-    <div className="w-full h-110 bg-white rounded-xl shadow-md overflow-hidden flex flex-col gap-5 px-4 py-6">
+    <div className="w-full h-110 ds-bg rounded-xl shadow-md overflow-hidden flex flex-col gap-5 px-4 py-6">
       <div className="h-52 w-full shrink-0 rounded-lg overflow-hidden">
         <CardImg src={img} alt={alt} />
       </div>
       <CardLabel label={t(titleKey)} />
       <CardText text={t(textKey)} />
       <Button variant="primary" size="md" onClick={onUseTemplate}>
-        Use Template
+        {t("homePage.thirdSection.imgCards.btn")}
       </Button>
     </div>
   );
