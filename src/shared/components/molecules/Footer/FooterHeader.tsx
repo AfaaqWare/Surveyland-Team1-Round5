@@ -22,7 +22,7 @@ export default function FooterHeader() {
       <div className="w-90 h-10 flex flex-row">
         <Input
           type="email"
-          placeholder={t("footer.footerheader.inputtitle")}
+          placeholder={t("homePage.footer.footerheader.inputtitle")}
           inputSize="xs"
           inputVariant="primary"
           className="w-full h-10 py-2.5 ps-2.5 rounded-s-2 rounded-e-none"
@@ -32,7 +32,7 @@ export default function FooterHeader() {
           size="sm"
           className="w-18 h-10 rounded-s-none rounded-e-lg px-4 py-2.5"
         >
-          {t("footer.footerheader.button")}
+          {t("homePage.footer.footerheader.button")}
         </Button>
       </div>
     </div>
