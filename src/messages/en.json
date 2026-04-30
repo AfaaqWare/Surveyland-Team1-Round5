@@ -37,8 +37,32 @@
       }
     },
     "fourthSection": {
-      "title": "Fourth Section Title",
-      "text": "Fourth section description."
+      "pricing":{
+        "title":"A Plan for Every Team's Journey",
+         "subtitle":"No hidden fees. Choose the plan that fits your needs",
+        "boxes":{
+          "box1":{
+            "title1":"Basic",
+            "text1":"Free forever",
+            "subtext1":"100 responses",
+            "btn1":"Get Started"
+          },
+            "box2":{
+            "title2":"Plus",
+            "text2":"$50 /month",
+            "subtext2":"1,000 responses",
+            "btn2":"Choose Plus"
+          },
+            "box3":{
+            "title3":"Business",
+            "text3":"$83 /month",
+            "subtext3":"10,000 responses",
+            "btn3":"Go Business"
+          }
+        },
+        "mainbtn":"Not sure? See all pricing options"
+      }
+     
     },
     "footer": {
       "footerheader": {
@@ -63,7 +87,12 @@
     }
   },
   "aboutPage": {
-    "heroSection1": {},
+    "heroSection1": {
+      "title": "Simple Smart Surveys",
+      "text": "aCreate surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
+      "btn1": "Exolore",
+      "btn2": "Create"
+    },
     "secondSection": {},
     "heroSection2": {},
     "CardsSection": {},
