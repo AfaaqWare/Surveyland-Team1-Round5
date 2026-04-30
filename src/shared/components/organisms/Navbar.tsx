@@ -54,10 +54,10 @@ export default function Navbar() {
         <div className="hidden lg:flex items-center gap-4">
           <ThemeToggle />
           <Button tag="link" href="/login" size="md" variant="ghost">
-            {t("navbar.login")}
+            {t("homePage.navbar.login")}
           </Button>
           <Button tag="link" href="/signup" size="md" variant="primary">
-            {t("navbar.signup")}
+            {t("homePage.navbar.signup")}
           </Button>
         </div>
         <div className="lg:hidden">
