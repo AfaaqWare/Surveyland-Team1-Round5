@@ -1,19 +1,102 @@
 {
-  "navbar": {
-    "home": "Home",
-    "about us": "About Us",
-    "contact": "Contact",
-    "fqa": "FAQ",
-    "pricing": "Pricing",
-    "login": "Login",
-    "signup": "Sign Up"
+  "homePage": {
+    "navbar": {
+      "home": "Home",
+      "about us": "About Us",
+      "contact": "Contact",
+      "fqa": "FAQ",
+      "pricing": "Pricing",
+      "login": "Login",
+      "signup": "Sign Up"
+    },
+    "heroSection": {
+      "title": "Turn <highlight1>Questions</highlight1> into Clarity and Transform <highlight2>Responses</highlight2> into Valuable Insights",
+      "text": "Effortlessly build surveys that deliver the answers you need to grow, improve, and connect with your audience.",
+      "cta1": "Create Your Survey",
+      "cta2": "See How It Works"
+    },
+    "thirdSection": {
+      "imgCards": {
+        "card2": {
+          "title": "Brand Awareness Survey",
+          "text": "Measures how familiar people are with your brand"
+        },
+        "card3": {
+          "title": "Product Pricing Survey",
+          "text": "Gathers feedback on pricing acceptability"
+        },
+        "card4": {
+          "title": "Consumer Preferences Survey",
+          "text": "Identifies customer needs and wants"
+        },
+        "card5": {
+          "title": "Competitor Analysis Survey",
+          "text": "Compares your brand to competitors"
+        },
+        "btn": " Use Template"
+      }
+    },
+    "fourthSection": {
+      "pricing":{
+        "title":"A Plan for Every Team's Journey",
+         "subtitle":"No hidden fees. Choose the plan that fits your needs",
+        "boxes":{
+          "box1":{
+            "title1":"Basic",
+            "text1":"Free forever",
+            "subtext1":"100 responses",
+            "btn1":"Get Started"
+          },
+            "box2":{
+            "title2":"Plus",
+            "text2":"$50 /month",
+            "subtext2":"1,000 responses",
+            "btn2":"Choose Plus"
+          },
+            "box3":{
+            "title3":"Business",
+            "text3":"$83 /month",
+            "subtext3":"10,000 responses",
+            "btn3":"Go Business"
+          }
+        },
+        "mainbtn":"Not sure? See all pricing options"
+      }
+     
+    },
+    "footer": {
+      "footerheader": {
+        "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
+        "inputtitle": "Stay informed by entering your email",
+        "button": "Enter"
+      },
+      "footerbody": {
+        "Home": "Home",
+        "Templates": "Templates",
+        "Pricing": "Pricing",
+        "Integrations": "Integrations",
+        "Help": "Help Center",
+        "Service": "Terms of Service",
+        "Privacy": "Privacy Policy",
+        "Refund": "Refund Policy",
+        "FAQs": "FAQs",
+        "email": "E-mail us at",
+        "follow": "Follow us"
+      },
+      "copyright": "@2025 SurveyLand.All rights reserved"
+    }
   },
-  "box": {
-    "title1": "Create Your Survey",
-    "description1": "Choose a template or start from scratch using our easy-to-use builder",
-    "title2": "Share With Your Audience",
-    "description2": "Send your survey via email, social media, or embed it in your website",
-    "title3": "Analyze Responses",
-    "description3": "Get instant insights with clean charts and downloadable reports"
+  "aboutPage": {
+    "heroSection1": {
+      "title": "Simple Smart Surveys",
+      "text": "aCreate surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
+      "btn1": "Exolore",
+      "btn2": "Create"
+    },
+    "secondSection": {},
+    "heroSection2": {},
+    "CardsSection": {},
+    "BoxesSection": {},
+    "heroSection3": {}
   }
 }
