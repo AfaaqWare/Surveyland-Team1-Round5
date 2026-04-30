@@ -11,7 +11,7 @@ export default function PublicTemplate({ children }: Props) {
       <Navbar />
       <main className="ds-container">{children}</main>
       {/* <Footer /> */}
-      <FooterSection/>
+      <FooterSection />
     </div>
   );
 }

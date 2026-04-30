@@ -7,7 +7,7 @@ interface Props {
 export default function Line({
   width = "md",
   variant = "secondary",
-  className,
+  className = "mt-10",
 }: Props) {
   const variants = {
     secondary: "ds-text-secondary ",
@@ -15,9 +15,9 @@ export default function Line({
     dark: "text-[var(--color-text-primary)]",
   };
   const widths = {
-    sm: "w-200",
-    md: "w-300",
-    lg: "w-400",
+    sm: "w-full",
+    md: "w-full",
+    lg: "w-full",
     full: "w-full",
   };
   return <hr className={cn(variants[variant], widths[width], className)} />;

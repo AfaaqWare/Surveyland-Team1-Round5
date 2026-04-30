@@ -5,11 +5,11 @@ import FooterHeader from "../molecules/Footer/FooterHeader";
 
 export default function FooterSection() {
   return (
-    <div className="w-360 h-124 flex flex-col items-center gap-10 py-10 px-30 mx-auto">
+    <div className="w-full h-124 flex flex-col items-center gap-10 py-10 px-3 lg:px-30 mx-auto">
       <FooterHeader />
-      <Line/>
+      <Line />
       <FooterBody />
-      <Line/>
+      <Line />
       <CopyRight />
     </div>
   );

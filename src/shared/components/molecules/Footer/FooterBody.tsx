@@ -8,7 +8,7 @@ export default function FooterBody() {
   const services = ["Help", "Service", "Privacy", "Refund", "FAQs"];
 
   return (
-    <div className="w-227 h-41.5 flex flex-row gap-35.5 justify-center items-start">
+    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-10">
       <div className="w-25 h-33.5 flex flex-col gap-2.5 p-2.5">
         {titles.map((item, i) => (
           <Text key={i} size="sm" variant="dark" center={false}>
