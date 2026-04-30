@@ -46,10 +46,10 @@ export default function MobileNavLinks({
           size="md"
           variant="ghost"
         >
-          {t("navbar.login")}
+          {t("homePage.navbar.login")}
         </Button>
         <Button tag="link" href="/signup" size="md" variant="primary">
-          {t("navbar.signup")}
+          {t("homePage.navbar.signup")}
         </Button>
       </div>
     </>
