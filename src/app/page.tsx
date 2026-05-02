@@ -8,6 +8,7 @@ import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import TradingAction from "@/shared/components/organisms/TradingAction";
 import Pricing from "@/modules/landing/components/Pricing";
 import SmallBox from "@/shared/components/molecules/SmallBox";
+import SectionCard4 from "@/modules/landing/components/SectionCard4";
 
 export default function page() {
   return (
@@ -19,6 +20,7 @@ export default function page() {
         className="mt-10"
       />
       <SectionImgCards />
+      <SectionCard4 />
       <Pricing />
     </PublicTemplate>
   );
