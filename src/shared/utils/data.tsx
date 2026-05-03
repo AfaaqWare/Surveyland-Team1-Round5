@@ -24,15 +24,15 @@ export const TradingActionData: TradingActionType[] = [
 
 export const sectionHowData = [
   {
-    title: "box.title1",
-    description: "box.description1",
+    title: "homePage.howSection.title1",
+    description: "homePage.howSection.description1",
   },
   {
-    title: "box.title2",
-    description: "box.description2",
+    title: "homePage.howSection.title2",
+    description: "homePage.howSection.description2",
   },
   {
-    title: "box.title3",
-    description: "box.description3",
+    title: "homePage.howSection.title3",
+    description: "homePage.howSection.description3",
   },
 ];
