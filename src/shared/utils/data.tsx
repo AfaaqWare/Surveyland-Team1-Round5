@@ -21,18 +21,3 @@ export const TradingActionData: TradingActionType[] = [
     labelKey: "TradingAction.smallBox3.label",
   },
 ];
-
-export const sectionHowData = [
-  {
-    title: "homePage.howSection.title1",
-    description: "homePage.howSection.description1",
-  },
-  {
-    title: "homePage.howSection.title2",
-    description: "homePage.howSection.description2",
-  },
-  {
-    title: "homePage.howSection.title3",
-    description: "homePage.howSection.description3",
-  },
-];

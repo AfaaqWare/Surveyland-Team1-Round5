@@ -1,6 +1,6 @@
 import SectionImgCards from "@/modules/landing/components/SectionImgCards";
 import HeroSection from "@/shared/components/organisms/HeroSection";
-import SectionHow from "@/shared/components/organisms/SectionHow";
+import SectionHow from "@/modules/landing/components/SectionHow";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import TopCard from "@/shared/components/molecules/TopCard";
 import Heading from "@/shared/components/molecules/Heading";
@@ -8,6 +8,7 @@ import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import TradingAction from "@/shared/components/organisms/TradingAction";
 import Pricing from "@/modules/landing/components/Pricing";
 import SmallBox from "@/shared/components/molecules/SmallBox";
+import SectionCard4 from "@/modules/landing/components/SectionCard4";
 
 export default function page() {
   return (
@@ -20,6 +21,7 @@ export default function page() {
         className="mt-10"
       />
       <SectionImgCards />
+      <SectionCard4 />
       <Pricing />
     </PublicTemplate>
   );

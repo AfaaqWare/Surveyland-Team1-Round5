@@ -7,9 +7,9 @@ import { useTranslations } from "next-intl";
 export default function FooterHeader() {
   const t = useTranslations();
   return (
-    <div className="w-300 h-18 flex flex-row justify-between items-center">
-      <div className="w-65 h-18 flex flex-col gap-3">
-        <div dir="ltr" className="w-65 h-6 flex">
+    <div className="w-full h-18 flex flex-col lg:flex-row justify-between items-center gap-4">
+      <div className="h-18 flex flex-col gap-3 w-full">
+        <div dir="ltr" className="h-6 flex justify-start">
           <TextHighlight className="ds-text-xl">Survey</TextHighlight>
           <Text size="xl" variant="dark" center={false}>
             Land
@@ -19,7 +19,7 @@ export default function FooterHeader() {
           {t("homePage.footer.footerheader.description")}
         </Text>
       </div>
-      <div className="w-90 h-10 flex flex-row">
+      <div className="w-full md:w-90 h-10 flex flex-row">
         <Input
           type="email"
           placeholder={t("homePage.footer.footerheader.inputtitle")}

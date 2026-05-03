@@ -73,6 +73,31 @@
         "mainbtn": "Not sure? See all pricing options"
       }
     },
+    "fifthSection": {
+      "header": {
+        "title": "4. Event",
+        "titlehighlight": "Feedback",
+        "text": "View all ->"
+      },
+      "Sec4Cards": {
+        "card1": {
+          "title": "Post-Event Satisfaction Survey",
+          "text": "Evaluates overall event experience"
+        },
+        "card2": {
+          "title": "Speaker Feedback Survey",
+          "text": "Gathers opinions on presenters or speakers"
+        },
+        "card3": {
+          "title": "Venue Feedback Survey",
+          "text": "Assesses event location and facilities"
+        },
+        "card4": {
+          "title": "Virtual Event Survey",
+          "text": "Collects feedback on online events"
+        }
+      }
+    },
     "footer": {
       "footerheader": {
         "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
