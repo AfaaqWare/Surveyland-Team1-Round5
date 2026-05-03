@@ -6,25 +6,35 @@ import imgHero from "../../../assets/images/aboutimage.svg";
 import HeroSections from "@/shared/components/organisms/HeroSections";
 import { AboutData } from "@/modules/landing/utils/data";
 import { useTranslations } from "next-intl";
-export default function page() {
+import AboutCards from "@/modules/landing/components/AboutCards";
+import BoxesAboutSection from "@/modules/landing/components/BoxesAboutSection";
+
+export default function Page() {
   const t = useTranslations();
+
   return (
     <PublicTemplate>
-      <HeroSections
-        title={t(AboutData[0].title)}
-        text={t(AboutData[0].text)}
-        btn1={t(AboutData[0].btn1)}
-        btn2={t(AboutData[0].btn2)}
-        img={imgHero}
-      ></HeroSections>
-      <TradingAction />
-      <TradingAction />
+      <>
+        <HeroSections
+          title={t(AboutData[0].title)}
+          text={t(AboutData[0].text)}
+          btn1={t(AboutData[0].btn1 ?? "")}
+          btn2={t(AboutData[0].btn2 ?? "")}
+          img={imgHero}
+        ></HeroSections>
+        <TradingAction />
+        <TradingAction />
 
-      <SmallBox
-        value="$45,345,654"
-        label="All Time Trade Value"
-        className="mt-10"
-      />
+        <SmallBox
+          value="$45,345,654"
+          label="All Time Trade Value"
+          className="mt-10"
+        />
+
+        <TradingAction />
+        <AboutCards />
+        <BoxesAboutSection />
+      </>
     </PublicTemplate>
   );
 }
