@@ -117,7 +117,21 @@
       "btn1": "Exolore",
       "btn2": "Create"
     },
-    "secondSection": {},
+    "secondSection": {
+      "titleSection": "Treading Action",
+      "smallBox1": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      },
+      "smallBox2": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      },
+      "smallBox": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      }
+    },
     "heroSection2": {},
     "CardsSection": {},
     "BoxesSection": {
