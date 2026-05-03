@@ -5,6 +5,7 @@ import { SmallBox } from "@/shared/components/molecules/SmallBox";
 import imgHero from "../../../assets/images/aboutimage.svg";
 import { AboutData } from "@/modules/landing/utils/data";
 import { useTranslations } from "next-intl";
+import AboutCards from "@/modules/landing/components/AboutCards";
 import BoxesAboutSection from "@/modules/landing/components/BoxesAboutSection";
 import HeroSections from "@/shared/components/organisms/HeroSections";
 export default function page() {
@@ -20,6 +21,7 @@ export default function page() {
         img={imgHero}
       ></HeroSections>
       <TradingAction />
+      <AboutCards />  {/* Mohamed Nawsany */}
       <BoxesAboutSection />
     </PublicTemplate>
   );

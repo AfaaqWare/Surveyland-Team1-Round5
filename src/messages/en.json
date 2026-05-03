@@ -143,6 +143,27 @@
       }
     },
     "heroSection2": {},
+    "CardsSection": {
+      "card1": {
+        "title": "Jay Chol",
+        "text": "Chief Executive Officer"
+      },
+      "card2": {
+        "title": "Jak Normin",
+        "text": "Back End Developer"
+      },
+      "card3": {
+        "title": "Jak Normin",
+        "text": "Front End Developer"
+      },
+      "card4": {
+        "title": "Jak Normin",
+        "text": "odoo system developer"
+      },
+    "btn": "Join team"
+
+    },
+    "BoxesSection": {},
     "CardsSection": {},
     "BoxesSection": {
       "heading": {

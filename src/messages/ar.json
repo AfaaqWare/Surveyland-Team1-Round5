@@ -135,6 +135,28 @@
       }
     },
     "heroSection2": {},
+    "CardsSection": {
+  "card1": {
+    "title": "جاي شول",
+    "text": "الرئيس التنفيذي"
+  },
+  "card2": {
+    "title": "جاك نورمين",
+    "text": "مطور الواجهة الخلفية"
+  },
+  "card3": {
+    "title": "جاك نورمين",
+    "text": "مطور الواجهة الأمامية"
+  },
+  "card4": {
+    "title": "جاك نورمين",
+    "text": "مطور نظام أودو"
+  },
+    "btn": "انضم إلى الفريق"
+}
+
+    },
+    "BoxesSection": {},
     "CardsSection": {},
     "BoxesSection": {
       "heading": {
