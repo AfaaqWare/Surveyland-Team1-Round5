@@ -33,6 +33,18 @@
           "title": "Competitor Analysis Survey",
           "text": "Compares your brand to competitors"
         },
+        "card6": {
+  "title": "Course Evaluation Survey",
+  "text": "Assesses course content and delivery"
+},
+"card7": {
+  "title": "Learning Outcomes Survey",
+  "text": "Assesses knowledge or skills gained"
+},
+"card8": {
+  "title": "Student Satisfaction Survey",
+  "text": "Measures overall educational experience"
+},
         "btn": " Use Template"
       }
     },
@@ -64,6 +76,7 @@
       }
      
     },
+    
     "footer": {
       "footerheader": {
         "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
