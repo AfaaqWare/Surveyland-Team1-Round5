@@ -33,12 +33,15 @@ export default function HeroSections({ title, text, btn1, btn2, img }: props) {
           ) : (
             ""
           )}
+        <div className="flex gap-6">
+          <Button size="md">{btn1 ?? ""}</Button>
+          <Button variant="outline1" size="md">
+            {btn2 ?? ""}
+          </Button>
         </div>
       </div>
       {/* img */}
-      <Floating>
-        <Images src={img} alt="hero" width={488} height={482} />
-      </Floating>
+      <Images src={img} alt="hero" width={488} height={482} />
     </div>
   );
 }

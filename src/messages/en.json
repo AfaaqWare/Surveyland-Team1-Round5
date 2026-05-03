@@ -15,6 +15,16 @@
       "cta1": "Create Your Survey",
       "cta2": "See How It Works"
     },
+    "howSection": {
+      "heading": "How It Works",
+      "text": "Get started in just 3 simple steps",
+      "title1": "Create Your Survey",
+      "description1": "Choose a template or start from scratch using our easy-to-use builder",
+      "title2": "Share With Your Audience",
+      "description2": "Send your survey via email, social media, or embed it in your website",
+      "title3": "Analyze Responses",
+      "description3": "Get instant insights with clean charts and downloadable reports"
+    },
     "thirdSection": {
       "imgCards": {
         "card2": {
@@ -117,9 +127,42 @@
       "btn1": "Exolore",
       "btn2": "Create"
     },
-    "secondSection": {},
+    "secondSection": {
+      "titleSection": "Treading Action",
+      "smallBox1": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      },
+      "smallBox2": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      },
+      "smallBox": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      }
+    },
     "heroSection2": {},
-    "CardsSection": {},
+    "CardsSection": {
+      "card1": {
+        "title": "Jay Chol",
+        "text": "Chief Executive Officer"
+      },
+      "card2": {
+        "title": "Jak Normin",
+        "text": "Back End Developer"
+      },
+      "card3": {
+        "title": "Jak Normin",
+        "text": "Front End Developer"
+      },
+      "card4": {
+        "title": "Jak Normin",
+        "text": "odoo system developer"
+      },
+    "btn": "Join team"
+
+    },
     "BoxesSection": {},
     "heroSection3": {
       "heading": "Team Leader",
@@ -131,5 +174,28 @@
   "Treading Action": {
     "titlePart1": "",
     "titlePart2": ""
+    "CardsSection": {},
+    "BoxesSection": {
+      "heading": {
+        "title": "How It",
+        "titlehighlight": "Works",
+        "text": "Get started in just 3 simple steps"
+      },
+      "Boxes": {
+        "box1": {
+          "title": "Create Your Survey",
+          "text": "Choose a template or start from scratch using our easy-to-use builder"
+        },
+        "box2": {
+          "title": "Share With Your Audience",
+          "text": "Send your survey via email, social media, or embed it in your website"
+        },
+        "box3": {
+          "title": "Analyze Responses",
+          "text": "Get instant insights with clean charts and downloadable reports"
+        }
+      }
+    },
+    "heroSection3": {}
   }
 }
