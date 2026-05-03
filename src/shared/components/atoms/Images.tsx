@@ -17,7 +17,7 @@ export default function Images({
   height = 100,
   priority = false,
 }: Props) {
-  const baseClasses = "w-full  flex justify-end items-center";
+  const baseClasses = "w-full  flex justify-center items-center";
   return (
     <div className={cn(baseClasses)}>
       <Image
