@@ -38,4 +38,5 @@ export const imgCardData: ImgCardDataItem[] = [
     titleKey: "homePage.thirdSection.imgCards.card5.title",
     textKey: "homePage.thirdSection.imgCards.card5.text",
   },
+  
 ];
