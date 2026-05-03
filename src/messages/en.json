@@ -75,6 +75,31 @@
         "mainbtn":"Not sure? See all pricing options"
       }
      
+    },"fifthSection":{
+      "header":{
+        "title":"4. Event",
+        "titlehighlight":"Feedback",
+        "text":"View all ->"
+      },
+      "Sec4Cards": {
+        "card1": {
+          "title": "Post-Event Satisfaction Survey",
+          "text": "Evaluates overall event experience"
+        },
+        "card2": {
+          "title": "Speaker Feedback Survey",
+          "text": "Gathers opinions on presenters or speakers"
+        },
+        "card3": {
+          "title": "Venue Feedback Survey",
+          "text": "Assesses event location and facilities"
+        },
+        "card4": {
+          "title": "Virtual Event Survey",
+          "text": "Collects feedback on online events"
+        }
+      }
+
     },
     
     "footer": {
@@ -100,7 +125,12 @@
     }
   },
   "aboutPage": {
-    "heroSection1": {},
+    "heroSection1": {
+      "title": "Simple Smart Surveys",
+      "text": "aCreate surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
+      "btn1": "Exolore",
+      "btn2": "Create"
+    },
     "secondSection": {},
     "heroSection2": {},
     "CardsSection": {},

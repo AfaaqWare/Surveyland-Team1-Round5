@@ -20,6 +20,10 @@ import leadership5 from "./leadership5.png";
 import leadership6 from "./leadership6.png";
 import leadership7 from "./leadership7.png";
 import leadership8 from "./leadership8.png";
+import sec4imgcard1 from "./sec4imgcard1.png";
+import sec4imgcard2 from "./sec4imgcard2.png";
+import sec4imgcard3 from "./sec4imgcard3.png";
+import sec4imgcard4 from "./sec4imgcard4.png";
 
 export {
   hero,
@@ -44,4 +48,9 @@ export {
   leadership6,
   leadership7,
   leadership8,
+  sec4imgcard1,
+  sec4imgcard2,
+  sec4imgcard3,
+  sec4imgcard4,
+
 };

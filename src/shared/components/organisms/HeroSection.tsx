@@ -8,7 +8,7 @@ const HeroSection = () => {
   const t = useTranslations("homePage.heroSection");
 
   return (
-    <div className="flex pt-10   pb-6 mt-20 ds-gap-6xl">
+    <div className="flex pt-10 pb-6 mt-20 ds-gap-6xl">
       <HeroContent
         title={t.rich("title", {
           highlight1: (chunks) => <TextHighlight>{chunks}</TextHighlight>,

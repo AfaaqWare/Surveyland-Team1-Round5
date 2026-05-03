@@ -21,7 +21,7 @@ export default function TradingAction() {
           {t("TradingAction.titlePart1")}{" "}
           <TextHighlight>{t("TradingAction.titlePart2")}</TextHighlight>
         </Title>
-        <div className="flex flex-wrap items-center justify-start gap-6 md:gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {TradingActionData.map((item) => (
             <SmallBox
               key={item.id}

@@ -9,6 +9,7 @@ import TradingAction from "@/shared/components/organisms/TradingAction";
 import Pricing from "@/modules/landing/components/Pricing";
 import SmallBox from "@/shared/components/molecules/SmallBox";
 import SectionImgCardReem from "@/modules/landing/components/SectionImgCardReem";
+import SectionCard4 from "@/modules/landing/components/SectionCard4";
 
 export default function page() {
   return (
@@ -21,6 +22,7 @@ export default function page() {
       />
       <SectionImgCards />
 <SectionImgCardReem/>
+      <SectionCard4 />
       <Pricing />
     </PublicTemplate>
   );

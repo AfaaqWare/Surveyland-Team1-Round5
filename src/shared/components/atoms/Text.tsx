@@ -2,7 +2,7 @@ import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
   size?: "xs" | "sm" | "md" | "lg" | "xl";
-variant?: "secondary" | "disabled" | "dark";
+  variant?: "secondary" | "disabled" | "dark";
   center?: boolean;
   className?: string;
 }
@@ -10,7 +10,7 @@ export default function Title({
   children,
   size = "md",
   variant = "secondary",
-  center = true,
+  center = false,
   className = "p-0 capitalize font-regular",
 }: Props) {
   const sizes = {
@@ -23,7 +23,7 @@ export default function Title({
   const variants = {
     secondary: "ds-text-secondary ",
     disabled: "ds-text-disabled",
-    dark: "text-[var(--color-text-primary)]"
+    dark: "text-[var(--color-text-primary)]",
   };
   return (
     <>
