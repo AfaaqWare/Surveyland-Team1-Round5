@@ -108,7 +108,21 @@
       "btn1": "استكشف",
       "btn2": "إنشاء"
     },
-    "secondSection": {},
+    "secondSection": {
+      "titleSection": "حركة التداول",
+      "smallBox1": {
+        "title": "$45,345,654",
+        "text": "إجمالي قيمة التداول"
+      },
+      "smallBox2": {
+        "title": "$45,345,654",
+        "text": "إجمالي قيمة التداول"
+      },
+      "smallBox": {
+        "title": "$45,345,654",
+        "text": "إجمالي قيمة التداول"
+      }
+    },
     "heroSection2": {},
     "CardsSection": {},
     "BoxesSection": {},

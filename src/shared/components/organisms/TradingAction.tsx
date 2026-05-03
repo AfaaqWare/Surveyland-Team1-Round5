@@ -1,5 +1,4 @@
 "use client";
-
 import SmallBox from "../molecules/SmallBox";
 import { useTranslations } from "next-intl";
 import { TradingActionData } from "@/shared/utils/data";
@@ -18,15 +17,15 @@ export default function TradingAction() {
           center={false}
           className="text-start p-0"
         >
-          {t("TradingAction.titlePart1")}{" "}
-          <TextHighlight>{t("TradingAction.titlePart2")}</TextHighlight>
+          {t("aboutPage.secondSection.titleSection")}{" "}
+          {/* <TextHighlight>{t("TradingAction.titlePart2")}</TextHighlight> */}
         </Title>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {TradingActionData.map((item) => (
             <SmallBox
               key={item.id}
-              value={t(item.valueKey)}
-              label={t(item.labelKey)}
+              value={t(TradingActionData[0].valueKey)}
+              label={t(TradingActionData[0].labelKey)}
             />
           ))}
         </div>
