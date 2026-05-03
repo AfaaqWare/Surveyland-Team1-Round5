@@ -3,12 +3,28 @@ import TradingAction from "@/shared/components/organisms/TradingAction";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import { SmallBox } from "@/shared/components/molecules/SmallBox";
 import imgHero from "../../../assets/images/aboutimage.svg";
+import HeroSections from "@/shared/components/organisms/HeroSections";
 import { AboutData } from "@/modules/landing/utils/data";
 import { useTranslations } from "next-intl";
 export default function page() {
+  const t = useTranslations();
   return (
     <PublicTemplate>
+      <HeroSections
+        title={t(AboutData[0].title)}
+        text={t(AboutData[0].text)}
+        btn1={t(AboutData[0].btn1)}
+        btn2={t(AboutData[0].btn2)}
+        img={imgHero}
+      ></HeroSections>
       <TradingAction />
+      <TradingAction />
+
+      <SmallBox
+        value="$45,345,654"
+        label="All Time Trade Value"
+        className="mt-10"
+      />
     </PublicTemplate>
   );
 }
