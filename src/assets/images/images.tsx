@@ -24,7 +24,7 @@ import sec4imgcard1 from "./sec4imgcard1.png";
 import sec4imgcard2 from "./sec4imgcard2.png";
 import sec4imgcard3 from "./sec4imgcard3.png";
 import sec4imgcard4 from "./sec4imgcard4.png";
-
+import aboutHeroImg from "./about-hero-img.svg";
 export {
   hero,
   about,
@@ -52,5 +52,5 @@ export {
   sec4imgcard2,
   sec4imgcard3,
   sec4imgcard4,
-
+  aboutHeroImg,
 };

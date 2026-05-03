@@ -9,7 +9,7 @@ interface props {
   title: string;
   text: string;
   btn1: string;
-  btn2: string;
+  btn2?: string;
   img: string;
 }
 export default function HeroSections({ title, text, btn1, btn2, img }: props) {

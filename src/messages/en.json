@@ -44,17 +44,17 @@
           "text": "Compares your brand to competitors"
         },
         "card6": {
-  "title": "Course Evaluation Survey",
-  "text": "Assesses course content and delivery"
-},
-"card7": {
-  "title": "Learning Outcomes Survey",
-  "text": "Assesses knowledge or skills gained"
-},
-"card8": {
-  "title": "Student Satisfaction Survey",
-  "text": "Measures overall educational experience"
-},
+          "title": "Course Evaluation Survey",
+          "text": "Assesses course content and delivery"
+        },
+        "card7": {
+          "title": "Learning Outcomes Survey",
+          "text": "Assesses knowledge or skills gained"
+        },
+        "card8": {
+          "title": "Student Satisfaction Survey",
+          "text": "Measures overall educational experience"
+        },
         "btn": " Use Template"
       }
     },
@@ -110,7 +110,7 @@
         }
       }
     },
-    
+
     "footer": {
       "footerheader": {
         "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
@@ -173,11 +173,8 @@
         "title": "Jak Normin",
         "text": "odoo system developer"
       },
-    "btn": "Join team"
-
+      "btn": "Join team"
     },
-    "BoxesSection": {},
-    "CardsSection": {},
     "BoxesSection": {
       "heading": {
         "title": "How It",
@@ -200,5 +197,16 @@
       }
     },
     "heroSection3": {}
+  },
+  "faqsPage": {
+    "box1": {},
+    "box2": {},
+    "box3": {},
+    "box4": {},
+    "box5": {},
+    "box6": {},
+    "box7": {},
+    "box8": {},
+    "box9": {}
   }
 }
