@@ -10,19 +10,24 @@ import Pricing from "@/modules/landing/components/Pricing";
 import SmallBox from "@/shared/components/molecules/SmallBox";
 import SectionImgCardReem from "@/modules/landing/components/SectionImgCardReem";
 import SectionCard4 from "@/modules/landing/components/SectionCard4";
+import SectionCard2 from "@/modules/landing/components/SectionCard1";
+
 
 export default function page() {
   return (
     <PublicTemplate>
       <HeroSection />
       <SectionHow />
+
       <SmallBox
         value="$45,345,654"
         label="All Time Trade Value"
         className="mt-10"
       />
+
       <SectionImgCards />
-<SectionImgCardReem/>
+      <SectionCard2/>
+      <SectionImgCardReem />
       <SectionCard4 />
       <Pricing />
     </PublicTemplate>

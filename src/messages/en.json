@@ -25,6 +25,32 @@
       "title3": "Analyze Responses",
       "description3": "Get instant insights with clean charts and downloadable reports"
     },
+     "secondSection":{
+      "header":{
+        "title":"2. Market",
+        "titlehighlight":"Research",
+        "text":"View all ->"
+      },
+      "sec2Cards":{
+        "card1":{
+          "title":"Brand Awareness Survey",
+          "text":"Measures how familiar people are with your brand"
+        },
+        "card2":{
+          "title":"Product Pricing Survey",
+          "text":"Gathers feedback on pricing acceptability"
+        },
+        "card3":{
+          "title":"Consumer Preferences Survey",
+          "text":"Identifies customer needs and wants"
+        },
+        "card4":{
+          "title":"Competitor Analysis Survey",
+          "text":"Compares your brand to competitors"
+        }
+       
+      }
+    },
     "thirdSection": {
       "imgCards": {
         "card2": {
