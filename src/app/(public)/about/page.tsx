@@ -9,6 +9,7 @@ import { useTranslations } from "next-intl";
 import AboutCards from "@/modules/landing/components/AboutCards";
 import BoxesAboutSection from "@/modules/landing/components/BoxesAboutSection";
 import ThirdHero from "@/modules/landing/components/ThirdHero";
+import OurMissionHeros from "@/modules/landing/components/OurMissionHeros";
 export default function Page() {
   const t = useTranslations();
 
@@ -23,11 +24,7 @@ export default function Page() {
           img={imgHero}
         ></HeroSections>
         <TradingAction />
-        <SmallBox
-          value="$45,345,654"
-          label="All Time Trade Value"
-          className="mt-10"
-        />
+        <OurMissionHeros />
         <AboutCards /> {/* Mohamed Nawsany */}
         <ThirdHero />
         <BoxesAboutSection />
