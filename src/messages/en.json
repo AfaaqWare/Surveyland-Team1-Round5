@@ -15,6 +15,41 @@
       "cta1": "Create Your Survey",
       "cta2": "See How It Works"
     },
+    "howSection": {
+      "heading": "How It Works",
+      "text": "Get started in just 3 simple steps",
+      "title1": "Create Your Survey",
+      "description1": "Choose a template or start from scratch using our easy-to-use builder",
+      "title2": "Share With Your Audience",
+      "description2": "Send your survey via email, social media, or embed it in your website",
+      "title3": "Analyze Responses",
+      "description3": "Get instant insights with clean charts and downloadable reports"
+    },
+    "secondSection": {
+      "header": {
+        "title": "2. Market",
+        "titlehighlight": "Research",
+        "text": "View all ->"
+      },
+      "sec2Cards": {
+        "card1": {
+          "title": "Brand Awareness Survey",
+          "text": "Measures how familiar people are with your brand"
+        },
+        "card2": {
+          "title": "Product Pricing Survey",
+          "text": "Gathers feedback on pricing acceptability"
+        },
+        "card3": {
+          "title": "Consumer Preferences Survey",
+          "text": "Identifies customer needs and wants"
+        },
+        "card4": {
+          "title": "Competitor Analysis Survey",
+          "text": "Compares your brand to competitors"
+        }
+      }
+    },
     "thirdSection": {
       "imgCards": {
         "card2": {
@@ -34,6 +69,19 @@
           "text": "Compares your brand to competitors"
         },
         "btn": "Use Template"
+        "card6": {
+          "title": "Course Evaluation Survey",
+          "text": "Assesses course content and delivery"
+        },
+        "card7": {
+          "title": "Learning Outcomes Survey",
+          "text": "Assesses knowledge or skills gained"
+        },
+        "card8": {
+          "title": "Student Satisfaction Survey",
+          "text": "Measures overall educational experience"
+        },
+        "btn": " Use Template"
       }
     },
     "fourthSection": {
@@ -88,6 +136,7 @@
         }
       }
     },
+
     "footer": {
       "footerheader": {
         "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
@@ -117,24 +166,101 @@
       "btn1": "Explore",
       "btn2": "Create"
     },
-    "secondSection": {},
-    "heroSection2": {},
-    "CardsSection": {
-      "card1": {
-        "title": "Jay Chol",
-        "text": "Chief Executive Officer"
+    "secondSection": {
+      "titleSection": "Treading Action",
+      "smallBox1": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
       },
-      "card2": {
-        "title": "Jak Normin",
-        "text": "Back End Developer"
+      "smallBox2": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
       },
-      "card3": {
-        "title": "Jak Normin",
-        "text": "Front End Developer"
+      "smallBox": {
+        "title": "$45,345,654",
+        "text": "ALL TIME TRADE VALUE"
+      }
+    },
+    "heroSection2": {
+      "title": "Our Mission",
+      "text": "Our mission is to empower individuals and businesses to make informed decisions by providing accurate and comprehensive survey data. We strive to be the leading provider of survey solutions, delivering insights that drive growth and success for our clients.",
+      "btn": "End out Mood"
+    },
+    "LeadershipCard": {
+      "title": "Our leadership",
+      "texthighlight": "team",
+      "box": {
+        "title": "leader",
+        "subtitle": "ship",
+        "text": "View all "
       },
-      "card4": {
-        "title": "Jak Normin",
-        "text": "odoo system developer"
+      "heroSection2": {},
+      "LeadershipCard": {
+        "title": "Our leadership",
+        "texthighlight": "team",
+        "box": {
+          "title": "leader",
+          "subtitle": "ship",
+          "text": "View all "
+        },
+        "cards": {
+          "card1": {
+            "title": "Jay Choi",
+            "text": "Chief Executive Officer"
+          },
+          "card2": {
+            "title": "Aleks Bass",
+            "text": "Chief Product Officer"
+          },
+          "card3": {
+            "title": "Laura Daniels",
+            "text": "Chief People Officer"
+          },
+          "card4": {
+            "title": "jakson bass",
+            "text": "front end development "
+          }
+        }
+      },
+      "CardsSection": {
+        "card1": {
+          "title": "Jay Chol",
+          "text": "Chief Executive Officer"
+        },
+        "card2": {
+          "title": "Jak Normin",
+          "text": "Back End Developer"
+        },
+        "card3": {
+          "title": "Jak Normin",
+          "text": "Front End Developer"
+        },
+        "card4": {
+          "title": "Jak Normin",
+          "text": "odoo system developer"
+        },
+        "btn": "Join team"
+      },
+      "BoxesSection": {
+        "heading": {
+          "title": "How It",
+          "titlehighlight": "Works",
+          "text": "Get started in just 3 simple steps"
+        },
+        "Boxes": {
+          "box1": {
+            "title": "Create Your Survey",
+            "text": "Choose a template or start from scratch using our easy-to-use builder"
+          },
+          "box2": {
+            "title": "Share With Your Audience",
+            "text": "Send your survey via email, social media, or embed it in your website"
+          },
+          "box3": {
+            "title": "Analyze Responses",
+            "text": "Get instant insights with clean charts and downloadable reports"
+          }
+        }
       },
       "btn": "Join team"
     },
@@ -151,5 +277,62 @@
       "surveyLandTitle": "What is SurveyLand?",
       "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn't require you to write a single line of code. Using SurveyLand, you can create and publish forms, integrate them into your site, and receive responses by email."
     }
+      "heroSection3": {}
+    }
+  },
+  "faqsPage": {
+    "box1": {},
+    "box2": {
+      "title": "What can I do with SurveyLand?",
+      "description": "SurveyLand enables you to create online forms, collect responses directly in your email, and create fillable PDF forms. You can put together all types of forms, including:",
+      "forms": [
+        "Registration Forms",
+        "Application Forms",
+        "Contact Forms",
+        "Request Forms",
+        "Order Forms",
+        "Feedback Forms",
+        "Survey Templates",
+        "Signup Forms",
+        "Evaluation Forms",
+        "Event Registration Forms",
+        "Booking Forms",
+        "Petition Forms",
+        "Report Forms",
+        "Reservation Forms",
+        "Employment Forms",
+        "Tracking Forms",
+        "Membership Forms",
+        "Upload Forms",
+        "Quote Forms",
+        "Appointment Forms",
+        "Enrollment Forms",
+        "Volunteer Forms",
+        "Payment Forms",
+        "Wedding Forms",
+        "Calculation Forms",
+        "Content Forms",
+        "Lead Generation Forms",
+        "Consent Forms",
+        "Award Forms",
+        "Subscription Forms",
+        "Recommendation Forms",
+        "Poll Templates",
+        "Donation Forms",
+        "RSVP Forms",
+        "Sponsorship Forms",
+        "Abstract Forms"
+      ]
+    },
+    "box3": {},
+    "box4": {
+      "title": "Do I need coding experience to create a form ?",
+      "text": "Not at all! WithSurveyLand’s drag-and-drop builder, you don’t need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it’s absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
+    },
+    "box5": {},
+    "box6": {},
+    "box7": {},
+    "box8": {},
+    "box9": {}
   }
 }

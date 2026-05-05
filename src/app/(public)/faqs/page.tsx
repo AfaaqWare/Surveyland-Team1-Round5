@@ -1,3 +1,6 @@
+import Fourthfaqsbox from "@/modules/landing/components/Fourthfaqsbox";
+import Secondfaqsbox1 from "@/modules/landing/components/Secondfaqsbox1";
+import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import React from "react";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import FaqCardOne from "@/modules/landing/components/FaqCardOne";
@@ -13,6 +16,11 @@ export default function Page() {
           descriptionKey="faqPage.cardOne.surveyLandDescription" 
         />
       </div>
+    </PublicTemplate>
+  );
+}
+      <Fourthfaqsbox />
+      <Secondfaqsbox1/>
     </PublicTemplate>
   );
 }

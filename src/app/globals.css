@@ -140,8 +140,8 @@
     box-shadow: var(--shadow-lg);
   }
   /* ================= TYPOGRAPHY ================= */
-  .ds-text-xs{
-    font-size:var(--text-xs);
+  .ds-text-xs {
+    font-size: var(--text-xs);
   }
   .ds-text-sm {
     font-size: var(--text-sm);
@@ -159,71 +159,69 @@
   .ds-text-5xl {
     font-size: var(--text-5xl);
   }
-    .ds-font-semibold {
-      font-weight: var(--font-semibold);
-    }
-    .ds-font-regular {
-      font-weight: var(--font-regular);
-    }
-    .ds-font-semibold {
-      font-weight: var(--font-semibold);
-    }
-    .ds-font-bold {
-      font-weight: var(--font-bold);
-    }
-    .ds-font-sans {
-      font-family: var(--font-sans);
-    }
-    .ds-font-heading {
-      font-family: var(--font-heading);
-    }
-    /* ================= SPACING ================= */
-    .ds-p-sm {
-      padding: var(--space-sm);
-    }
+  .ds-font-semibold {
+    font-weight: var(--font-semibold);
+  }
+  .ds-font-regular {
+    font-weight: var(--font-regular);
+  }
+  .ds-font-semibold {
+    font-weight: var(--font-semibold);
+  }
+  .ds-font-bold {
+    font-weight: var(--font-bold);
+  }
+  .ds-font-sans {
+    font-family: var(--font-sans);
+  }
+  .ds-font-heading {
+    font-family: var(--font-heading);
+  }
+  /* ================= SPACING ================= */
+  .ds-p-sm {
+    padding: var(--space-sm);
+  }
 
-    .ds-p-md {
-      padding: var(--space-md);
-    }
+  .ds-p-md {
+    padding: var(--space-md);
+  }
 
-    .ds-p-lg {
-      padding: var(--space-lg);
-    }
+  .ds-p-lg {
+    padding: var(--space-lg);
+  }
 
-    .ds-px-md {
-      padding-inline: var(--space-md);
-    }
-    .ds-s-3xl {
-      padding: var(--space-3xl);
-    }
+  .ds-px-md {
+    padding-inline: var(--space-md);
+  }
+  .ds-s-3xl {
+    padding: var(--space-3xl);
+  }
 
-    .ds-py-lg {
-      padding-block: var(--space-lg);
-    }
-    .ds-py-3xl {
-      padding-block: var(--space-3xl);
-    }
-    .ds-py-5xl {
-      padding-block: var(--space-5xl);
-    }
-    /* ================= STATES ================= */
-    .ds-hover {
-      transition: opacity var(--motion-fast) var(--ease-out);
-            background-color:var(--color-primary-200);
-
-    }
-    .ds-hover:hover {
-      opacity: var(--state-hover-opacity);
-    }
-    .ds-focus {
-      outline: none;
-      box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
-    }
-    .ds-disabled {
-      opacity: var(--opacity-disabled);
-      pointer-events: none;
-    }
-  
+  .ds-py-lg {
+    padding-block: var(--space-lg);
+  }
+  .ds-py-3xl {
+    padding-block: var(--space-3xl);
+  }
+  .ds-py-5xl {
+    padding-block: var(--space-5xl);
+  }
+  /* ================= STATES ================= */
+  .ds-hover {
+    transition: opacity var(--motion-fast) var(--ease-out);
+    background-color: var(--color-primary-200);
+  }
+  .ds-hover:hover {
+    opacity: var(--state-hover-opacity);
+  }
+  .ds-focus {
+    outline: none;
+    box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+  }
+  .ds-disabled {
+    opacity: var(--opacity-disabled);
+    pointer-events: none;
+  }
 
   /* ================= SHADOWS ================= */
   .ds-shadow-sm {
