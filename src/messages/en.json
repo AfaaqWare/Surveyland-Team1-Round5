@@ -68,6 +68,7 @@
           "title": "Competitor Analysis Survey",
           "text": "Compares your brand to competitors"
         },
+        "btn": "Use Template"
         "card6": {
           "title": "Course Evaluation Survey",
           "text": "Assesses course content and delivery"
@@ -161,8 +162,8 @@
   "aboutPage": {
     "heroSection1": {
       "title": "Simple Smart Surveys",
-      "text": "aCreate surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
-      "btn1": "Exolore",
+      "text": "Create surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
+      "btn1": "Explore",
       "btn2": "Create"
     },
     "secondSection": {
@@ -261,6 +262,21 @@
           }
         }
       },
+      "btn": "Join team"
+    },
+    "BoxesSection": {},
+    "heroSection3": {}
+  },
+  "faqPage": {
+    "header": {
+      "titlePrefix": "Frequently Asked ",
+      "titleHighlight": "Questions",
+      "subtitle": "Browse our FAQ to troubleshoot issues, learn best practices, or get step-by-step instructions."
+    },
+    "cardOne": {
+      "surveyLandTitle": "What is SurveyLand?",
+      "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn't require you to write a single line of code. Using SurveyLand, you can create and publish forms, integrate them into your site, and receive responses by email."
+    }
       "heroSection3": {}
     }
   },

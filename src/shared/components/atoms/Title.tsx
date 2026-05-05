@@ -6,6 +6,7 @@ interface Props {
 
   center?: boolean;
   className?: string;
+  style?: React.CSSProperties;
 }
 export default function Title({
   children,
