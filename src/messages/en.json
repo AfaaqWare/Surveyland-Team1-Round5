@@ -68,7 +68,7 @@
           "title": "Competitor Analysis Survey",
           "text": "Compares your brand to competitors"
         },
-        "btn": "Use Template"
+        "btn": "Use Template",
         "card6": {
           "title": "Course Evaluation Survey",
           "text": "Assesses course content and delivery"
@@ -267,7 +267,8 @@
     "BoxesSection": {},
     "heroSection3": {}
   },
-  "faqPage": {
+
+  "faqsPage": {
     "header": {
       "titlePrefix": "Frequently Asked ",
       "titleHighlight": "Questions",
@@ -276,12 +277,7 @@
     "cardOne": {
       "surveyLandTitle": "What is SurveyLand?",
       "surveyLandDescription": "SurveyLand is a powerful online application that allows anyone to quickly create custom online forms. Its intuitive drag-and-drop user interface makes form building incredibly simple, and doesn't require you to write a single line of code. Using SurveyLand, you can create and publish forms, integrate them into your site, and receive responses by email."
-    }
-      "heroSection3": {}
-    }
-  },
-  "faqsPage": {
-    "box1": {},
+    },
     "box2": {
       "title": "What can I do with SurveyLand?",
       "description": "SurveyLand enables you to create online forms, collect responses directly in your email, and create fillable PDF forms. You can put together all types of forms, including:",
