@@ -25,6 +25,32 @@
       "title3": "Analyze Responses",
       "description3": "Get instant insights with clean charts and downloadable reports"
     },
+     "secondSection":{
+      "header":{
+        "title":"2. Market",
+        "titlehighlight":"Research",
+        "text":"View all ->"
+      },
+      "sec2Cards":{
+        "card1":{
+          "title":"Brand Awareness Survey",
+          "text":"Measures how familiar people are with your brand"
+        },
+        "card2":{
+          "title":"Product Pricing Survey",
+          "text":"Gathers feedback on pricing acceptability"
+        },
+        "card3":{
+          "title":"Consumer Preferences Survey",
+          "text":"Identifies customer needs and wants"
+        },
+        "card4":{
+          "title":"Competitor Analysis Survey",
+          "text":"Compares your brand to competitors"
+        }
+       
+      }
+    },
     "thirdSection": {
       "imgCards": {
         "card2": {
@@ -159,6 +185,33 @@
       "title": "Our Mission",
       "text": "Our mission is to empower individuals and businesses to make informed decisions by providing accurate and comprehensive survey data. We strive to be the leading provider of survey solutions, delivering insights that drive growth and success for our clients.",
       "btn": "End out Mood"
+    "heroSection2": {},
+    "LeadershipCard":{
+      "title":"Our leadership",
+      "texthighlight":"team",
+      "box":{
+        "title":"leader",
+        "subtitle":"ship",
+        "text":"View all "
+      },
+      "cards":{
+        "card1":{
+          "title":"Jay Choi",
+          "text":"Chief Executive Officer"
+        },
+        "card2":{
+          "title":"Aleks Bass",
+          "text":"Chief Product Officer"
+        },
+        "card3":{
+          "title":"Laura Daniels",
+          "text":"Chief People Officer"
+        },
+        "card4":{
+          "title":"jakson bass",
+          "text":"front end development "
+        }
+      }
     },
     "CardsSection": {
       "card1": {
@@ -206,7 +259,10 @@
     "box1": {},
     "box2": {},
     "box3": {},
-    "box4": {},
+    "box4": {
+      "title": "Do I need coding experience to create a form ?",
+      "text": "Not at all! WithSurveyLand’s drag-and-drop builder, you don’t need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it’s absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
+    },
     "box5": {},
     "box6": {},
     "box7": {},
