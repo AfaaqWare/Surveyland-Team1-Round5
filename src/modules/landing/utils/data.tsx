@@ -7,6 +7,7 @@ export interface secondSectionDataItem {
   titleKey: string;
   textKey: string;
 }
+import {leadership1,leadership2,leadership3,leadership4} from "@/assets/images/images"
 export const sectionHowData = [
   {
     title: "homePage.howSection.title1",
@@ -110,3 +111,31 @@ export const secondSectionData: secondSectionDataItem[] = [
     textKey: "homePage.secondSection.sec2Cards.card4.text",
   },
 ];
+
+export const leadershipCardData=[
+  {
+    id:1,
+    titleKey:"aboutPage.LeadershipCard.cards.card1.title",
+    textKey:"aboutPage.LeadershipCard.cards.card1.text",
+    img:leadership1
+  },
+    {
+    id:1,
+    titleKey:"aboutPage.LeadershipCard.cards.card2.title",
+    textKey:"aboutPage.LeadershipCard.cards.card2.text",
+    img:leadership2
+  },
+    {
+    id:1,
+    titleKey:"aboutPage.LeadershipCard.cards.card3.title",
+    textKey:"aboutPage.LeadershipCard.cards.card3.text",
+    img:leadership3
+  },
+    {
+    id:1,
+    titleKey:"aboutPage.LeadershipCard.cards.card4.title",
+    textKey:"aboutPage.LeadershipCard.cards.card4.text",
+    img:leadership4
+  },
+
+]

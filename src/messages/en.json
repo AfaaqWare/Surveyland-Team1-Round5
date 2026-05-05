@@ -182,6 +182,33 @@
       }
     },
     "heroSection2": {},
+    "LeadershipCard":{
+      "title":"Our leadership",
+      "texthighlight":"team",
+      "box":{
+        "title":"leader",
+        "subtitle":"ship",
+        "text":"View all "
+      },
+      "cards":{
+        "card1":{
+          "title":"Jay Choi",
+          "text":"Chief Executive Officer"
+        },
+        "card2":{
+          "title":"Aleks Bass",
+          "text":"Chief Product Officer"
+        },
+        "card3":{
+          "title":"Laura Daniels",
+          "text":"Chief People Officer"
+        },
+        "card4":{
+          "title":"jakson bass",
+          "text":"front end development "
+        }
+      }
+    },
     "CardsSection": {
       "card1": {
         "title": "Jay Chol",

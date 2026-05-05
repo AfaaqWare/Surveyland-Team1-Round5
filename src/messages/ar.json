@@ -172,6 +172,33 @@
       }
     },
     "heroSection2": {},
+    "LeadershipCard": {
+    "title": "قيادتنا",
+    "texthighlight": "فريق",
+    "box": {
+      "title": "قيادة",
+      "subtitle": "الفريق",
+      "text": "عرض الكل"
+},
+"cards": {
+  "card1": {
+    "title": "جاي تشوي",
+    "text": "الرئيس التنفيذي"
+  },
+  "card2": {
+    "title": "أليكس باس",
+    "text": "رئيس قسم المنتجات"
+  },
+  "card3": {
+    "title": "لورا دانيلز",
+    "text": "رئيس قسم الموارد البشرية"
+  },
+  "card4": {
+    "title": "جاكسون باس",
+    "text": "مطور واجهات أمامية"
+  }
+}
+},
     "CardsSection": {
       "card1": {
         "title": "جاي شول",
