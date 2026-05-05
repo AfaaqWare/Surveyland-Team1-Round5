@@ -80,6 +80,12 @@ export const AboutData = [
     subtext: "homePage.fourthSection.pricing.boxes.box3.subtext3",
     btn: "homePage.fourthSection.pricing.boxes.box3.btn3",
   },
+  {
+    id: 4,
+    title: "aboutPage.heroSection2.title",
+    text: "aboutPage.heroSection2.text",
+    btn: "aboutPage.heroSection2.btn",
+  },
 ];
 export const secondSectionData: secondSectionDataItem[] = [
   {
