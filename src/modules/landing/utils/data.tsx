@@ -100,3 +100,10 @@ export const leadershipCardData=[
   },
 
 ]
+export const faq2Data=
+  {
+    titleKey:"faqsPage.box2.title",
+    descriptionKey:"faqsPage.box2.description",
+    formsKey:"faqsPage.box2.forms"
+  }
+
