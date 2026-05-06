@@ -1,5 +1,5 @@
 import Fourthfaqsbox from "@/modules/landing/components/Fourthfaqsbox";
-import FifthFaqBox from "@/modules/landing/components/organisms/FifthFaqBox";
+import FifthFaqBox from "@/modules/landing/components/molecules/FifthFaqBox";
 import Secondfaqsbox1 from "@/modules/landing/components/Secondfaqsbox1";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import FaqCardOne from "@/modules/landing/components/FaqCardOne";

@@ -35,7 +35,7 @@
     /* Typography */
     --font-sans: "Inter", sans-serif;
     --font-heading: "Poppins", sans-serif;
-    --text-xs:0.75rem;
+    --text-xs: 0.75rem;
     --text-sm: 0.875rem;
     --text-base: 1rem;
 
@@ -50,7 +50,6 @@
     /* --text-xl: 2rem; */
     --font-regular: 500;
     --font-semibold: 600 --font-bold: 700;
-
 
     /* Line Heights */
     --leading-tight: 1.2;
@@ -118,5 +117,6 @@
     --color-text-primary: var(--color-text-primary-dark);
     --color-text-secondary: var(--color-text-secondary-dark);
     --color-text-disabled: var(--color-text-disabled-dark);
+    --color-text-white: #1e1f24;
   }
 }
