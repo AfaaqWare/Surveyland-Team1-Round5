@@ -1,4 +1,5 @@
 import Fourthfaqsbox from "@/modules/landing/components/Fourthfaqsbox";
+import FifthFaqBox from "@/modules/landing/components/organisms/FifthFaqBox";
 import Secondfaqsbox1 from "@/modules/landing/components/Secondfaqsbox1";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import FaqCardOne from "@/modules/landing/components/FaqCardOne";
@@ -10,12 +11,13 @@ export default function Page() {
       <div className="container mx-auto px-4">
         <FAQHeader />
         <FaqCardOne
-          titleKey="faqPage.cardOne.surveyLandTitle"
-          descriptionKey="faqPage.cardOne.surveyLandDescription"
+          titleKey="faqsPage.cardOne.surveyLandTitle"
+          descriptionKey="faqsPage.cardOne.surveyLandDescription"
         />
         <Secondfaqsbox1 />
 
         <Fourthfaqsbox />
+        <FifthFaqBox />
       </div>
     </PublicTemplate>
   );
