@@ -330,10 +330,33 @@
       "title": "Do I need coding experience to create a form ?",
       "text": "Not at all! WithSurveyLand’s drag-and-drop builder, you don’t need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it’s absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
     },
-    "box5": {},
+    "box5": {
+      "title": "Is SurveyLand free ?",
+      "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
+    },
     "box6": {},
     "box7": {},
     "box8": {},
     "box9": {}
+  },
+  "pricingPage": {
+    "heading": "Plans & Pricing",
+    "text": "Looking for advanced features? Check out our latest plans",
+    "btn1": "Monthly",
+    "btn2": "Yearly",
+    "cardBtn": "Choose plan",
+    "cardtitle": "What’s included",
+    "card1": {
+      "title": "Basic",
+      "description": "Create interactive forms that connect to your workflow",
+      "plan": "/monthly",
+      "feature1": "100 responses",
+      "feature2": "1 user",
+      "feature3": "Unlimited surveyland",
+      "feature4": "Unlimited questions"
+    "box9": {
+      "title":"What can I use SurveyLand for ?",
+      "text":"SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
+    }
   }
 }
