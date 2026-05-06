@@ -320,7 +320,12 @@
         "Abstract Forms"
       ]
     },
-    "box3": {},
+    "box3": {
+      "title": "Is SurveyLand free?",
+      "description": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options,",
+      "linkHref": "/pricing",
+      "linkLabel": "Visit our Pricing page"
+    },
     "box4": {
       "title": "Do I need coding experience to create a form ?",
       "text": "Not at all! WithSurveyLand’s drag-and-drop builder, you don’t need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it’s absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
