@@ -4,6 +4,7 @@ import Secondfaqsbox1 from "@/modules/landing/components/Secondfaqsbox1";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import FaqCardOne from "@/modules/landing/components/FaqCardOne";
 import FAQHeader from "@/modules/landing/components/Header";
+import FaqCard9 from "@/modules/landing/components/FaqCard9";
 
 export default function Page() {
   return (
@@ -18,6 +19,9 @@ export default function Page() {
 
         <Fourthfaqsbox />
         <FifthFaqBox />
+        
+        <FaqCard9/>
+
       </div>
     </PublicTemplate>
   );
