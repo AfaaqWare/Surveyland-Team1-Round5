@@ -6,8 +6,9 @@ import { Check } from "@/assets/icons/icons";
 interface PricingData {
   title: string;
   description: string;
-  price: number;
   plan: string;
+  yearlyPlan: string;
+  monthlyPlan: string;
   feature1: string;
   feature2: string;
   feature3: string;
@@ -27,19 +28,33 @@ export default function PricingCard({
   const t = useTranslations();
   return (
     <div
-      className={`font-inter rounded-2xl p-10 flex flex-col gap-6 ${isActive ? "ds-bg-primary text-white -mt-12" : "ds-text-primary ds-bg"}`}
-    >
-      <h3 className="font-poppins font-medium text-3xl leading-none tracking-normal ">
+      className={`
+    font-inter rounded-2xl 
+    p-6 sm:p-8 lg:p-10 
+    flex flex-col gap-6 
+    transition-all duration-300
+    ${
+      isActive
+        ? "ds-bg-primary text-white lg:-mt-12 scale-105"
+        : "ds-text-primary ds-bg"
+    }
+  `}>
+      <h3 className="font-poppins font-medium text-xl sm:text-2xl lg:text-3xl">
         {t(data.title)}
       </h3>
-      <p className="font-normal text-base leading-7 tracking-normal">
+      <p
+        className={`font-normal leading-7 tracking-normal ${
+          isActive ? "text-white" : "ds-text-secondary"
+        }`}>
         {t(data.description)}
       </p>
       <p>
-        <span className="font-bold text-5xl leading-tight tracking-normal">
-          ${isMonthly ? data.price : data.price * 0.9}
+        <span className="font-bold text-3xl sm:text-4xl lg:text-5xl">
+          {" "}
+          ${isMonthly ? t(data.monthlyPlan) : t(data.yearlyPlan)}
         </span>{" "}
-        <span className="font-medium text-lg leading-tight tracking-normal">
+        <span
+          className={`font-medium text-lg leading-tight tracking-normal ${isActive ? "text-white" : "ds-text-secondary"}`}>
           {t(data.plan)}
         </span>
       </p>
@@ -49,11 +64,9 @@ export default function PricingCard({
       <ul className="flex flex-col gap-4">
         <li
           key={1}
-          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal"
-        >
+          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal">
           <span
-            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}
-          >
+            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}>
             <Check
               size={12}
               className={`${isActive ? "text-black" : "text-white"}`}
@@ -63,11 +76,9 @@ export default function PricingCard({
         </li>
         <li
           key={2}
-          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal"
-        >
+          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal">
           <span
-            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}
-          >
+            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}>
             <Check
               size={12}
               className={`${isActive ? "text-black" : "text-white"}`}
@@ -77,11 +88,9 @@ export default function PricingCard({
         </li>
         <li
           key={3}
-          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal"
-        >
+          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal">
           <span
-            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}
-          >
+            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}>
             <Check
               size={12}
               className={`${isActive ? "text-black" : "text-white"}`}
@@ -91,11 +100,9 @@ export default function PricingCard({
         </li>
         <li
           key={4}
-          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal"
-        >
+          className="flex gap-2 items-center font-normal text-base leading-tight tracking-normal">
           <span
-            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}
-          >
+            className={`flex items-center justify-center rounded-full w-6 h-6 ${isActive ? "bg-white" : "ds-bg-primary"}`}>
             <Check
               size={12}
               className={`${isActive ? "text-black" : "text-white"}`}
@@ -106,8 +113,8 @@ export default function PricingCard({
       </ul>
       <Button
         isRounded={true}
-        className={` ${!isActive ? "ds-bg-primary ds-text-white" : "ds-text-secondary ds-bg"}`}
-      >
+        size="xl"
+        className={`mt-3 text-md font-bold ${!isActive ? "ds-bg-primary ds-text-white" : "ds-text-secondary ds-bg"}`}>
         {t("pricingPage.cardBtn")}
       </Button>
     </div>
