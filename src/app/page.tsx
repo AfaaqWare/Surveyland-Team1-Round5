@@ -12,7 +12,6 @@ import SectionImgCardReem from "@/modules/landing/components/SectionImgCardReem"
 import SectionCard4 from "@/modules/landing/components/SectionCard4";
 import SectionCard2 from "@/modules/landing/components/SectionCard1";
 
-
 export default function page() {
   return (
     <PublicTemplate>
@@ -26,7 +25,7 @@ export default function page() {
       />
 
       <SectionImgCards />
-      <SectionCard2/>
+      <SectionCard2 />
       <SectionImgCardReem />
       <SectionCard4 />
       <Pricing />

@@ -194,15 +194,7 @@
         "subtitle": "ship",
         "text": "View all "
       },
-      "heroSection2": {},
-      "LeadershipCard": {
-        "title": "Our leadership",
-        "texthighlight": "team",
-        "box": {
-          "title": "leader",
-          "subtitle": "ship",
-          "text": "View all "
-        },
+   
         "cards": {
           "card1": {
             "title": "Jay Choi",
@@ -264,10 +256,6 @@
       },
       "btn": "Join team"
     },
-    "BoxesSection": {},
-    "heroSection3": {}
-  },
-
   "faqsPage": {
     "header": {
       "titlePrefix": "Frequently Asked ",
@@ -353,10 +341,11 @@
       "feature1": "100 responses",
       "feature2": "1 user",
       "feature3": "Unlimited surveyland",
-      "feature4": "Unlimited questions"
+      "feature4": "Unlimited questions",
     "box9": {
       "title":"What can I use SurveyLand for ?",
       "text":"SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
     }
   }
+}
 }

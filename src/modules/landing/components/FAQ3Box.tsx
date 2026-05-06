@@ -1,5 +1,4 @@
-import FAQcardWithLink from "@/shared/components/molecules/FAQ card/FAQcardWithLink";
-
+import FAQcardWithLink from "@/shared/components/molecules/FAQcard/FAQcardWithLink";
 export default function FAQ3Box() {
   return (
     <FAQcardWithLink

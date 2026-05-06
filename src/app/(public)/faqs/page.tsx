@@ -12,17 +12,13 @@ export default function Page() {
     <PublicTemplate>
       <div className="container mx-auto px-4">
         <FAQHeader />
-        <FaqCardOne
-          titleKey="faqsPage.cardOne.surveyLandTitle"
-          descriptionKey="faqsPage.cardOne.surveyLandDescription"
-        />
+        <FaqCardOne />
         <Secondfaqsbox1 />
         <FAQ3Box />
         <Fourthfaqsbox />
         <FifthFaqBox />
-        
-        <FaqCard9/>
 
+        <FaqCard9 />
       </div>
     </PublicTemplate>
   );

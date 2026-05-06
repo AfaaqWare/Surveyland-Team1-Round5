@@ -13,8 +13,7 @@ export default function FAQcard({ titleKey, descriptionKey }: FAQcardProps) {
   return (
     <div
       className="
-   
-  border-2 border-cyan-500 
+   w-full
   rounded-2xl 
    ds-bg
   text-surface-900 dark:text-surface-0 

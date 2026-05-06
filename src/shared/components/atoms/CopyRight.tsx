@@ -3,8 +3,10 @@ import { useTranslations } from "next-intl";
 export default function CopyRight() {
   const t = useTranslations();
   return (
-    <Text size="xs" variant="dark">
-      {t("homePage.footer.copyright")}
-    </Text>
+    <div>
+      <Text size="xs" variant="dark">
+        {t("homePage.footer.copyright")}
+      </Text>
+    </div>
   );
 }
