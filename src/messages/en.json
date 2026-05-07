@@ -136,7 +136,6 @@
         }
       }
     },
-
     "footer": {
       "footerheader": {
         "description": "Make smarter decisions with better data. Create surveys, gather feedback, and grow.",
@@ -194,68 +193,67 @@
         "subtitle": "ship",
         "text": "View all "
       },
-   
-        "cards": {
-          "card1": {
-            "title": "Jay Choi",
-            "text": "Chief Executive Officer"
-          },
-          "card2": {
-            "title": "Aleks Bass",
-            "text": "Chief Product Officer"
-          },
-          "card3": {
-            "title": "Laura Daniels",
-            "text": "Chief People Officer"
-          },
-          "card4": {
-            "title": "jakson bass",
-            "text": "front end development "
-          }
-        }
-      },
-      "CardsSection": {
+      "cards": {
         "card1": {
-          "title": "Jay Chol",
+          "title": "Jay Choi",
           "text": "Chief Executive Officer"
         },
         "card2": {
-          "title": "Jak Normin",
-          "text": "Back End Developer"
+          "title": "Aleks Bass",
+          "text": "Chief Product Officer"
         },
         "card3": {
-          "title": "Jak Normin",
-          "text": "Front End Developer"
+          "title": "Laura Daniels",
+          "text": "Chief People Officer"
         },
         "card4": {
-          "title": "Jak Normin",
-          "text": "odoo system developer"
-        },
-        "btn": "Join team"
-      },
-      "BoxesSection": {
-        "heading": {
-          "title": "How It",
-          "titlehighlight": "Works",
-          "text": "Get started in just 3 simple steps"
-        },
-        "Boxes": {
-          "box1": {
-            "title": "Create Your Survey",
-            "text": "Choose a template or start from scratch using our easy-to-use builder"
-          },
-          "box2": {
-            "title": "Share With Your Audience",
-            "text": "Send your survey via email, social media, or embed it in your website"
-          },
-          "box3": {
-            "title": "Analyze Responses",
-            "text": "Get instant insights with clean charts and downloadable reports"
-          }
+          "title": "jakson bass",
+          "text": "front end development "
         }
+      }
+    },
+    "CardsSection": {
+      "card1": {
+        "title": "Jay Chol",
+        "text": "Chief Executive Officer"
+      },
+      "card2": {
+        "title": "Jak Normin",
+        "text": "Back End Developer"
+      },
+      "card3": {
+        "title": "Jak Normin",
+        "text": "Front End Developer"
+      },
+      "card4": {
+        "title": "Jak Normin",
+        "text": "odoo system developer"
       },
       "btn": "Join team"
     },
+    "BoxesSection": {
+      "heading": {
+        "title": "How It",
+        "titlehighlight": "Works",
+        "text": "Get started in just 3 simple steps"
+      },
+      "Boxes": {
+        "box1": {
+          "title": "Create Your Survey",
+          "text": "Choose a template or start from scratch using our easy-to-use builder"
+        },
+        "box2": {
+          "title": "Share With Your Audience",
+          "text": "Send your survey via email, social media, or embed it in your website"
+        },
+        "box3": {
+          "title": "Analyze Responses",
+          "text": "Get instant insights with clean charts and downloadable reports"
+        }
+      }
+    },
+    "btn": "Join team"
+  },
   "faqsPage": {
     "header": {
       "titlePrefix": "Frequently Asked ",
@@ -324,7 +322,10 @@
     },
     "box6": {},
     "box7": {},
-    "box8": {},
+    "box8": {
+  "title": "How does SurveyLand work ?",
+  "text": "SurveyLand is a powerful online form builder with an intuitive, no-code interface — perfect for those looking for an easy way to create and customize forms. Create your own forms from scratch or pick from 10,000+ different ready-made templates. Use our drag-and-drop builder to craft the perfect form for your business. Integrate with helpful tools and widgets, change fonts and colors, upload branding assets and images, and so much more. When you’re done, share your form via email, link, QR code, or by embedding it in your website or social media platforms.SurveyLand also offers an entire suite of handy tools that can help you make the most of your data. Browse our tools to learn how to collect e-signatures, generate PDFs, share form reports and charts, create your own online store, and so much more.To get started, simply sign up for one of our plans — ranging from our free Starter plan to a variety of paid plans."
+    },
     "box9": {}
   },
   "pricingPage": {
@@ -368,10 +369,10 @@
       "feature3": "Everything in Plus",
       "feature4": "Conversion tracking"
       "feature4": "Unlimited questions",
-    "box9": {
-      "title":"What can I use SurveyLand for ?",
-      "text":"SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
+      "box9": {
+        "title": "What can I use SurveyLand for ?",
+        "text": "SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
+      }
     }
   }
-}
 }
