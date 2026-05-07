@@ -1,17 +1,17 @@
 import Faqsbox from "@/shared/components/molecules/Faqsbox";
 import { useTranslations } from "next-intl";
-import React from 'react'
+import React from "react";
 
 export default function FaqBox8() {
-        const t=useTranslations();
+  const t = useTranslations();
   return (
-    <div>
+    <div className="mb-10 mt-10">
       <div>
-              <Faqsbox
-                title={t("faqsPage.box8.title")}
-                text={t("faqsPage.box8.text")}
-                />
-          </div>
+        <Faqsbox
+          title={t("faqsPage.box8.title")}
+          text={t("faqsPage.box8.text")}
+        />
+      </div>
     </div>
-  )
+  );
 }

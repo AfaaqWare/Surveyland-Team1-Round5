@@ -1,11 +1,8 @@
-import FAQcardWithLink from "@/shared/components/molecules/FAQcard/FAQcardWithLink";
+import Faqsbox from "@/shared/components/molecules/Faqsbox";
 export default function FAQ3Box() {
   return (
-    <FAQcardWithLink
-      titleKey="faqsPage.box3.title"
-      descriptionKey="faqsPage.box3.description"
-      linkHrefKey="faqsPage.box3.linkHref"
-      linkLabelKey="faqsPage.box3.linkLabel"
-    />
+    <div className="my-10">
+      <Faqsbox title="faqsPage.box3.title" text="faqsPage.box3.description" />
+    </div>
   );
 }

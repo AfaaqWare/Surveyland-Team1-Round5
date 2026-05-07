@@ -7,7 +7,7 @@ const FormType = () => {
   const forms = t.raw(faq2Data.formsKey);
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 ">
       {forms.map((form: string, index: number) => (
         <div
           className="ds-bg-primary-300 ds-rounded-md flex items-center gap-2 p-2"
@@ -16,7 +16,9 @@ const FormType = () => {
           <span className="flex items-center justify-center w-6 h-6 rounded-full ds-bg-primary text-white">
             <ChevronRight size={16} />
           </span>
-          <Text variant="dark" className="font-medium">{form}</Text>
+          <Text variant="dark" className="font-medium">
+            {form}
+          </Text>
         </div>
       ))}
     </div>
