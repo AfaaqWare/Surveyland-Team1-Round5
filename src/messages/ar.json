@@ -340,8 +340,32 @@
       "title": "الأساسية",
       "description": "أنشئ نماذج تفاعلية تتكامل مع سير عملك",
       "plan": "/شهريا",
+      "yearlyPlan": "60",
+      "monthlyPlan": "25",
       "feature1": "100 رد",
       "feature2": "مستخدم واحد",
+      "feature3": "SurveyLand غير محدود",
+      "feature4": "أسئلة غير محدودة"
+    }, 
+    "card2": {
+      "title": "بلس",
+      "description": "احصل على رؤى أعمق مع ميزات تحليل متقدمة",
+      "plan": "/شهريا",
+      "yearlyPlan": "90",
+      "monthlyPlan": "50",
+      "feature1": "1,000 رد",
+      "feature2": "5 مستخدمين",
+      "feature3": "SurveyLand غير محدود",
+      "feature4": "أسئلة غير محدودة"
+    },
+    "card3": {
+      "title": "الأعمال",
+      "description": "حلول مخصصة للشركات التي تحتاج إلى ميزات متقدمة ودعم مخصص",
+      "plan": "/شهريا",
+      "yearlyPlan": "120",
+      "monthlyPlan": "83",
+      "feature1": "10,000 رد",
+      "feature2": "مستخدمون غير محدودون",
       "feature3": "SurveyLand غير محدود",
       "feature4": "أسئلة غير محدودة"
     }
