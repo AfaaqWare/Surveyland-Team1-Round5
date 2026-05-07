@@ -26,15 +26,10 @@ export default function Page() {
         ></HeroSections>
         <TradingAction />
         <OurMissionHeros />
-        <SmallBox
-          value="$45,345,654"
-          label="All Time Trade Value"
-          className="mt-10"
-        />
-        <LeadershipCards/>
+        <LeadershipCards />
         <AboutCards /> {/* Mohamed Nawsany */}
-        <ThirdHero />
         <BoxesAboutSection />
+        <ThirdHero />
       </>
     </PublicTemplate>
   );

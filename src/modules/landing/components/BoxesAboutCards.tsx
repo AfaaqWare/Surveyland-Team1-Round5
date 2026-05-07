@@ -2,7 +2,7 @@ import BoxesAboutCard from "@/shared/components/molecules/BoxesAboutCard";
 import { BoxesAboutData } from "@/shared/utils/BoxesAboutData";
 export default function BoxesAboutCards() {
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-3 gap-3 lg:gap-10">
+    <div className="grid grid-cols-1 lg:grid-cols-3 gap-3 lg:gap-10 ds-bg-primary dark:bg-secondary">
       {BoxesAboutData.map((box) => (
         <BoxesAboutCard key={box.id} title={box.title} text={box.text} />
       ))}
