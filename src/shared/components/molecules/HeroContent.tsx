@@ -1,5 +1,4 @@
 import Title from "../atoms/Title";
-import TextHighlight from "../atoms/TextHighlight";
 import CTAButtons from "./CTAButtons";
 import Text from "../atoms/Text";
 import { cn } from "@/lib/cn";

@@ -1,7 +1,6 @@
 "use client";
 import TradingAction from "@/shared/components/organisms/TradingAction";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
-import { SmallBox } from "@/shared/components/molecules/SmallBox";
 import imgHero from "../../../assets/images/aboutimage.svg";
 import HeroSections from "@/shared/components/organisms/HeroSections";
 import { AboutData } from "@/modules/landing/utils/data";

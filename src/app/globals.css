@@ -246,3 +246,26 @@
     max-width: var(--hero-text-max-width);
   }
 }
+
+/* ================= sweetAlert ================= */
+
+.my-popup {
+  background: var(--color-bg) !important;
+  color: var(--color-text-primary) !important;
+  border-radius: 12px;
+}
+.dark .my-popup {
+  background: var(--color-bg-dark) !important;
+  color: var(--color-text-primary-dark) !important;
+}
+.my-title {
+  color: var(--color-text-primary);
+}
+.dark .my-title {
+  color: var(--color-text-primary-dark) !important;
+}
+.my-button {
+  background: var(--color-primary) !important;
+  color: var(--color-bg) !important;
+  border-radius: 6px !important;
+}

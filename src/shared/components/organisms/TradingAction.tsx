@@ -3,7 +3,6 @@ import SmallBox from "../molecules/SmallBox";
 import { useTranslations } from "next-intl";
 import { TradingActionData } from "@/shared/utils/data";
 import Title from "../atoms/Title";
-import TextHighlight from "../atoms/TextHighlight";
 
 export default function TradingAction() {
   const t = useTranslations();

@@ -1,7 +1,5 @@
 import Title from "../atoms/Title";
 import Text from "../atoms/Text";
-import { useTranslations } from "next-intl";
-import Floating from "@/app/animations/floating";
 import Images from "../atoms/Images";
 import Button from "../atoms/Button";
 

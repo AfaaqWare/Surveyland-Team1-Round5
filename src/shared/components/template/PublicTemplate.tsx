@@ -1,5 +1,4 @@
 import Navbar from "../organisms/Navbar";
-import Footer from "../organisms/Footer";
 import FooterSection from "../organisms/FooterSection";
 
 interface Props {

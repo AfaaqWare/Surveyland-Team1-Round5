@@ -13,7 +13,6 @@ export interface Props {
 }
 
 export default function PricingCard({
-  children,
   title = "Basic",
   price = "Free forever",
   responses = "100 responses",
