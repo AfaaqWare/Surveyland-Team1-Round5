@@ -11,7 +11,7 @@ text:string
 export default function CardTitle({title,titlehighlight,text}:Props){
     const t=useTranslations();
     return(
-        <div className="w-full flex justify-between mt-1">
+        <div className="w-full flex justify-between mt-5 mb-2">
             <div className="flex gap-1">
                 <Title size="md" variant="dark">
                    {t(`${title}`)}
