@@ -23,8 +23,8 @@ export default function FooterHeader() {
         <Input
           type="email"
           placeholder={t("homePage.footer.footerheader.inputtitle")}
-          inputSize="xs"
-          inputVariant="primary"
+          // inputSize="xs"
+          // inputVariant="primary"
           className="w-full h-10 py-2.5 ps-2.5 rounded-s-2 rounded-e-none"
         />
         <Button
