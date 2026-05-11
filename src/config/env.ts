@@ -1,7 +1,7 @@
 // config/env.ts
 export const ENV = {
   DEV_MODE: "development",
-  API_URL: "http://localhost:3005",
+  API_URL: "http://localhost:3000",
   API_TIMEOUT: 10000,
   APP_NAME: "ُSurvey land",
   APP_VERSION: "1.0.0",
