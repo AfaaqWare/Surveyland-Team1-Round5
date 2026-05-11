@@ -1,6 +1,7 @@
 import React from "react";
 import ListUserForm from "@/modules/users/components/ListUserForm";
 import CreateUserForm from "@/modules/users/components/CreateUserForm";
+import CreateUserFormNawsany from "@/modules/users/components/CreateUserFormNawsany";
 import CreateUserFormHossam from "@/modules/users/components/CreateUserFormHossam";
 import ListUserFormHossam from "@/modules/users/components/ListUserFormHossam";
 export default function page() {
@@ -19,6 +20,8 @@ export default function page() {
     <div>
       <ListUserForm />
       <CreateUserForm />
+      <CreateUserFormNawsany />
+      
       {/* Nada w. Abdelfattah */}
       <div className="m-4 p-4 border border-2 w-fit">
         <p>nada ... </p>
