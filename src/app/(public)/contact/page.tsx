@@ -2,14 +2,18 @@ import React from "react";
 import ListUserForm from "@/modules/users/components/ListUserForm";
 import CreateUserForm from "@/modules/users/components/CreateUserForm";
 import ListUsers from "@/modules/users-nada/components/ListUsers";
+import { CreateUserFormN } from "@/modules/users-nada/components/CreateUserFormN";
 export default function page() {
   return (
     <div>
       <ListUserForm />
       <CreateUserForm />
       {/* Nada w. Abdelfattah */}
-      <p>nada ... </p>
-      <ListUsers />
+      <div className="m-4 p-4 border border-2 w-fit">
+        <p>nada ... </p>
+        <ListUsers />
+        <CreateUserFormN />
+      </div>
     </div>
   );
 }
