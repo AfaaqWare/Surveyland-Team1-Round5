@@ -17,5 +17,5 @@ interface CreateUserResponse {
 export function createUserApi(
   payload: CreateUserPayload,
 ): Promise<CreateUserResponse> {
-  return ApiClient.post<CreateUserResponse>("/users", payload);
+  return ApiClient.post<CreateUserResponse>(`/users`, payload);
 }

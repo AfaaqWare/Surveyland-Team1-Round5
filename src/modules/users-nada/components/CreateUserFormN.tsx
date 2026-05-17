@@ -22,8 +22,6 @@ export function CreateUserFormN() {
   };
 
   const handleSumbit = (e: React.FormEvent) => {
-    console.log(e);
-    console.log(form);
     e.preventDefault();
 
     mutate(form, {

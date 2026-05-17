@@ -375,5 +375,15 @@
       "feature3": "SurveyLand غير محدود",
       "feature4": "أسئلة غير محدودة"
     }
+  },
+  "auth": {
+    "sign-in": {},
+    "sign-up": {},
+    "otp-register": {},
+    "forget": {},
+    "otp-verify": {},
+    "new-password": {},
+    "done": {},
+    "get-profile": {}
   }
 }

@@ -10,7 +10,7 @@ export function useCreateUser() {
     mutationFn: createUserApi,
     options: {
       onSuccess: (data) => {
-        useQueryClient.invalidateQueries({ queryKey: ["users"] });
+        queryClient.invalidateQueries({ queryKey: ["users"] });
         TokenService.setToken(data.accessToken);
       },
     },

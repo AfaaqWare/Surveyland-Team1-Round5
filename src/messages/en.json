@@ -372,5 +372,31 @@
       "feature3": "Everything in Plus",
       "feature4": "Unlimited questions"
     }
+  },
+  "auth":{
+    "sign-in":{
+
+    },
+    "sign-up":{
+
+    },
+    "otp-register":{
+
+    },
+    "forget":{
+
+    },
+    "otp-verify":{
+
+    },
+    "new-password":{
+
+    },
+    "done":{
+
+    },
+    "get-profile":{
+      
+    }
   }
 }
