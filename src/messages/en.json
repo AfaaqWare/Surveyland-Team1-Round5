@@ -402,7 +402,7 @@
       "loading": "Loading...",
       "title": "Already have an account?",
       "text": "Stay in the loop — log in now!",
-      "success": "Logged In Successfully",
+      "success": "Signed Up Successfully",
       "error": "Error Happened, Try Again"
     },
     "otp-register": {},

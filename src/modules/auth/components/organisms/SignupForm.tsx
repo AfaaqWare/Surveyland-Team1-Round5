@@ -22,25 +22,47 @@ import { ENV } from "@/config/env";
 export default function SignupForm() {
   const { mutate, isPending } = useSignup();
   const t = useTranslations();
-  const [rememberMe, setRememberMe] = useState(false);
-  const [form, setForm] = useState({ email: "", password: "" });
   const router = useRouter();
+
+  const [terms, setTerms] = useState(false);
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    password: "",
+    confirmPassword: "",
+  });
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
+  // validation
+  const isFormValid =
+    form.name.trim() !== "" &&
+    form.email.trim() !== "" &&
+    form.password.trim() !== "" &&
+    form.confirmPassword.trim() !== "" &&
+    form.password === form.confirmPassword &&
+    terms === true;
+
   const handleSubmit = (e: FormEvent) => {
-    console.log(ENV.API_URL);
-    console.log(form);
     e.preventDefault();
-    mutate(form, {
+    if (!isFormValid) return;
+
+    const { confirmPassword, ...signupData } = form;
+
+    mutate(signupData, {
       onSuccess: () => {
-        successAlert(t("auth.sign-in.success"));
-        router.push("/");
+        successAlert(t("auth.sign-up.success"));
+        router.push("/otp-register");
       },
-      onError: () => {
-        errorAlert(t("auth.sign-in.error"));
+      onError: (error: any) => {
+        // 1. Try to read from Axios response structure
+        // 2. Fallback to direct error.message
+        // 3. Ultimate fallback to translation file if something breaks completely
+        const backendMessage = error?.response?.data?.message || error?.message;
+
+        errorAlert(backendMessage || t("auth.sign-up.error"));
       },
     });
   };
@@ -116,7 +138,9 @@ export default function SignupForm() {
               <InputForm
                 type="text"
                 placeholder={t("auth.sign-up.nameinput")}
-                name="text"
+                name="name" // Fixed: changed from "text" to "name"
+                value={form.name}
+                autoComplete="name"
                 onChange={handleChange}
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-10 py-4 z-1"
               />
@@ -128,16 +152,17 @@ export default function SignupForm() {
                 <MdOutlineEmail className="w-6 h-5 mt-3.25 ms-3 ds-text-disabled" />
               </span>
               <InputForm
-                type="text"
+                type="email" // Changed to type email for basic native validation
                 placeholder={t("auth.sign-up.emailinput")}
                 name="email"
+                value={form.email}
+                autoComplete="email"
                 onChange={handleChange}
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-10 py-4 z-1"
               />
             </div>
 
             {/* password input */}
-
             <div className="w-full relative">
               <span className="absolute z-2">
                 <TbLockPassword className="w-6 h-5 mt-3.25 ms-3 ds-text-disabled" />
@@ -146,6 +171,8 @@ export default function SignupForm() {
                 type="password"
                 placeholder={t("auth.sign-up.passwordinput")}
                 name="password"
+                value={form.password}
+                autoComplete="new-password"
                 onChange={handleChange}
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-10 py-4 z-1"
               />
@@ -159,22 +186,28 @@ export default function SignupForm() {
               <InputForm
                 type="password"
                 placeholder={t("auth.sign-up.confirmpasswordinput")}
-                name="password"
+                name="confirmPassword"
+                value={form.confirmPassword}
+                autoComplete="new-password"
                 onChange={handleChange}
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-10 py-4 z-1"
               />
             </div>
 
+            {/* Terms Checkbox */}
             <div className="flex flex-row justify-start w-full">
               <div className="flex flex-row gap-1">
                 <input
                   type="checkbox"
                   id="agree"
-                  checked={rememberMe}
-                  onChange={(e) => setRememberMe(e.target.checked)}
-                  className="w-4 h-4 ds-text-disabled"
+                  checked={terms}
+                  onChange={(e) => setTerms(e.target.checked)}
+                  className="w-4 h-4 ds-text-disabled cursor-pointer"
                 />
-                <label htmlFor="agree" className="ds-text-secondary ds-text-sm">
+                <label
+                  htmlFor="agree"
+                  className="ds-text-secondary ds-text-sm cursor-pointer select-none"
+                >
                   {t("auth.sign-up.agreewith")}
                 </label>
               </div>
@@ -182,22 +215,21 @@ export default function SignupForm() {
               <Text
                 size="sm"
                 variant="alt"
-                className="p-0 normal-case font-regular"
+                className="p-0 normal-case font-regular ml-1"
               >
-                {" "}
                 {t("auth.sign-up.terms")}
               </Text>
             </div>
 
-            {/* sumbit button */}
+            {/* submit button */}
             <div className="w-full">
               <Button
-                form="loginForm"
                 type="submit"
                 variant="primary"
                 size="md"
                 isRounded={true}
-                className="w-50 h-10 ds-text-white"
+                disabled={!isFormValid || isPending} // Disables if form is invalid or currently loading
+                className="w-50 h-10 ds-text-white disabled:opacity-50 disabled:cursor-not-allowed transitions-all duration-200"
               >
                 {isPending
                   ? t("auth.sign-up.loading")
