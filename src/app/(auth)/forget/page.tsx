@@ -1,5 +1,6 @@
 import React from "react";
+import AuthTemplate from "@/modules/auth/components/template/AuthTemplate";
 
 export default function page() {
-  return <div>page</div>;
+  return <AuthTemplate>page</AuthTemplate>;
 }
