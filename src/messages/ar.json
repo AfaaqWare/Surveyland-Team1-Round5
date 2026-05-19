@@ -377,7 +377,20 @@
     }
   },
   "auth": {
-    "sign-in": {},
+    "sign-in": {
+      "signintitle": "تسجيل الدخول",
+      "register": "أو قم بالتسجيل باستخدام بريدك الإلكتروني",
+      "emailinput": "البريد الإلكتروني",
+      "passwordinput": "كلمة المرور",
+      "remember": "تذكرني؟",
+      "forget": "نسيت كلمة المرور؟",
+      "signinbutton": "تسجيل الدخول",
+      "loading": "جاري التحميل...",
+      "title": "جديد في SurveyLand؟ سجّل الآن!",
+      "text": "انضم إلى مجتمعنا",
+      "success": "تم تسجيل الدخول بنجاح",
+      "error": "حدث خطأ، حاول مرة أخرى"
+    },
     "sign-up": {},
     "otp-register": {},
     "forget": {},
