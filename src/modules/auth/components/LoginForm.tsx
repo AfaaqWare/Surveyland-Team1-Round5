@@ -164,13 +164,14 @@ export default function LoginForm() {
         </div>
         <div className="w-full">
           <Button
+           onClick={()=>router.push("/sign-up")}
             variant="outline1"
             tag="button"
             size="md"
             isRounded={true}
             className="ds-bg w-full md:w-50 h-10 mb-4 md:mb-0 cursor-pointer"
           >
-            {t("auth.sign-in.signinbutton")}
+            {t("auth.sign-in.signupbutton")}
           </Button>
         </div>
       </div>

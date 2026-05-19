@@ -385,6 +385,7 @@
       "loading":"Loading...",
       "title":"New to SurveyLand? Sign up here!",
       "text":"Become part of our community",
+      "signupbutton":"SIGN UP",
       "success":"Logged In Successfully",
       "error":"Error Happened, Try Again"
     },
