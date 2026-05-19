@@ -7,7 +7,7 @@ export default function AuthTemplate({
   children: React.ReactNode;
 }) {
   return (
-    <div className="ds-bg">
+    <div className="ds-bg h-screen">
       <TopBar />
       {children}
     </div>

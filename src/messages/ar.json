@@ -397,6 +397,12 @@
     "otp-verify": {},
     "new-password": {},
     "done": {},
-    "get-profile": {}
+    "get-profile": {},
+    "topbar": {
+      "text": "ليس لديك حساب؟",
+      "apply": "سجل الآن",
+      "login": "تسجيل الدخول",
+      "signup": "إنشاء حساب"
+    }
   }
 }
