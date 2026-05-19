@@ -42,16 +42,16 @@ export default function LoginForm() {
     <div className="w-full h-screen flex flex-col md:flex-row gap-3">
       {/*Sign In Form*/}
       <div className="w-full md:w-3/5 h-full flex flex-col justify-center items-center">
-        <div className="w-[45%] flex flex-col justify-center items-center gap-8">
+        <div className="w-full md:w-1/2 px-4 md:px-0 flex flex-col justify-center items-center gap-6">
           <Title
             size="xxl"
             variant="alt"
             center={true}
-            className="p-0 uppercase font-bold"
+            className="p-0 uppercase font-bold mt-4 md:mt-0"
           >
             {t("auth.sign-in.signintitle")}
           </Title>
-          <div className="flex gap-9 p-5">
+          <div className="flex gap-9 p-4">
             <FcGoogle className="w-9 h-9 cursor-pointer" />
             <FaGithub className="w-9 h-9 cursor-pointer" />
           </div>
@@ -131,7 +131,7 @@ export default function LoginForm() {
                 variant="primary"
                 size="md"
                 isRounded={true}
-                className="w-50 h-10 ds-text-white"
+                className="w-full md:w-50 h-10 ds-text-white cursor-pointer"
               >
                 {isPending
                   ? t("auth.sign-in.loading")
@@ -143,7 +143,7 @@ export default function LoginForm() {
       </div>
 
       {/*Sign In Body*/}
-      <div className="ds-bg-primary w-full  md:w-2/5 h-full flex flex-col justify-center items-center gap-16">
+      <div className="ds-bg-primary w-full md:w-2/5 px-4 md:px-0 h-full flex flex-col justify-center items-center gap-16">
         <div className="w-[60%] flex flex-col justify-center items-center gap-6">
           <Title
             size="xxl"
@@ -162,15 +162,18 @@ export default function LoginForm() {
             {t("auth.sign-in.text")}
           </Text>
         </div>
-        <Button
-          variant="outline1"
-          tag="button"
-          size="md"
-          isRounded={true}
-          className="ds-bg w-50 h-10"
-        >
-          {t("auth.sign-in.signinbutton")}
-        </Button>
+        <div className="w-full">
+          <Button
+           onClick={()=>router.push("/sign-up")}
+            variant="outline1"
+            tag="button"
+            size="md"
+            isRounded={true}
+            className="ds-bg w-full md:w-50 h-10 mb-4 md:mb-0 cursor-pointer"
+          >
+            {t("auth.sign-in.signupbutton")}
+          </Button>
+        </div>
       </div>
     </div>
   );
