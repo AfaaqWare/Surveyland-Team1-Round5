@@ -375,7 +375,18 @@
   },
   "auth":{
     "sign-in":{
-
+      "signintitle":"SIGN IN",
+      "register":"Or register using your email address",
+      "emailinput":"E-mail",
+      "passwordinput":"Password",
+      "remember":"Remember me?",
+      "forget":"Forget password?",
+      "signinbutton":"SIGN IN",
+      "loading":"Loading...",
+      "title":"New to SurveyLand? Sign up here!",
+      "text":"Become part of our community",
+      "success":"Logged In Successfully",
+      "error":"Error Happened, Try Again"
     },
     "sign-up":{
 

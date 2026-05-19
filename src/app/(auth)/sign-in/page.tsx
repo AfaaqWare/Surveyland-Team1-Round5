@@ -1,3 +1,9 @@
+import LoginForm from "@/modules/auth/components/LoginForm";
+
 export default function page() {
-  return <div>Login page</div>;
+  return (
+    <div>
+      <LoginForm />
+    </div>
+  );
 }
