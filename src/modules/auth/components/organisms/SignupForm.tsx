@@ -3,13 +3,13 @@ import React from "react";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import Button from "@/shared/components/atoms/Button";
-import { FcGoogle } from "react-icons/fc";
-import { FaGithub } from "react-icons/fa6";
 import InputForm from "@/shared/components/atoms/Input";
 import {
   GoPencil,
   MdOutlineEmail,
   TbLockPassword,
+  FcGoogle,
+  FaGithub,
 } from "../../../../../public/assets/icons/icons";
 import { FormEvent, useState } from "react";
 import Link from "next/link";
@@ -48,7 +48,7 @@ export default function SignupForm() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-5 ds-bg-alt h-full">
       {/* Text blue block */}
-      <div className="ds-bg-primary md:col-span-2 flex flex-col justify-center items-center gap-16">
+      <div className="ds-bg-primary md:col-span-2 flex flex-col justify-center items-center gap-16 py-10">
         <div className="w-[60%] flex flex-col justify-center items-center gap-6">
           <Title
             size="xl"
