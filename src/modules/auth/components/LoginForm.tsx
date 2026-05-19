@@ -41,6 +41,39 @@ export default function LoginForm() {
   return (
     <div className="w-full h-screen flex flex-col md:flex-row gap-3">
       {/*Sign In Form*/}
+      {/*Sign In Body*/}
+      <div className="ds-bg-primary w-full md:w-2/5 px-4 md:px-0 h-full flex flex-col justify-center items-center gap-16">
+        <div className="w-[60%] flex flex-col justify-center items-center gap-6">
+          <Title
+            size="xxl"
+            variant="basic"
+            center={true}
+            className="p-0 normal-case font-regular"
+          >
+            {t("auth.sign-in.title")}
+          </Title>
+          <Text
+            size="lg"
+            variant="basic"
+            center={true}
+            className="p-0 normal-case font-regular"
+          >
+            {t("auth.sign-in.text")}
+          </Text>
+        </div>
+        <div className="w-full">
+          <Button
+            onClick={() => router.push("/sign-up")}
+            variant="outline1"
+            tag="button"
+            size="md"
+            isRounded={true}
+            className="ds-bg w-full md:w-50 h-10 mb-4 md:mb-0 cursor-pointer"
+          >
+            {t("auth.sign-in.signupbutton")}
+          </Button>
+        </div>
+      </div>
       <div className="w-full md:w-3/5 h-full flex flex-col justify-center items-center">
         <div className="w-full md:w-1/2 px-4 md:px-0 flex flex-col justify-center items-center gap-6">
           <Title
@@ -139,40 +172,6 @@ export default function LoginForm() {
               </Button>
             </div>
           </div>
-        </div>
-      </div>
-
-      {/*Sign In Body*/}
-      <div className="ds-bg-primary w-full md:w-2/5 px-4 md:px-0 h-full flex flex-col justify-center items-center gap-16">
-        <div className="w-[60%] flex flex-col justify-center items-center gap-6">
-          <Title
-            size="xxl"
-            variant="basic"
-            center={true}
-            className="p-0 normal-case font-regular"
-          >
-            {t("auth.sign-in.title")}
-          </Title>
-          <Text
-            size="lg"
-            variant="basic"
-            center={true}
-            className="p-0 normal-case font-regular"
-          >
-            {t("auth.sign-in.text")}
-          </Text>
-        </div>
-        <div className="w-full">
-          <Button
-           onClick={()=>router.push("/sign-up")}
-            variant="outline1"
-            tag="button"
-            size="md"
-            isRounded={true}
-            className="ds-bg w-full md:w-50 h-10 mb-4 md:mb-0 cursor-pointer"
-          >
-            {t("auth.sign-in.signupbutton")}
-          </Button>
         </div>
       </div>
     </div>
