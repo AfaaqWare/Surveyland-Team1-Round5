@@ -14,6 +14,57 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   isRounded?: boolean;
 }
 
+/**
+ * Reusable Button component that supports both native button
+ * and Next.js Link behaviors with multiple variants and sizes.
+ *
+ * @component
+ *
+ * @param {ButtonProps} props - Component props
+ *
+ * @param {ReactNode} [props.children]
+ * Content displayed inside the button.
+ *
+ * @param {"primary" | "secondary" | "ghost" | "outline1"} [props.variant="primary"]
+ * Visual style variant of the button.
+ *
+ * @param {"button" | "link"} [props.tag="button"]
+ * Determines whether the component renders a native button or a Next.js Link.
+ *
+ * @param {string} [props.href=""]
+ * Navigation path used when `tag="link"`.
+ *
+ * @param {"sm" | "md" | "lg" | "xl"} [props.size="lg"]
+ * Controls button padding and font size.
+ *
+ * @param {boolean} [props.loading=false]
+ * Displays loading state and disables interactions.
+ *
+ * @param {boolean} [props.fullWidth=false]
+ * Makes the button take the full width of its parent.
+ *
+ * @param {boolean} [props.center=true]
+ * Centers the button horizontally using a wrapper div.
+ *
+ * @param {boolean} [props.isRounded=false]
+ * Applies fully rounded borders when enabled.
+ *
+ * @param {boolean} [props.disabled=false]
+ * Disables button interaction.
+ *
+ * @param {(event: React.MouseEvent<HTMLButtonElement>) => void} [props.onClick]
+ * Callback fired when the button is clicked.
+ *
+ * @param {"button" | "submit" | "reset"} [props.type="button"]
+ * Native button type attribute.
+ *
+ * @param {string} [props.className]
+ * Additional custom Tailwind or CSS classes.
+ *
+ * @returns {JSX.Element}
+ * A customizable button or link component.
+ */
+
 const Button = ({
   children,
   variant = "primary",

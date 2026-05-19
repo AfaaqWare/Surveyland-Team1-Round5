@@ -376,41 +376,49 @@
       "feature4": "Unlimited questions"
     }
   },
-  "auth":{
-    "sign-in":{
-      "signintitle":"SIGN IN",
-      "register":"Or register using your email address",
-      "emailinput":"E-mail",
-      "passwordinput":"Password",
-      "remember":"Remember me?",
-      "forget":"Forget password?",
-      "signinbutton":"SIGN IN",
-      "loading":"Loading...",
-      "title":"New to SurveyLand? Sign up here!",
-      "text":"Become part of our community",
-      "success":"Logged In Successfully",
-      "error":"Error Happened, Try Again"
+  "auth": {
+    "sign-in": {
+      "signintitle": "SIGN IN",
+      "register": "Or register using your email address",
+      "emailinput": "E-mail",
+      "passwordinput": "Password",
+      "remember": "Remember me?",
+      "forget": "Forget password?",
+      "signinbutton": "SIGN IN",
+      "loading": "Loading...",
+      "title": "New to SurveyLand? Sign up here!",
+      "text": "Become part of our community",
+      "success": "Logged In Successfully",
+      "error": "Error Happened, Try Again"
     },
-    "sign-up":{
-
+    "sign-up": {
+      "signuptitle": "Create Account",
+      "register": "Or register using your email address",
+      "nameinput": "Name",
+      "emailinput": "E-mail",
+      "passwordinput": "Password",
+      "confirmpasswordinput": "Confirm Password",
+      "agreewith": "Agree with",
+      "terms": "Terms &Condition",
+      "signinbutton": "SIGN IN",
+      "signupbutton": "SIGN UP",
+      "loading": "Loading...",
+      "title": "Already have an account?",
+      "text": "Stay in the loop — log in now!",
+      "success": "Signed Up Successfully",
+      "error": "Error Happened, Try Again"
     },
-    "otp-register":{
-
-    },
-    "forget":{
-
-    },
-    "otp-verify":{
-
-    },
-    "new-password":{
-
-    },
-    "done":{
-
-    },
-    "get-profile":{
-      
+    "otp-register": {},
+    "forget": {},
+    "otp-verify": {},
+    "new-password": {},
+    "done": {},
+    "get-profile": {},
+    "topbar": {
+      "text": "Don’t have account?",
+      "apply": "Apply Now",
+      "login": "Log in",
+      "signup": "Sign up"
     }
   }
 }
