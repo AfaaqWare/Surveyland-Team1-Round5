@@ -13,17 +13,20 @@ import { useLogin } from "../hooks/useLogin";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
-
+import { ENV } from "@/config/env";
 export default function LoginForm() {
   const { mutate, isPending } = useLogin();
   const t = useTranslations();
   const [rememberMe, setRememberMe] = useState(false);
   const [form, setForm] = useState({ email: "", password: "" });
-  const router=useRouter();
+  const router = useRouter();
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
+
   const handleSubmit = (e: FormEvent) => {
+    console.log(ENV.API_URL);
+    console.log(form);
     e.preventDefault();
     mutate(form, {
       onSuccess: () => {

@@ -1,5 +1,4 @@
 import axiosInstance from "./AxiosConfig";
-
 class ApiClient {
   async get<T>(url: string, params?: Record<string, unknown>): Promise<T> {
     const res = await axiosInstance.get<T>(url, { params });

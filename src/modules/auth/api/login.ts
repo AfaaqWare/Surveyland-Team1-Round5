@@ -1,11 +1,11 @@
 import ApiClient from "@/services/ApiClient";
 
-interface LoginPayload {
+export interface LoginPayload {
   email: string;
   password: string;
 }
 
-interface LoginResponse {
+export interface LoginResponse {
   message: string;
   accessToken: string;
   refreshToken: string;
