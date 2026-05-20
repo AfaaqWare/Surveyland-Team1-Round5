@@ -321,7 +321,10 @@
       "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
     },
     "box6": {},
-    "box7": {},
+    "box7": {
+    "title": "How secure is my data with SurveyLand ?",
+    "text": "SurveyLand takes the security of your data very seriously. All SurveyLand standalone form links and embed codes are secure (SSL) by default, and we give all users the option to encrypt their data. SurveyLand also adheres to strict European data protection laws by allowing users to store their data on secure German servers if they choose. ."
+  },
     "box8": {
       "title": "How does SurveyLand work ?",
       "text": "SurveyLand is a powerful online form builder with an intuitive, no-code interface — perfect for those looking for an easy way to create and customize forms. Create your own forms from scratch or pick from 10,000+ different ready-made templates. Use our drag-and-drop builder to craft the perfect form for your business. Integrate with helpful tools and widgets, change fonts and colors, upload branding assets and images, and so much more. When you’re done, share your form via email, link, QR code, or by embedding it in your website or social media platforms.SurveyLand also offers an entire suite of handy tools that can help you make the most of your data. Browse our tools to learn how to collect e-signatures, generate PDFs, share form reports and charts, create your own online store, and so much more.To get started, simply sign up for one of our plans — ranging from our free Starter plan to a variety of paid plans."
@@ -371,6 +374,52 @@
       "feature2": "5 users",
       "feature3": "Everything in Plus",
       "feature4": "Unlimited questions"
+    }
+  },
+  "auth": {
+    "sign-in":{
+      "signintitle":"SIGN IN",
+      "register":"Or register using your email address",
+      "emailinput":"E-mail",
+      "passwordinput":"Password",
+      "remember":"Remember me?",
+      "forget":"Forget password?",
+      "signinbutton":"SIGN IN",
+      "loading":"Loading...",
+      "title":"New to SurveyLand? Sign up here!",
+      "text":"Become part of our community",
+      "signupbutton":"SIGN UP",
+      "success":"Logged In Successfully",
+      "error":"Error Happened, Try Again"
+    },
+    "sign-up": {
+      "signuptitle": "Create Account",
+      "register": "Or register using your email address",
+      "nameinput": "Name",
+      "emailinput": "E-mail",
+      "passwordinput": "Password",
+      "confirmpasswordinput": "Confirm Password",
+      "agreewith": "Agree with",
+      "terms": "Terms &Condition",
+      "signinbutton": "SIGN IN",
+      "signupbutton": "SIGN UP",
+      "loading": "Loading...",
+      "title": "Already have an account?",
+      "text": "Stay in the loop — log in now!",
+      "success": "Signed Up Successfully",
+      "error": "Error Happened, Try Again"
+    },
+    "otp-register": {},
+    "forget": {},
+    "otp-verify": {},
+    "new-password": {},
+    "done": {},
+    "get-profile": {},
+    "topbar": {
+      "text": "Don’t have account?",
+      "apply": "Apply Now",
+      "login": "Log in",
+      "signup": "Sign up"
     }
   }
 }
