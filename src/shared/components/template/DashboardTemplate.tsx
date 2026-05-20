@@ -1,15 +1,21 @@
 import { ReactNode } from "react";
-import Navbar from "../organisms/Navbar";
+import DashboardNavbar from "../organisms/DashboardNavbar";
 import SideBar from "../organisms/SideBar";
+import { SidebarProvider } from "@/components/ui/sidebar";
+
 interface Props {
   children: ReactNode;
 }
 export default function DashboardTemplate({ children }: Props) {
   return (
-    <div>
-      <Navbar />
-      {children}
-      <SideBar />
-    </div>
+    <SidebarProvider>
+      <div className="flex flex-col w-full min-h-screen ds-bg">
+        <DashboardNavbar />
+        <div className="flex flex-1 gap-4 p-4">
+          <SideBar />
+          <main className="flex flex-1 flex-col">{children}</main>
+        </div>
+      </div>
+    </SidebarProvider>
   );
 }

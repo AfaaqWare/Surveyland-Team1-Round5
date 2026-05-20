@@ -7,7 +7,7 @@ export const TokenService = {
   setToken: (token: string, expiresDays = 1) => {
     Cookies.set(TOKEN_KEY, token, {
       expires: expiresDays,
-      secure: true,
+      secure: process.env.NODE_ENV === "production", 
       sameSite: "strict",
     });
   },
