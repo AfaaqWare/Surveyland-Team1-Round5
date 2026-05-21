@@ -8,6 +8,8 @@ interface AvatarSectionProps {
   fileInputRef: RefObject<HTMLInputElement | null>;
   onUpload: (e: ChangeEvent<HTMLInputElement>) => void;
   onRemove: () => void;
+  uploadLabel?: string;
+  removeLabel?: string;
 }
 
 export default function AvatarSection({
@@ -15,6 +17,8 @@ export default function AvatarSection({
   fileInputRef,
   onUpload,
   onRemove,
+  uploadLabel = "Upload New Photo",
+  removeLabel = "Remove photo",
 }: AvatarSectionProps) {
   return (
     <div className="flex items-center gap-6 mb-8">
@@ -39,7 +43,7 @@ export default function AvatarSection({
           center={false}
           className="h-10 px-5"
           onClick={() => fileInputRef.current?.click()}>
-          Upload New Photo
+          {uploadLabel}
         </Button>
 
         <Button
@@ -49,7 +53,7 @@ export default function AvatarSection({
           center={false}
           className="h-10 px-5"
           onClick={onRemove}>
-          Remove photo
+          {removeLabel}
         </Button>
       </div>
     </div>

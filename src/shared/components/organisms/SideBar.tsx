@@ -20,24 +20,30 @@ import {
 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { TokenService } from "@/services/tokenService";
-
-const NAV_ITEMS = [
-  { label: "Dashboard", icon: LayoutDashboard, href: "/dashboard" },
-  { label: "Edit Profile", icon: UserRound, href: "/dashboard/profile" },
-  { label: "Survey History", icon: History, href: "/dashboard/history" },
-  { label: "Saved Surveys", icon: BarChart2, href: "/dashboard/saved" },
-  { label: "Notifications", icon: Bell, href: "/dashboard/notifications" },
-  {
-    label: "Survey Preferences",
-    icon: SlidersHorizontal,
-    href: "/dashboard/preferences",
-  },
-  { label: "Account Settings", icon: Settings, href: "/dashboard/settings" },
-];
+import { useTranslations } from "next-intl";
 
 export default function SideBar() {
   const pathname = usePathname();
   const router = useRouter();
+  const t = useTranslations("dashboard.sidebar");
+
+  const NAV_ITEMS = [
+    { label: t("dashboard"), icon: LayoutDashboard, href: "/dashboard" },
+    { label: t("editProfile"), icon: UserRound, href: "/dashboard/profile" },
+    { label: t("surveyHistory"), icon: History, href: "/dashboard/history" },
+    { label: t("savedSurveys"), icon: BarChart2, href: "/dashboard/saved" },
+    { label: t("notifications"), icon: Bell, href: "/dashboard/notifications" },
+    {
+      label: t("surveyPreferences"),
+      icon: SlidersHorizontal,
+      href: "/dashboard/preferences",
+    },
+    {
+      label: t("accountSettings"),
+      icon: Settings,
+      href: "/dashboard/settings",
+    },
+  ];
 
   const handleLogout = () => {
     TokenService.removeToken();
@@ -86,11 +92,11 @@ export default function SideBar() {
             <SidebarMenuItem className="px-3">
               <SidebarMenuButton
                 size="lg"
-                tooltip="Log out"
+                tooltip={t("logout")}
                 className="text-red-500 rounded-xl hover:bg-red-50 hover:text-red-500 h-12"
                 onClick={handleLogout}>
                 <LogOut size={20} className="text-red-500 shrink-0" />
-                <span className="text-[15px]">Log out</span>
+                <span className="text-[15px]">{t("logout")}</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>

@@ -11,6 +11,7 @@ import { useUpdateProfile } from "../../hooks/useUpdateProfile";
 import { useGetProfile } from "../../hooks/useGetProfile";
 import { successAlert, errorAlert } from "@/shared/utils/sweetAlert";
 import { UpdateProfilePayload } from "../../api/updateProfile";
+import { useTranslations } from "next-intl";
 
 const COUNTRIES = [
   "Egypt",
@@ -28,9 +29,9 @@ const COUNTRIES = [
 const LANGUAGES = ["English", "Arabic", "French", "German", "Spanish"];
 
 export default function EditProfileForm() {
+  const t = useTranslations("dashboard.profile");
   const { mutate, isPending } = useUpdateProfile();
   const { data, isLoading } = useGetProfile();
-
 
   const [form, setForm] = useState({
     name: "",
@@ -57,7 +58,6 @@ export default function EditProfileForm() {
     }
   }, [data]);
 
-  // handlers
   const handleChange = (
     e: ChangeEvent<HTMLInputElement | HTMLSelectElement>,
   ) => {
@@ -82,18 +82,18 @@ export default function EditProfileForm() {
     e.preventDefault();
 
     const payload: UpdateProfilePayload = {
-      name: form.name,  
+      name: form.name,
       password: form.password.trim() ? form.password : undefined,
       image: avatarFile || undefined,
     };
-    
+
     if (form.password.trim()) payload.password = form.password;
 
     mutate(payload as any, {
-      onSuccess: () => successAlert("Profile updated successfully!"),
+      onSuccess: () => successAlert(t("successMessage")),
       onError: (error: any) => {
         const msg = error?.response?.data?.message || error?.message;
-        errorAlert(msg || "Failed to update profile.");
+        errorAlert(msg || t("errorMessage"));
       },
     });
   };
@@ -104,10 +104,10 @@ export default function EditProfileForm() {
         {/* Header */}
         <div className="mb-8 text-start">
           <Title size="xl" variant="dark" className="font-semibold mb-2">
-            Account Information
+            {t("title")}
           </Title>
           <Text size="md" variant="secondary" center={false}>
-            Update your personal information to keep your account up to date
+            {t("subtitle")}
           </Text>
         </div>
 
@@ -117,12 +117,14 @@ export default function EditProfileForm() {
           fileInputRef={fileInputRef}
           onUpload={handleAvatarUpload}
           onRemove={handleRemovePhoto}
+          uploadLabel={t("uploadPhoto")}
+          removeLabel={t("removePhoto")}
         />
 
         {/* Form */}
         <form onSubmit={handleSubmit} className="flex flex-col gap-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField label="User Name" htmlFor="name">
+            <FormField label={t("userName")} htmlFor="name">
               <InputForm
                 id="name"
                 type="text"
@@ -134,7 +136,7 @@ export default function EditProfileForm() {
               />
             </FormField>
 
-            <FormField label="Phone Number" htmlFor="phone">
+            <FormField label={t("phoneNumber")} htmlFor="phone">
               <InputForm
                 id="phone"
                 type="tel"
@@ -148,7 +150,7 @@ export default function EditProfileForm() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField label="E-mail" htmlFor="email">
+            <FormField label={t("email")} htmlFor="email">
               <InputForm
                 id="email"
                 type="email"
@@ -161,7 +163,7 @@ export default function EditProfileForm() {
               />
             </FormField>
 
-            <FormField label="Country" htmlFor="country">
+            <FormField label={t("country")} htmlFor="country">
               <SelectField
                 id="country"
                 name="country"
@@ -173,7 +175,7 @@ export default function EditProfileForm() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField label="Password" htmlFor="password">
+            <FormField label={t("password")} htmlFor="password">
               <InputForm
                 id="password"
                 type="password"
@@ -185,7 +187,7 @@ export default function EditProfileForm() {
               />
             </FormField>
 
-            <FormField label="Language" htmlFor="language">
+            <FormField label={t("language")} htmlFor="language">
               <SelectField
                 id="language"
                 name="language"
@@ -205,7 +207,7 @@ export default function EditProfileForm() {
               center={false}
               disabled={isPending}
               className="h-10 px-8 disabled:opacity-50 disabled:cursor-not-allowed">
-              {isPending ? "Saving..." : "Save Changes"}
+              {isPending ? t("saving") : t("saveChanges")}
             </Button>
           </div>
         </form>
