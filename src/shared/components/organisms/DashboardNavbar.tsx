@@ -76,7 +76,6 @@ export default function DashboardNavbar() {
             {/* Dropdown menu */}
             {dropdownOpen && (
               <>
-                {/* Backdrop */}
                 <div
                   className="fixed inset-0 z-40"
                   onClick={() => setDropdownOpen(false)}

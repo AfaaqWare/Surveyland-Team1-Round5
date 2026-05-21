@@ -48,7 +48,7 @@ export default function SideBar() {
     <Sidebar
       collapsible="none"
       className="relative h-full border-none bg-transparent">
-      <div className="flex flex-col h-full bg-white dark:bg-card rounded-2xl shadow-sm">
+      <div className="flex flex-col h-full bg-white dark:bg-card rounded-2xl shadow-sm ml-6 mt-5 mb-5">
         <SidebarContent className="py-4 flex-1">
           <SidebarMenu>
             {NAV_ITEMS.map((item) => {

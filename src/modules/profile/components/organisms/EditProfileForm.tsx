@@ -99,7 +99,7 @@ export default function EditProfileForm() {
   };
 
   return (
-    <div className="w-full max-w-4xl mx-auto">
+    <div className="w-full">
       <div className="ds-bg rounded-2xl shadow-sm p-8">
         {/* Header */}
         <div className="mb-8 text-start">
