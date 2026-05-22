@@ -13,7 +13,7 @@ export default function SectionHow() {
         title={t("homePage.howSection.heading")}
         subtitle={t("homePage.howSection.text")}
       />
-      <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-7">
         {data.map((obj) => (
           <li key={obj.title}>
             <Box title={t(obj.title)} text={t(obj.description)}></Box>
