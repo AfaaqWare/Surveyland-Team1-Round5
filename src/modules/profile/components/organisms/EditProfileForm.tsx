@@ -6,27 +6,11 @@ import Button from "@/shared/components/atoms/Button";
 import InputForm from "@/shared/components/atoms/Input";
 import AvatarSection from "../molecules/AvatarSection";
 import FormField from "../molecules/FormField";
-import SelectField from "../atoms/SelectField";
 import { useUpdateProfile } from "../../hooks/useUpdateProfile";
 import { useGetProfile } from "../../hooks/useGetProfile";
 import { successAlert, errorAlert } from "@/shared/utils/sweetAlert";
 import { UpdateProfilePayload } from "../../api/updateProfile";
 import { useTranslations } from "next-intl";
-
-const COUNTRIES = [
-  "Egypt",
-  "United States",
-  "United Kingdom",
-  "Saudi Arabia",
-  "UAE",
-  "Netherlands Antilles",
-  "Germany",
-  "France",
-  "Canada",
-  "Australia",
-];
-
-const LANGUAGES = ["English", "Arabic", "French", "German", "Spanish"];
 
 export default function EditProfileForm() {
   const t = useTranslations("dashboard.profile");
@@ -35,10 +19,7 @@ export default function EditProfileForm() {
 
   const [form, setForm] = useState({
     name: "",
-    email: "",
-    phone: "",
-    country: "",
-    language: "",
+
     password: "",
   });
 
@@ -135,46 +116,6 @@ export default function EditProfileForm() {
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-4"
               />
             </FormField>
-
-            <FormField label={t("phoneNumber")} htmlFor="phone">
-              <InputForm
-                id="phone"
-                type="tel"
-                name="phone"
-                placeholder="520-631-1454"
-                value={form.phone}
-                onChange={handleChange}
-                className="w-full h-12 ds-bg-form border-none rounded-2xl px-4"
-              />
-            </FormField>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField label={t("email")} htmlFor="email">
-              <InputForm
-                id="email"
-                type="email"
-                name="email"
-                placeholder="Gabriella.McKenzie71@gmail.com"
-                value={form.email}
-                onChange={handleChange}
-                disabled
-                className="w-full h-12 ds-bg-form border-none rounded-2xl px-4 opacity-60"
-              />
-            </FormField>
-
-            <FormField label={t("country")} htmlFor="country">
-              <SelectField
-                id="country"
-                name="country"
-                value={form.country}
-                onChange={handleChange}
-                options={COUNTRIES}
-              />
-            </FormField>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <FormField label={t("password")} htmlFor="password">
               <InputForm
                 id="password"
@@ -184,16 +125,6 @@ export default function EditProfileForm() {
                 onChange={handleChange}
                 placeholder="********"
                 className="w-full h-12 ds-bg-form border-none rounded-2xl px-4 pr-12"
-              />
-            </FormField>
-
-            <FormField label={t("language")} htmlFor="language">
-              <SelectField
-                id="language"
-                name="language"
-                value={form.language}
-                onChange={handleChange}
-                options={LANGUAGES}
               />
             </FormField>
           </div>
@@ -206,7 +137,8 @@ export default function EditProfileForm() {
               size="md"
               center={false}
               disabled={isPending}
-              className="h-10 px-8 disabled:opacity-50 disabled:cursor-not-allowed">
+              className="h-10 px-8 disabled:opacity-50 disabled:cursor-not-allowed"
+            >
               {isPending ? t("saving") : t("saveChanges")}
             </Button>
           </div>

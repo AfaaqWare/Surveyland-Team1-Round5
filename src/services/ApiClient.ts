@@ -13,7 +13,11 @@ class ApiClient {
     return res.data;
   }
   async patch<T>(url: string, data?: unknown): Promise<T> {
-    const res = await axiosInstance.patch<T>(url, data);
+    const res = await axiosInstance.patch<T>(url, data, {
+      headers: {
+        "Content-Type": "multipart/form-data",
+      },
+    });
     return res.data;
   }
   async delete<T>(url: string): Promise<T> {

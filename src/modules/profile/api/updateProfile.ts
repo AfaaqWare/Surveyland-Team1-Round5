@@ -4,7 +4,7 @@ import { ProfileData } from "./getProfile";
 export interface UpdateProfilePayload {
   name?: string;
   password?: string;
-  image?: File;
+  image?: File | string;
 }
 
 export interface UpdateProfileResponse {
