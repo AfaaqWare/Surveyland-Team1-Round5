@@ -412,7 +412,16 @@
     "otp-register": {},
     "forget": {},
     "otp-verify": {},
-    "new-password": {},
+    "new-password": {
+      "title":"Create New Password",
+      "subtitle":"Please enter your new password below. Make sure it’s strong and secure",
+       "text":"Password must be at least 8 characters, include an uppercase letter and a number",
+       "btnLoading":"Loading",
+       "btnReset":"Reset Password",
+       "password":"Password",
+       "confirmPassword":"Confirm Password"
+
+      },
     "done": {},
     "get-profile": {},
     "topbar": {
