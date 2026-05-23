@@ -12,12 +12,10 @@ import {
   FaGithub,
 } from "../../../../../public/assets/icons/icons";
 import { FormEvent, useState } from "react";
-import Link from "next/link";
 import { useSignup } from "../../hooks/useSignup";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
-import { ENV } from "@/config/env";
 
 export default function SignupForm() {
   const { mutate, isPending } = useSignup();

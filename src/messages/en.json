@@ -322,9 +322,9 @@
     },
     "box6": {},
     "box7": {
-    "title": "How secure is my data with SurveyLand ?",
-    "text": "SurveyLand takes the security of your data very seriously. All SurveyLand standalone form links and embed codes are secure (SSL) by default, and we give all users the option to encrypt their data. SurveyLand also adheres to strict European data protection laws by allowing users to store their data on secure German servers if they choose. ."
-  },
+      "title": "How secure is my data with SurveyLand ?",
+      "text": "SurveyLand takes the security of your data very seriously. All SurveyLand standalone form links and embed codes are secure (SSL) by default, and we give all users the option to encrypt their data. SurveyLand also adheres to strict European data protection laws by allowing users to store their data on secure German servers if they choose. ."
+    },
     "box8": {
       "title": "How does SurveyLand work ?",
       "text": "SurveyLand is a powerful online form builder with an intuitive, no-code interface — perfect for those looking for an easy way to create and customize forms. Create your own forms from scratch or pick from 10,000+ different ready-made templates. Use our drag-and-drop builder to craft the perfect form for your business. Integrate with helpful tools and widgets, change fonts and colors, upload branding assets and images, and so much more. When you’re done, share your form via email, link, QR code, or by embedding it in your website or social media platforms.SurveyLand also offers an entire suite of handy tools that can help you make the most of your data. Browse our tools to learn how to collect e-signatures, generate PDFs, share form reports and charts, create your own online store, and so much more.To get started, simply sign up for one of our plans — ranging from our free Starter plan to a variety of paid plans."
@@ -377,20 +377,20 @@
     }
   },
   "auth": {
-    "sign-in":{
-      "signintitle":"SIGN IN",
-      "register":"Or register using your email address",
-      "emailinput":"E-mail",
-      "passwordinput":"Password",
-      "remember":"Remember me?",
-      "forget":"Forget password?",
-      "signinbutton":"SIGN IN",
-      "loading":"Loading...",
-      "title":"New to SurveyLand? Sign up here!",
-      "text":"Become part of our community",
-      "signupbutton":"SIGN UP",
-      "success":"Logged In Successfully",
-      "error":"Error Happened, Try Again"
+    "sign-in": {
+      "signintitle": "SIGN IN",
+      "register": "Or register using your email address",
+      "emailinput": "E-mail",
+      "passwordinput": "Password",
+      "remember": "Remember me?",
+      "forget": "Forget password?",
+      "signinbutton": "SIGN IN",
+      "loading": "Loading...",
+      "title": "New to SurveyLand? Sign up here!",
+      "text": "Become part of our community",
+      "signupbutton": "SIGN UP",
+      "success": "Logged In Successfully",
+      "error": "Error Happened, Try Again"
     },
     "sign-up": {
       "signuptitle": "Create Account",
@@ -409,10 +409,38 @@
       "success": "Signed Up Successfully",
       "error": "Error Happened, Try Again"
     },
+    "otp": {
+      "title": "Verification Code",
+      "text": "Please enter the verification code sent to your email",
+      "back-button": "Back to Sign In",
+      "verify-title": "Verify Your Identity",
+      "code-sent": "We’ve sent a 6-digit code to your email, Please enter it below to verify your account",
+      "resend-timer": "Resend code in {time}",
+      "resend": "Resend Code",
+      "sending": "Sending...",
+      "verify-button": "Verify",
+      "verifying": "Verifying...",
+      "invalid-length": "Please enter a valid 6-digit code",
+      "success": "Email verified successfully!",
+      "error": "Invalid verification code. Please try again.",
+      "resend-success": "A new verification code has been sent to your email",
+      "resend-error": "Failed to resend code. Please try again.",
+      "send-again": "Didn't receive the code? "
+    }
+,
     "otp-register": {},
     "forget": {},
     "otp-verify": {},
-    "new-password": {},
+    "new-password": {
+      "title":"Create New Password",
+      "subtitle":"Please enter your new password below. Make sure it’s strong and secure",
+       "text":"Password must be at least 8 characters, include an uppercase letter and a number",
+       "btnLoading":"Loading",
+       "btnReset":"Reset Password",
+       "password":"Password",
+       "confirmPassword":"Confirm Password"
+
+      },
     "done": {},
     "get-profile": {},
     "topbar": {
@@ -420,6 +448,38 @@
       "apply": "Apply Now",
       "login": "Log in",
       "signup": "Sign up"
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "editProfile": "Edit Profile",
+      "surveyHistory": "Survey History",
+      "savedSurveys": "Saved Surveys",
+      "notifications": "Notifications",
+      "surveyPreferences": "Survey Preferences",
+      "accountSettings": "Account Settings",
+      "logout": "Log out"
+    },
+    "profile": {
+      "title": "Account Information",
+      "subtitle": "Update your personal information to keep your account up to date",
+      "uploadPhoto": "Upload New Photo",
+      "removePhoto": "Remove photo",
+      "userName": "User Name",
+      "phoneNumber": "Phone Number",
+      "email": "E-mail",
+      "country": "Country",
+      "password": "Password",
+      "language": "Language",
+      "saveChanges": "Save Changes",
+      "saving": "Saving...",
+      "successMessage": "Profile updated successfully!",
+      "errorMessage": "Failed to update profile."
+    },
+    "navbar": {
+      "editProfile": "Edit Profile",
+      "logout": "Log out"
     }
   }
 }

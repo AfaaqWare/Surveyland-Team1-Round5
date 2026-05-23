@@ -13,7 +13,7 @@ export default function Pricing() {
         subtitle={t("homePage.fourthSection.pricing.subtitle")}
       />
 
-      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-20 gap-x-16 ">
+      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-20 gap-x-10 ">
         {pricingData.map((price) => (
           <PricingCard
             key={price.id}

@@ -7,7 +7,7 @@ import cardImage4 from "./sec2imgcard4.png";
 import sec2imgcard1 from "./sec2imgcard1.png";
 import sec2imgcard2 from "./sec2imgcard2.png";
 import sec2imgcard3 from "./sec2imgcard3.png";
-import sec2imgcard4 from "./sec2imgcard4.png";  
+import sec2imgcard4 from "./sec2imgcard4.png";
 import education1 from "./education1.png";
 import education2 from "./education2.png";
 import education3 from "./education3.png";
@@ -30,7 +30,15 @@ import sec4imgcard3 from "./sec4imgcard3.png";
 import sec4imgcard4 from "./sec4imgcard4.png";
 import aboutHeroImg from "./about-hero-img.svg";
 import OurMissionImg from "./Rectangle6.svg";
+import team1 from "./team1.png";
+import team2 from "./team2.png";
+import team3 from "./team3.png";
+import team4 from "./team4.png";
 export {
+  team1,
+  team2,
+  team3,
+  team4,
   hero,
   about,
   cardImage1,
@@ -62,5 +70,5 @@ export {
   sec2imgcard1,
   sec2imgcard2,
   sec2imgcard3,
-  sec2imgcard4
+  sec2imgcard4,
 };
