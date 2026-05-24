@@ -2,7 +2,14 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Bell, ChevronDown, UserRound, LogOut, UserCircle, Menu } from "lucide-react";
+import {
+  Bell,
+  ChevronDown,
+  UserRound,
+  LogOut,
+  UserCircle,
+  Menu,
+} from "lucide-react";
 import Logo from "../atoms/logo";
 import NavLink from "../atoms/navbar/NavLink";
 import { Routes } from "@/shared/utils/routes";
@@ -12,6 +19,7 @@ import { useGetProfile } from "@/modules/profile/hooks/useGetProfile";
 import { useProfileContext } from "@/providers/ProfileProvider";
 import { ThemeToggle } from "../atoms/ThemeButton";
 import Images from "../atoms/Images";
+import Button from "../atoms/Button";
 
 interface DashboardNavbarProps {
   showSidebar?: boolean;
@@ -41,19 +49,17 @@ export default function DashboardNavbar({
   return (
     <nav className="ds-bg shadow-sm fixed top-0 z-50 h-20 w-full">
       <div className="ds-container mx-auto flex items-center justify-between py-2 sm:px-10 md:px-0 md:py-4 h-full">
-        
         <div className="flex items-center gap-2">
           {showSidebar && (
-            <button
+            <Button
               onClick={onSidebarToggle}
               className="p-2 rounded-full hover:ds-bg-form transition-colors ds-text-secondary hover:ds-text-primary">
               <Menu size={20} />
-            </button>
+            </Button>
           )}
           <Logo />
         </div>
 
-        {/* Nav links — same as public navbar */}
         <ul className="text-light hidden items-center gap-6 text-base font-medium md:flex">
           {Routes.map((route) => (
             <li key={route.id}>
@@ -65,13 +71,13 @@ export default function DashboardNavbar({
         <div className="flex items-center gap-4">
           <ThemeToggle />
 
-          <button className="relative p-2 rounded-full hover:ds-bg-form transition-colors">
+          <Button className="relative p-2 rounded-full hover:ds-bg-form transition-colors">
             <Bell size={20} className="ds-text-secondary" />
             <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full" />
-          </button>
+          </Button>
 
           <div className="relative">
-            <button
+            <Button
               onClick={() => setDropdownOpen((p) => !p)}
               className="flex items-center gap-2 hover:opacity-80 transition-opacity">
               <span className="hidden sm:block text-base font-medium ds-text-primary">
@@ -96,14 +102,17 @@ export default function DashboardNavbar({
                 size={16}
                 className={`ds-text-secondary transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""}`}
               />
-            </button>
+            </Button>
 
             {dropdownOpen && (
               <>
-                <div className="fixed inset-0 z-40" onClick={() => setDropdownOpen(false)} />
+                <div
+                  className="fixed inset-0 z-40"
+                  onClick={() => setDropdownOpen(false)}
+                />
                 <div className="absolute right-0 mt-2 w-48 ds-bg ds-rounded-lg ds-shadow-md border border-gray-100 dark:border-gray-700 z-50 overflow-hidden">
-                  
-                    <a href="/dashboard/profile"
+                  <a
+                    href="/dashboard/profile"
                     onClick={() => setDropdownOpen(false)}
                     className="flex items-center gap-3 px-4 py-3 ds-text-sm ds-text-secondary hover:ds-bg-form transition-colors">
                     <UserCircle size={16} />

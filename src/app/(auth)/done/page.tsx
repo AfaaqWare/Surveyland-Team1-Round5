@@ -4,6 +4,8 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { CheckCircle } from "lucide-react";
 import Button from "@/shared/components/atoms/Button";
+import Title from "@/shared/components/atoms/Title";
+import Text from "@/shared/components/atoms/Text";
 
 export default function DonePage() {
   const t = useTranslations("auth.done");
@@ -16,11 +18,17 @@ export default function DonePage() {
           <CheckCircle size={40} className="text-green-500" />
         </div>
 
-        <h1 className="text-2xl font-bold ds-text-primary uppercase tracking-wide">
+        <Title
+          size="md"
+          variant="dark"
+          center
+          className="uppercase tracking-wide">
           {t("title")}
-        </h1>
+        </Title>
 
-        <p className="ds-text-secondary ds-text-sm">{t("message")}</p>
+        <Text size="sm" variant="secondary" center>
+          {t("message")}
+        </Text>
 
         <Button
           variant="primary"

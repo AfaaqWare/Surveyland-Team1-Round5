@@ -1,3 +1,4 @@
+import Images from "@/shared/components/atoms/Images";
 import { UserRound } from "lucide-react";
 
 interface AvatarUploadProps {
@@ -13,7 +14,7 @@ export default function AvatarUpload({ avatar, onClick }: AvatarUploadProps) {
       className="relative w-20 h-20 rounded-full overflow-hidden ds-bg-form flex items-center justify-center shrink-0 focus:outline-none"
       aria-label="Change profile photo">
       {avatar ? (
-        <img
+        <Images
           src={avatar}
           alt="profile"
           className="object-cover w-full h-full"
