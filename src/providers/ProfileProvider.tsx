@@ -1,5 +1,10 @@
 "use client";
-import { createContext, useContext, useState, ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useState,
+  ReactNode,
+} from "react";
 
 interface ProfileContextType {
   avatarUrl: string | null;
@@ -9,7 +14,22 @@ interface ProfileContextType {
 const ProfileContext = createContext<ProfileContextType | null>(null);
 
 export function ProfileProvider({ children }: { children: ReactNode }) {
-  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [avatarUrl, setAvatarUrlState] = useState<string | null>(() => {
+    if (typeof window !== "undefined") {
+      return localStorage.getItem("avatarUrl") ?? null;
+    }
+    return null;
+  });
+
+  const setAvatarUrl = (url: string | null) => {
+    setAvatarUrlState(url);
+    if (url) {
+      localStorage.setItem("avatarUrl", url);
+    } else {
+      localStorage.removeItem("avatarUrl");
+    }
+  };
+
   return (
     <ProfileContext.Provider value={{ avatarUrl, setAvatarUrl }}>
       {children}

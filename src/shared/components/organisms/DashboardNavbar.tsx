@@ -22,7 +22,7 @@ export default function DashboardNavbar({
   const router = useRouter();
   const t = useTranslations();
   const { data } = useGetProfile();
-  const { avatarUrl } = useProfileContext();
+  const { avatarUrl, setAvatarUrl } = useProfileContext();
 
   const displayImage =
     avatarUrl ??
@@ -30,7 +30,8 @@ export default function DashboardNavbar({
 
   const handleLogout = () => {
     TokenService.removeToken();
-    router.replace("/sign-in");
+    setAvatarUrl(null);
+    router.replace("/");
   };
 
   return (
