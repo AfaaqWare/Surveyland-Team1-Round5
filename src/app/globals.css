@@ -25,7 +25,6 @@
   *::after {
     box-sizing: border-box;
   }
-
   img,
   svg,
   video {
@@ -36,7 +35,8 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-alt);
   }
 }
 /* -------------------------------------------------- */

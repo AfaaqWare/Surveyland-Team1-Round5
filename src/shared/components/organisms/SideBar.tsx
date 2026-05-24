@@ -1,14 +1,6 @@
 "use client";
 
 import {
-  Sidebar,
-  SidebarContent,
-  SidebarFooter,
-  SidebarMenu,
-  SidebarMenuButton,
-  SidebarMenuItem,
-} from "@/components/ui/sidebar";
-import {
   LayoutDashboard,
   UserRound,
   History,
@@ -22,7 +14,12 @@ import { usePathname, useRouter } from "next/navigation";
 import { TokenService } from "@/services/tokenService";
 import { useTranslations } from "next-intl";
 
-export default function SideBar() {
+interface SideBarProps {
+  isOpen: boolean;
+  onClose: () => void;
+}
+
+export default function SideBar({ isOpen, onClose }: SideBarProps) {
   const pathname = usePathname();
   const router = useRouter();
   const t = useTranslations("dashboard.sidebar");
@@ -47,61 +44,62 @@ export default function SideBar() {
 
   const handleLogout = () => {
     TokenService.removeToken();
-    router.replace("/sign-in");
+    router.replace("/");
   };
 
   return (
-    <Sidebar
-      collapsible="none"
-      className="relative h-full border-none bg-transparent">
-      <div className="flex flex-col h-full bg-white dark:bg-card rounded-2xl shadow-sm ml-6 mt-5 mb-5">
-        <SidebarContent className="py-4 flex-1">
-          <SidebarMenu>
+    <>
+      {isOpen && (
+        <div
+          className="fixed inset-0 z-40 bg-black/40 md:hidden"
+          onClick={onClose}
+        />
+      )}
+
+      {/* Sidebar */}
+      <aside
+        className={`
+    shrink-0 transition-transform duration-300
+    md:relative md:translate-x-0 md:block
+    fixed top-0 left-0 z-50 h-full w-64
+    ${isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
+  `}>
+        <div className="flex flex-col ds-bg rounded-2xl shadow-sm md:ml-6 md:mt-5 md:mb-5 md:h-[calc(100vh-40px)] m-3 md:m-0">
+          <nav className="flex-1 py-4 px-3 flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive = pathname === item.href;
               return (
-                <SidebarMenuItem key={item.href} className="px-3">
-                  <SidebarMenuButton
-                    isActive={isActive}
-                    tooltip={item.label}
-                    size="lg"
-                    className={
+                <a
+                  key={item.href}
+                  href={item.href}
+                  onClick={onClose}
+                  className={`flex items-center gap-3 px-3 h-12 rounded-xl text-[15px] transition-colors
+                    ${
                       isActive
-                        ? "bg-[#E8F8F9] text-[#00B7C1] rounded-xl font-medium hover:bg-[#E8F8F9] hover:text-[#00B7C1] h-12"
-                        : "text-gray-700 dark:text-gray-300 rounded-xl hover:bg-gray-50 dark:hover:bg-gray-800 h-12"
+                        ? "bg-[#E8F8F9] text-[#00B7C1] font-medium dark:bg-[#00B7C1]/10"
+                        : "ds-text-secondary hover:ds-bg-form"
+                    }`}>
+                  <item.icon
+                    size={20}
+                    className={
+                      isActive ? "text-[#00B7C1] shrink-0" : "shrink-0"
                     }
-                    render={<a href={item.href} />}>
-                    <item.icon
-                      size={20}
-                      className={
-                        isActive
-                          ? "text-[#00B7C1] shrink-0"
-                          : "text-gray-500 shrink-0"
-                      }
-                    />
-                    <span className="text-[15px]">{item.label}</span>
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
+                  />
+                  <span>{item.label}</span>
+                </a>
               );
             })}
-          </SidebarMenu>
-        </SidebarContent>
-
-        <SidebarFooter className="pb-4">
-          <SidebarMenu>
-            <SidebarMenuItem className="px-3">
-              <SidebarMenuButton
-                size="lg"
-                tooltip={t("logout")}
-                className="text-red-500 rounded-xl hover:bg-red-50 hover:text-red-500 h-12"
-                onClick={handleLogout}>
-                <LogOut size={20} className="text-red-500 shrink-0" />
-                <span className="text-[15px]">{t("logout")}</span>
-              </SidebarMenuButton>
-            </SidebarMenuItem>
-          </SidebarMenu>
-        </SidebarFooter>
-      </div>
-    </Sidebar>
+          </nav>
+          <div className="pb-4 px-3">
+            <button
+              onClick={handleLogout}
+              className="flex items-center gap-3 w-full px-3 h-12 rounded-xl text-[15px] text-red-500 hover:bg-red-50 dark:hover:bg-red-950 transition-colors">
+              <LogOut size={20} className="shrink-0" />
+              <span>{t("logout")}</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </>
   );
 }
