@@ -10,7 +10,7 @@ export default function DashboardTemplate({ children }: Props) {
   return (
     <SidebarProvider>
       <div className="flex flex-col w-full min-h-screen ds-bg-alt">
-        <DashboardNavbar />
+        <DashboardNavbar showSidebar />
         <div className="flex flex-1 overflow-hidden">
           <div className="hidden md:block shrink-0">
             <SideBar />

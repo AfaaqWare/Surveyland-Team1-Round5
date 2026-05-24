@@ -9,12 +9,24 @@ import { useTranslations } from "next-intl";
 import { TokenService } from "@/services/tokenService";
 import { useGetProfile } from "@/modules/profile/hooks/useGetProfile";
 import { SidebarTrigger } from "@/components/ui/sidebar";
+import { useProfileContext } from "@/providers/ProfileProvider";
 
-export default function DashboardNavbar() {
+interface DashboardNavbarProps {
+  showSidebar?: boolean;
+}
+
+export default function DashboardNavbar({
+  showSidebar = false,
+}: DashboardNavbarProps) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const router = useRouter();
   const t = useTranslations();
   const { data } = useGetProfile();
+  const { avatarUrl } = useProfileContext();
+
+  const displayImage =
+    avatarUrl ??
+    (data?.image && !data.image.includes("empty-user") ? data.image : null);
 
   const handleLogout = () => {
     TokenService.removeToken();
@@ -25,7 +37,9 @@ export default function DashboardNavbar() {
     <nav className="w-full h-20 ds-bg ds-shadow-sm flex items-center px-6 z-10">
       <div className="flex items-center justify-between w-full">
         <div className="flex items-center gap-3">
-          <SidebarTrigger className="ds-text-secondary hover:ds-text-primary" />
+          {showSidebar && (
+            <SidebarTrigger className="ds-text-secondary hover:ds-text-primary" />
+          )}
           <Logo />
         </div>
 
@@ -54,12 +68,11 @@ export default function DashboardNavbar() {
               <span className="hidden sm:block ds-text-sm font-medium ds-text-primary">
                 {data?.name ?? ""}
               </span>
-
-              {data?.image ? (
+              {displayImage ? (
                 <img
-                  src={data.image.replace("https://", "http://")}
-                  alt="avatar"
-                  className="w-9 h-9 rounded-full object-cover"
+                  src={displayImage}
+                  alt="profile"
+                  className="w-9 h-9 rounded-full object-cover shrink-0"
                 />
               ) : (
                 <div className="w-9 h-9 rounded-full ds-bg-form flex items-center justify-center">
