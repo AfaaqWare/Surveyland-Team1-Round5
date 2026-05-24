@@ -1,18 +1,14 @@
 "use client";
-
 import { useApiMutation } from "@/shared/hooks/useApiMutation";
-import CreateUserHossam from "../api/CreateUserHossam";
-import { TokenService } from "@/services/tokenService";
+import NewPassword from "../api/NewPassword";
 import { useQueryClient } from "@tanstack/react-query";
-import { use } from "react";
 
-export function useCreateUserHossam() {
+export default function useNewPassword() {
   const queryClient = useQueryClient();
-
   return useApiMutation({
-    mutationFn: CreateUserHossam,
+    mutationFn: NewPassword,
     options: {
-      onSuccess: (data) => {
+      onSuccess: () => {
         queryClient.invalidateQueries({ queryKey: ["users"] });
       },
     },

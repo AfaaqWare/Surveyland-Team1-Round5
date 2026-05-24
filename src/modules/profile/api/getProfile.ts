@@ -1,10 +1,5 @@
 import ApiClient from "@/services/ApiClient";
 
-export interface getProfilePayload {
-  name: string;
-  password: string;
-  image: string;
-}
 export interface ProfileData {
   id: string;
   email: string;
@@ -20,6 +15,6 @@ export interface GetProfileResponse {
   data: ProfileData;
 }
 
-export function getProfile(payload: getProfilePayload): Promise<ProfileData> {
-  return ApiClient.get<ProfileData>(`/auth/profile`, payload);
+export function getProfile(): Promise<ProfileData> {
+  return ApiClient.get<ProfileData>(`/auth/profile`);
 }

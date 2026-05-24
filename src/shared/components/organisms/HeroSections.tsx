@@ -2,13 +2,13 @@ import Title from "../atoms/Title";
 import Text from "../atoms/Text";
 import Images from "../atoms/Images";
 import Button from "../atoms/Button";
-
+import { StaticImageData } from "next/image";
 interface props {
-  title: string;
+  title: React.ReactNode;
   text: string;
   btn1: string;
   btn2?: string;
-  img: string;
+  img: StaticImageData;
 }
 export default function HeroSections({ title, text, btn1, btn2, img }: props) {
   return (

@@ -9,15 +9,15 @@ import CardText from "../atoms/CardText";
 
 interface CardDataProps {
   img: StaticImageData;
-  alt: string;
+  alt?: string;
   titleKey: string;
   textKey: string;
-  onUseTemplate: () => void;
+  onUseTemplate?: () => void;
 }
 
 export default function CardData({
   img,
-  alt,
+  alt = "",
   titleKey,
   textKey,
   onUseTemplate,

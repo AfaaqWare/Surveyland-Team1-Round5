@@ -409,10 +409,38 @@
       "success": "Signed Up Successfully",
       "error": "Error Happened, Try Again"
     },
+    "otp": {
+      "title": "Verification Code",
+      "text": "Please enter the verification code sent to your email",
+      "back-button": "Back to Sign In",
+      "verify-title": "Verify Your Identity",
+      "code-sent": "We’ve sent a 6-digit code to your email, Please enter it below to verify your account",
+      "resend-timer": "Resend code in {time}",
+      "resend": "Resend Code",
+      "sending": "Sending...",
+      "verify-button": "Verify",
+      "verifying": "Verifying...",
+      "invalid-length": "Please enter a valid 6-digit code",
+      "success": "Email verified successfully!",
+      "error": "Invalid verification code. Please try again.",
+      "resend-success": "A new verification code has been sent to your email",
+      "resend-error": "Failed to resend code. Please try again.",
+      "send-again": "Didn't receive the code? "
+    }
+,
     "otp-register": {},
     "forget": {},
     "otp-verify": {},
-    "new-password": {},
+    "new-password": {
+      "title":"Create New Password",
+      "subtitle":"Please enter your new password below. Make sure it’s strong and secure",
+       "text":"Password must be at least 8 characters, include an uppercase letter and a number",
+       "btnLoading":"Loading",
+       "btnReset":"Reset Password",
+       "password":"Password",
+       "confirmPassword":"Confirm Password"
+
+      },
     "done": {},
     "get-profile": {},
     "topbar": {

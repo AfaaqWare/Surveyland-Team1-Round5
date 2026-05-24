@@ -4,7 +4,6 @@
 
 @import "../styles/variables.css";
 
-
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
