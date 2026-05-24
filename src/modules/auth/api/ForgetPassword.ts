@@ -9,5 +9,5 @@ export interface ForgetPasswordResponse {
 }
 
 export function ForgetPassword(payload: ForgetPasswordPayload): Promise<ForgetPasswordResponse> {
-  return ApiClient.post<ForgetPasswordResponse>(`/auth/forget-password`, payload);
+  return ApiClient.post<ForgetPasswordResponse>(`/auth/forgot-password`, payload);
 }
