@@ -1,10 +1,13 @@
-import LoginForm from "@/modules/auth/components/otp-form";
 import React from "react";
+import AuthTemplate from "@/modules/auth/components/template/AuthTemplate";
+import OTPForgetForm from "@/modules/auth/components/otp-forget-form";
 
-export default function page() {
+export default function Page() {
   return (
-    <div>
-      <LoginForm email="" />
-    </div>
+    
+      <AuthTemplate>
+        <OTPForgetForm />
+      </AuthTemplate>
+   
   );
 }
