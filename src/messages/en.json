@@ -427,8 +427,24 @@
       "resend-error": "Failed to resend code. Please try again.",
       "send-again": "Didn't receive the code? "
     },
-    "otp-register": {},
-    "forget": {},
+
+    }
+,    "otp-register": {},
+    "forget": {
+  "title": "Forgot Password?",
+  "description": "Don't worry, we'll help you reset it.",
+  "email-placeholder": "Enter your email address",
+  "email-required": "Please enter your email address",
+  "email-invalid": "Please enter a valid email address",
+  "send-button": "Send Reset Link",
+  "sending": "Sending...",
+  "success": "Reset link sent successfully! Please check your email",
+  "error": "Failed to send reset link. Please try again",
+  "back-to-login": "Back to Login",
+  "signinbutton": "SIGN IN",
+  "signupbutton": "SIGN UP",
+  "emailinput": "Email"
+    },
     "otp-verify": {},
     "new-password": {
       "title": "Create New Password",
