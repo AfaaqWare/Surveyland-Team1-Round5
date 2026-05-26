@@ -11,11 +11,16 @@ import { useGetProfile } from "../../hooks/useGetProfile";
 import { successAlert, errorAlert } from "@/shared/utils/sweetAlert";
 import { UpdateProfilePayload } from "../../api/updateProfile";
 import { useTranslations } from "next-intl";
+import { useQueryClient } from "@tanstack/react-query";
+import { useProfileContext } from "@/providers/ProfileProvider";
 
 export default function EditProfileForm() {
+  const { setAvatarUrl } = useProfileContext();
+
   const t = useTranslations("dashboard.profile");
   const { mutate, isPending } = useUpdateProfile();
   const { data, isLoading } = useGetProfile();
+  const queryClient = useQueryClient();
 
   const [form, setForm] = useState({
     name: "",
@@ -27,17 +32,17 @@ export default function EditProfileForm() {
   const [avatarFile, setAvatarFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
-    if (data) {
-      setForm((prev) => ({
-        ...prev,
-        name: data.name ?? "",
-        email: data.email ?? "",
-      }));
-      const imageUrl = data.image?.replace("https://", "http://");
-      setAvatar(imageUrl ?? null);
-    }
-  }, [data]);
+ useEffect(() => {
+   if (data) {
+     setForm((prev) => ({
+       ...prev,
+       name: data.name ?? "",
+       email: data.email ?? "",
+     }));
+     const imageUrl = data.image?.includes("empty-user") ? null : data.image;
+     setAvatar(imageUrl ?? null);
+   }
+ }, [data]);
 
   const handleChange = (
     e: ChangeEvent<HTMLInputElement | HTMLSelectElement>,
@@ -50,12 +55,17 @@ export default function EditProfileForm() {
     if (!file) return;
     setAvatarFile(file);
     const reader = new FileReader();
-    reader.onload = () => setAvatar(reader.result as string);
+    reader.onload = () => {
+      const url = reader.result as string;
+      setAvatar(url);
+      setAvatarUrl(url);
+    };
     reader.readAsDataURL(file);
   };
 
   const handleRemovePhoto = () => {
     setAvatar(null);
+    setAvatarUrl(null);
     if (fileInputRef.current) fileInputRef.current.value = "";
   };
 
@@ -70,10 +80,17 @@ export default function EditProfileForm() {
 
     if (form.password.trim()) payload.password = form.password;
 
-    mutate(payload as any, {
-      onSuccess: () => successAlert(t("successMessage")),
-      onError: (error: any) => {
-        const msg = error?.response?.data?.message || error?.message;
+    mutate(payload as UpdateProfilePayload, {
+      onSuccess: () => {
+        queryClient.invalidateQueries({ queryKey: ["profile"] });
+        successAlert(t("successMessage"));
+      },
+      onError: (
+        error: Error & { response?: { data?: { message?: string } } },
+      ) => {
+        const msg =
+          (error as { response?: { data?: { message?: string } } })?.response
+            ?.data?.message || error?.message;
         errorAlert(msg || t("errorMessage"));
       },
     });

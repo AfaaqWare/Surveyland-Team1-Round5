@@ -6,8 +6,9 @@ import { NextIntlClientProvider } from "next-intl";
 import LocalSwitcher from "@/shared/components/atoms/LocalSwitcher";
 import { changeLocaleAction } from "@/i18n/locale";
 import { cn } from "@/lib/utils";
+import ConditionalNavbar from "@/shared/components/organisms/ConditionalNav";
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'});
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -26,10 +27,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={cn("font-sans", inter.variable)}>
-      <body className={`${inter.variable} ${poppins.variable}  antialiased`}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={cn("font-sans", inter.variable)}>
+      <body className={`${inter.variable} ${poppins.variable} antialiased`}>
         <AppProviders>
           <NextIntlClientProvider>
+            <ConditionalNavbar />
             {children}
             <LocalSwitcher changeLocaleAction={changeLocaleAction} />
           </NextIntlClientProvider>
