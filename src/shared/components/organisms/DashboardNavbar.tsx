@@ -52,8 +52,11 @@ export default function DashboardNavbar({
         <div className="flex items-center gap-2">
           {showSidebar && (
             <Button
+              variant="ghost"
+              center={false}
+              size="sm"
               onClick={onSidebarToggle}
-              className="p-2 rounded-full hover:ds-bg-form transition-colors ds-text-secondary hover:ds-text-primary">
+              className="p-2 rounded-full hover:ds-bg-form ds-text-secondary hover:ds-text-primary">
               <Menu size={20} />
             </Button>
           )}
@@ -71,19 +74,25 @@ export default function DashboardNavbar({
         <div className="flex items-center gap-4">
           <ThemeToggle />
 
-          <Button className="relative p-2 rounded-full hover:ds-bg-form transition-colors">
+          <Button
+            variant="ghost"
+            center={false}
+            size="sm"
+            className="relative p-2 rounded-full hover:ds-bg-form">
             <Bell size={20} className="ds-text-secondary" />
             <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full" />
           </Button>
 
           <div className="relative">
             <Button
+              variant="ghost"
+              center={false}
+              size="sm"
               onClick={() => setDropdownOpen((p) => !p)}
-              className="flex items-center gap-2 hover:opacity-80 transition-opacity">
+              className="flex items-center gap-2 hover:opacity-80">
               <span className="hidden sm:block text-base font-medium ds-text-primary">
                 {data?.name ?? ""}
               </span>
-
               {displayImage ? (
                 <Images
                   src={displayImage}
@@ -97,7 +106,6 @@ export default function DashboardNavbar({
                   <UserRound size={16} className="ds-text-secondary" />
                 </div>
               )}
-
               <ChevronDown
                 size={16}
                 className={`ds-text-secondary transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""}`}

@@ -18,8 +18,13 @@ export default function DashboardTemplate({ children }: Props) {
         showSidebar
         onSidebarToggle={() => setSidebarOpen((p) => !p)}
       />
-      <div className="flex flex-1 overflow-hidden">
-        <SideBar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+      <div className="flex flex-1 pt-20 overflow-hidden h-screen">
+        <div className="hidden md:flex flex-col h-full sticky top-20 self-start">
+          <SideBar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+        </div>
+        <div className="md:hidden">
+          <SideBar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+        </div>
         <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
       </div>
     </div>
