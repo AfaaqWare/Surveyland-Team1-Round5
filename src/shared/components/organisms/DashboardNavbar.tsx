@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   Bell,
@@ -35,6 +35,12 @@ export default function DashboardNavbar({
   const t = useTranslations();
   const { data } = useGetProfile();
   const { avatarUrl, setAvatarUrl } = useProfileContext();
+
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const displayImage =
     avatarUrl ??
@@ -93,7 +99,7 @@ export default function DashboardNavbar({
               <span className="hidden sm:block text-base font-medium ds-text-primary">
                 {data?.name ?? ""}
               </span>
-              {displayImage ? (
+              {mounted && displayImage ? (
                 <Images
                   src={displayImage}
                   alt="avatar"
