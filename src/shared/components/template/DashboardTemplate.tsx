@@ -20,7 +20,10 @@ export default function DashboardTemplate({ children }: Props) {
       />
       <div className="flex flex-1 pt-20 overflow-hidden h-screen">
         <div className="hidden md:flex flex-col h-full sticky top-20 self-start">
-          <SideBar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+          <SideBar
+            isOpen={sidebarOpen}
+            onClose={() => setSidebarOpen(false)}
+          />{" "}
         </div>
         <div className="md:hidden">
           <SideBar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
