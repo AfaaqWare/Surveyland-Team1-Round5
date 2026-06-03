@@ -10,7 +10,7 @@
     --color-primary-300: #d6f2f5;
     --color-primary-600: #31d3dc;
     --color-primary-900: #a0e4ef;
-    --color-secondary: #ffa630;
+    --color-orange: #ffa630;
 
     /* UI Backgrounds */
     --color-bg: #ffffff;
@@ -110,13 +110,13 @@
     --hero-text-max-width: 418px;
   }
   /* Dark Variant */
- .dark {
-  --color-bg: var(--color-bg-dark);
-  --color-bg-alt: var(--color-bg-alt-dark);
-  --color-form: var(--color-form-dark);
-  --color-text-primary: var(--color-text-primary-dark);
-  --color-text-secondary: var(--color-text-secondary-dark);
-  --color-text-disabled: var(--color-text-disabled-dark);
-  --color-text-white: #1e1f24;
-}
+  .dark {
+    --color-bg: var(--color-bg-dark);
+    --color-bg-alt: var(--color-bg-alt-dark);
+    --color-form: var(--color-form-dark);
+    --color-text-primary: var(--color-text-primary-dark);
+    --color-text-secondary: var(--color-text-secondary-dark);
+    --color-text-disabled: var(--color-text-disabled-dark);
+    --color-text-white: #1e1f24;
+  }
 }

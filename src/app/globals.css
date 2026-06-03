@@ -79,6 +79,9 @@
   .ds-bg-primary {
     background-color: var(--color-primary);
   }
+  .ds-bg-orange {
+    background-color: var(--color-orange);
+  }
   .ds-bg {
     background-color: var(--color-bg);
   }
