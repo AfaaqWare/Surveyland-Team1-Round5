@@ -88,7 +88,7 @@ const Button = ({
     primary:
       "ds-bg-primary text-white capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     secondary:
-      "border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
+      "ds-bg-secondary border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
     ghost: "ds-text-primary capitalize cursor-pointer",
     outline1:
       "border-2 ds-text-alt  capitalize focus:ring-primary-500 cursor-pointer",

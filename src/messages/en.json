@@ -497,6 +497,24 @@
     "navbar": {
       "editProfile": "Edit Profile",
       "logout": "Log out"
+    },
+    "CommentBoxFirstQuestion":{
+      "AddQuestion":"Add question type Text Area (Comment Box)",
+      "View":"View Plans",
+      "CreateSurvey":"Create Survey",
+      "AddLogo":"Add Logo",
+      "Explaining":"Explaining Physics Concepts",
+      "Edit":"Edit",
+      "Q1":"Q1",
+      "Placeholder":"Enter Your Question",
+      "Comment":"Comment Box",
+      "Next":"NEXT QUESTION",
+      "Cancel":"CANCEL",
+      "Save":"SAVE",
+      "CreatingSucceeded":"The Question Created Successfully",
+      "CreatingFailed":"The Question Failed To Create",
+      "DeletingSucceeded":"The Question Deleted Successfully",
+      "DeletingFailed":"The Question Failed To Delete"
     }
   }
 }
