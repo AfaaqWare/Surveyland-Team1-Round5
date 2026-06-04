@@ -1,7 +1,7 @@
 // config/env.ts
 export const ENV = {
   DEV_MODE: "development",
-  API_URL: "http://survey.afaaqware.com/api",
+  API_URL: "https://survey.afaaqware.com/api",
   API_TIMEOUT: 10000,
   APP_NAME: "ُSurvey land",
   APP_VERSION: "1.0.0",

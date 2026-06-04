@@ -110,13 +110,13 @@
     --hero-text-max-width: 418px;
   }
   /* Dark Variant */
-  :root.dark {
-    --color-bg: var(--color-bg-dark);
-    --color-bg-alt: var(--color-bg-alt-dark);
-    --color-form: var(--color-form-dark);
-    --color-text-primary: var(--color-text-primary-dark);
-    --color-text-secondary: var(--color-text-secondary-dark);
-    --color-text-disabled: var(--color-text-disabled-dark);
-    --color-text-white: #1e1f24;
-  }
+ .dark {
+  --color-bg: var(--color-bg-dark);
+  --color-bg-alt: var(--color-bg-alt-dark);
+  --color-form: var(--color-form-dark);
+  --color-text-primary: var(--color-text-primary-dark);
+  --color-text-secondary: var(--color-text-secondary-dark);
+  --color-text-disabled: var(--color-text-disabled-dark);
+  --color-text-white: #1e1f24;
+}
 }

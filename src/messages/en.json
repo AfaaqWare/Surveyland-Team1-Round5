@@ -427,29 +427,46 @@
       "resend-error": "Failed to resend code. Please try again.",
       "send-again": "Didn't receive the code? "
     }
-,
-    "otp-register": {},
-    "forget": {},
-    "otp-verify": {},
-    "new-password": {
-      "title":"Create New Password",
-      "subtitle":"Please enter your new password below. Make sure it’s strong and secure",
-       "text":"Password must be at least 8 characters, include an uppercase letter and a number",
-       "btnLoading":"Loading",
-       "btnReset":"Reset Password",
-       "password":"Password",
-       "confirmPassword":"Confirm Password"
-
-      },
-    "done": {},
-    "get-profile": {},
-    "topbar": {
-      "text": "Don’t have account?",
-      "apply": "Apply Now",
-      "login": "Log in",
-      "signup": "Sign up"
-    }
   },
+  "otp-register": {},
+  "forget": {
+    "title": "Forgot Password?",
+    "description": "Don't worry, we'll help you reset it.",
+    "email-placeholder": "Enter your email address",
+    "email-required": "Please enter your email address",
+    "email-invalid": "Please enter a valid email address",
+    "send-button": "Send Reset Link",
+    "sending": "Sending...",
+    "success": "Reset link sent successfully! Please check your email",
+    "error": "Failed to send reset link. Please try again",
+    "back-to-login": "Back to Login",
+    "signinbutton": "SIGN IN",
+    "signupbutton": "SIGN UP",
+    "emailinput": "Email"
+  },
+  "otp-verify": {},
+  "new-password": {
+    "title": "Create New Password",
+    "subtitle": "Please enter your new password below. Make sure it’s strong and secure",
+    "text": "Password must be at least 8 characters, include an uppercase letter and a number",
+    "btnLoading": "Loading",
+    "btnReset": "Reset Password",
+    "password": "Password",
+    "confirmPassword": "Confirm Password"
+  },
+  "done": {
+    "title": "Done",
+    "message": "Password reset complete! Use the button below to log in.",
+    "button": "Return to Login"
+  },
+  "get-profile": {},
+  "topbar": {
+    "text": "Don’t have account?",
+    "apply": "Apply Now",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+
   "dashboard": {
     "sidebar": {
       "dashboard": "Dashboard",

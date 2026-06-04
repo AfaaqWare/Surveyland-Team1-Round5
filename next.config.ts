@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
         protocol: "https" as const,
         hostname: "survey.afaaqware.com",
       },
+      {
+        protocol: "https" as const,
+        hostname: "pub-0c119b6b44b743258bcfdf8aa340f009.r2.dev",
+      },
     ],
   },
 };
