@@ -14,7 +14,9 @@ interface ForgotPasswordFormProps {
   onBack?: () => void;
 }
 
-export default function ForgotPasswordForm({ onBack }: ForgotPasswordFormProps) {
+export default function ForgotPasswordForm({
+  onBack,
+}: ForgotPasswordFormProps) {
   const t = useTranslations();
   const router = useRouter();
   const locale = useLocale(); // ✅ add this
@@ -40,23 +42,24 @@ export default function ForgotPasswordForm({ onBack }: ForgotPasswordFormProps) 
     forgotPassword(
       { email },
       {
-onSuccess: (response) => {
-  if (response.success) {
-    // Store the OTP from the response
-    if (response.data?.otp) {
-      sessionStorage.setItem("actual_otp", response.data.otp);
-      console.log("OTP stored:", response.data.otp);
-    }
-    
-    successAlert(response.message || t("auth.forget.success"));
-    sessionStorage.setItem("resetEmail", email);
-    router.push(`/otp-forget?email=${encodeURIComponent(email)}`);
-  } else {
-    errorAlert(response.message || t("auth.forget.error"));
-  }
-},
+        onSuccess: (response) => {
+          if (response.success) {
+            // Store the OTP from the response
+            if (response.data?.otp) {
+              sessionStorage.setItem("actual_otp", response.data.otp);
+              console.log("OTP stored:", response.data.otp);
+            }
+
+            successAlert(response.message || t("auth.forget.success"));
+            sessionStorage.setItem("resetEmail", email);
+            router.push(`/otp-forget?email=${encodeURIComponent(email)}`);
+          } else {
+            errorAlert(response.message || t("auth.forget.error"));
+          }
+        },
         onError: (error: any) => {
-          const errorMessage = error?.response?.data?.message || t("auth.forget.error");
+          const errorMessage =
+            error?.response?.data?.message || t("auth.forget.error");
           errorAlert(errorMessage);
         },
       },
@@ -112,7 +115,9 @@ onSuccess: (response) => {
                 className="w-full md:w-100 h-10 ds-text-white cursor-pointer"
                 disabled={isPending || !email}
               >
-                {isPending ? t("auth.forget.sending") : t("auth.forget.send-button")}
+                {isPending
+                  ? t("auth.forget.sending")
+                  : t("auth.forget.send-button")}
               </Button>
 
               {onBack && (
