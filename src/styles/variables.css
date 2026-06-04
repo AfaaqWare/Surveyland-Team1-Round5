@@ -24,6 +24,9 @@
     --color-text-alt: #00b7c1;
     --color-text-disabled: #80828d;
 
+    /* border */
+    --color-border-gray: #d9d9d9;
+
     /* Dark Mode */
     --color-bg-dark: #252728;
     --color-bg-alt-dark: #1c1c1d;

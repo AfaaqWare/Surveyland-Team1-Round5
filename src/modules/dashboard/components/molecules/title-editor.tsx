@@ -17,7 +17,12 @@ export default function TitleEditor() {
   return (
     <div className="ds-bg py-3.5 px-4.5 rounded-md w-full flex items-center justify-between">
       {isEditMode ? (
-        <Input type="text" className="max-w-md" onChange={inputHandler} />
+        <Input
+          type="text"
+          value={title}
+          className="max-w-md px-3"
+          onChange={inputHandler}
+        />
       ) : (
         <span>{title}</span>
       )}
