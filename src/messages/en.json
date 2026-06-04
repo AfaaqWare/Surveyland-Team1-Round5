@@ -497,6 +497,23 @@
     "navbar": {
       "editProfile": "Edit Profile",
       "logout": "Log out"
+    },
+    "header": {
+      "title": "Choose the type of question  in Survey",
+      "btn1": "View Plans",
+      "btn2": "Create Survey"
+    },
+    "addCoverBtn": "Add Cover",
+    "titleEditor": {
+      "untitled": "untitled",
+      "edit": "Edit",
+      "save": "Save"
+    },
+    "question": {
+      "q": "Q",
+      "placeholder": "Enter Your Question",
+      "multi": "Multi Choice    ",
+      "comment": "Comment Box"
     }
   }
 }
