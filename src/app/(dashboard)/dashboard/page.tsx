@@ -1,5 +1,5 @@
 import React from "react";
-import SurveyList from "@/modules/surveys/components/organisms/SurveyList";
+import SurveyList from "@/modules/dashboard/surveys/components/organisms/SurveyList";
 
 export default function page() {
   return (
