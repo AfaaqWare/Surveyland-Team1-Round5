@@ -51,7 +51,7 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
     <>
       {isOpen && (
         <div
-          className="fixed inset-x-0 top-16 bottom-0 z-40 bg-black/40 md:hidden"
+          className="fixed inset-0 z-40 bg-black/40 md:hidden"
           onClick={onClose}
         />
       )}
