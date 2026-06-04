@@ -57,14 +57,16 @@ export default function DashboardNavbar({
       <div className="ds-container mx-auto flex items-center justify-between py-2 sm:px-10 md:px-0 md:py-4 h-full">
         <div className="flex items-center gap-2">
           {showSidebar && (
-            <Button
-              variant="ghost"
-              center={false}
-              size="sm"
-              onClick={onSidebarToggle}
-              className="p-2 rounded-full hover:ds-bg-form ds-text-secondary hover:ds-text-primary">
-              <Menu size={20} />
-            </Button>
+            <div className="md:hidden">
+              <Button
+                variant="ghost"
+                center={false}
+                size="sm"
+                onClick={onSidebarToggle}
+                className="p-2 rounded-full hover:ds-bg-form ds-text-secondary hover:ds-text-primary">
+                <Menu size={20} />
+              </Button>
+            </div>
           )}
           <Logo />
         </div>
@@ -78,8 +80,9 @@ export default function DashboardNavbar({
         </ul>
 
         <div className="flex items-center gap-4">
-          <ThemeToggle />
-
+          <div className="hidden md:block">
+            <ThemeToggle />
+          </div>
           <Button
             variant="ghost"
             center={false}
