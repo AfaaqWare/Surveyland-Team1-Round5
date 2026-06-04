@@ -2,10 +2,12 @@
 import React, { useState } from "react";
 import Button from "@/shared/components/atoms/Button";
 import Input from "@/shared/components/atoms/Input";
+import { useTranslations } from "next-intl";
 
 export default function TitleEditor() {
   const [isEditMode, setIsEditMode] = useState(false);
-  const [title, setTitle] = useState("untitled");
+  const t = useTranslations();
+  const [title, setTitle] = useState(t("dashboard.titleEditor.untitled"));
 
   function inputHandler(e) {
     setTitle(e.target.value);
@@ -27,7 +29,9 @@ export default function TitleEditor() {
         <span>{title}</span>
       )}
       <Button size="md" onClick={btnHandler}>
-        {isEditMode ? "Save" : "Edit"}
+        {isEditMode
+          ? t("dashboard.titleEditor.save")
+          : t("dashboard.titleEditor.edit")}
       </Button>
     </div>
   );

@@ -4,10 +4,12 @@ import { useRef, useState } from "react";
 import Button from "@/shared/components/atoms/Button";
 import Image from "next/image";
 import addCoverIcon from "@/assets/icons/add-cover.svg";
+import { useTranslations } from "next-intl";
 
 export default function AddCoverBtn() {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [file, setFile] = useState();
+  const t = useTranslations();
 
   const handleButtonClick = () => {
     fileInputRef.current?.click();
@@ -32,7 +34,8 @@ export default function AddCoverBtn() {
           variant="ghost"
           onClick={handleButtonClick}
         >
-          <Image src={addCoverIcon} alt="image icon" /> <span>Add Cover</span>
+          <Image src={addCoverIcon} alt="image icon" />{" "}
+          <span>{t("dashboard.addCoverBtn")}</span>
         </Button>
         {file ? <span>{file.name}</span> : ""}
       </div>
