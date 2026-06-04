@@ -5,6 +5,10 @@ import { useSurveys } from "../../hooks/useSurvey";
 import { Survey } from "../../api/survey.api";
 import SurveyCard from "./SurveyCard";
 
+import Images from "@/shared/components/atoms/Images";
+import Text from "@/shared/components/atoms/Text";
+import Title from "@/shared/components/atoms/Title";
+import Button from "@/shared/components/atoms/Button";
 function SurveyCardSkeleton() {
   return (
     <div
@@ -22,21 +26,44 @@ function SurveyCardSkeleton() {
   );
 }
 
+function EmptyState() {
+  return (
+    <div className="flex flex-col items-center justify-center py-16 gap-5">
+      <Images
+        src="/images/notFound.jpeg"
+        alt="No surveys yet"
+        className="w-72 h-auto"
+      />
+      <div className="text-center space-y-1">
+        <Title className="ds-text-base font-semibold ds-text">
+          No surveys yet
+        </Title>
+        <Text className="ds-text-sm ds-text-secondary">
+          No surveys have been created. To create surveys, click "Create Survey"
+        </Text>
+      </div>
+      <Button className="px-5 py-2 ds-rounded-md ds-text-sm font-medium text-white bg-[var(--color-primary)] hover:opacity-90 transition-opacity">
+        Create Survey
+      </Button>
+    </div>
+  );
+}
+
 export default function SurveyList() {
   const { surveys, isLoading, isError } = useSurveys();
   const [selected, setSelected] = useState<Set<string>>(new Set());
 
-function toggleSelect(id: string) {
-  setSelected((prev) => {
-    const next = new Set(prev);
-    if (next.has(id)) {
-      next.delete(id);
-    } else {
-      next.add(id);
-    }
-    return next;
-  });
-}
+  function toggleSelect(id: string) {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) {
+        next.delete(id);
+      } else {
+        next.add(id);
+      }
+      return next;
+    });
+  }
 
   function handleSend(survey: Survey) {
     console.log("Send survey:", survey.id);
@@ -64,7 +91,7 @@ function toggleSelect(id: string) {
     );
   }
 
-  if (surveys.length === 0) return null; // empty state 
+  if (surveys.length === 0) return <EmptyState />;
 
   return (
     <div className="space-y-3">
