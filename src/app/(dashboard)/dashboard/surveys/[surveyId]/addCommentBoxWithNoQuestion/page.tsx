@@ -1,18 +1,16 @@
-import QuestionForm from "@/modules/survey/components/QuestionForm";
+import QuestionForm from "@/modules/dashboard/survey/components/organisms/QuestionForm";
 
 interface PageProps {
-    params:{
-        surveyId:string;
-    }
+  params: {
+    surveyId: string;
+  };
 }
 
-export default async function AddCommentBoxWithNoQuestion({params}:PageProps){
-    const {surveyId}=await params;
-    return(
-        <div>
-            
-            <QuestionForm surveyId={surveyId}/>
-        </div>
-
-    );
+export default async function page({ params }: PageProps) {
+  const { surveyId } = await params;
+  return (
+    <div>
+      <QuestionForm surveyId={surveyId} />
+    </div>
+  );
 }

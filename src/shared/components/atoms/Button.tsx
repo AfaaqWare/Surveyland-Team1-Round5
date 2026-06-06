@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children?: ReactNode;
-  variant?: "primary" | "secondary" | "ghost" | "outline1";
+  variant?: "primary" | "secondary" | "ghost" | "outline1" | "orange";
   tag?: "button" | "link";
   href?: string;
   size?: "sm" | "md" | "lg" | "xl";
@@ -87,8 +87,10 @@ const Button = ({
   const variants = {
     primary:
       "ds-bg-primary text-white capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
-    secondary:
-      "ds-bg-secondary border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
+     orange:
+      "ds-bg-orange text-white capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
+      secondary:
+      "border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
     ghost: "ds-text-primary capitalize cursor-pointer",
     outline1:
       "border-2 ds-text-alt  capitalize focus:ring-primary-500 cursor-pointer",
