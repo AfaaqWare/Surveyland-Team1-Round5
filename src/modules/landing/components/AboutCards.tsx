@@ -1,4 +1,3 @@
-
 import CardData from "@/shared/components/molecules/CardData";
 import { aboutCardsData } from "@/shared/utils/aboutCardsData";
 

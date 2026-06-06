@@ -26,13 +26,10 @@ export const HeroContent = ({
         width && `w-[${width}px]`,
       )}
     >
-      <Title
-        variant="dark"
-        className="leading-normal font-semibold  w-[77%] md:w-full"
-      >
+      <Title variant="dark" className="leading-normal font-semibold  ">
         {title}
       </Title>
-      <Text size="lg" center={false} className="w-114 h-22.5">
+      <Text size="lg" center={false} className=" h-22.5">
         {text}
       </Text>
       <CTAButtons textB1={textB1} textB2={textB2} />

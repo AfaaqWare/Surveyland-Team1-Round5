@@ -252,7 +252,13 @@
         }
       }
     },
-    "btn": "Join team"
+    "btn": "Join team",
+    "heroSection3": {
+      "heading": "Team Leader",
+      "title": "Join the team",
+      "description": "Founded in 2012, Typeform is now a remote-first company with an  international team of over 250 employees. We offer competitive  compensation, benefits, and career opportunites to support your  professional growth.",
+      "ctaBtn": "Browse Open Roles"
+    }
   },
   "faqsPage": {
     "header": {

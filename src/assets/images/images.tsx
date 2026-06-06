@@ -1,5 +1,5 @@
 import hero from "./heroimage.png";
-import about from "./aboutimage.svg";
+import hero1 from "./hero1.svg";
 import cardImage1 from "./sec2imgcard1.png";
 import cardImage2 from "./sec2imgcard2.png";
 import cardImage3 from "./sec2imgcard3.png";
@@ -34,13 +34,15 @@ import team1 from "./team1.png";
 import team2 from "./team2.png";
 import team3 from "./team3.png";
 import team4 from "./team4.png";
+import aboutHeroSection2 from "./AboutHeroSection.png";
 export {
+  aboutHeroSection2,
+  hero1,
   team1,
   team2,
   team3,
   team4,
   hero,
-  about,
   cardImage1,
   cardImage2,
   cardImage3,
