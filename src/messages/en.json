@@ -520,6 +520,18 @@
       "placeholder": "Enter Your Question",
       "multi": "Multi Choice    ",
       "comment": "Comment Box"
+    },
+    "CommentQuestionsPreview":{
+      "preview":"Preview Question",
+      "view":"View Plans",
+      "create":"Create Survey",
+      "addLogo":"Add Logo",
+      "explain":"Explaining Physics Concepts",
+      "edit":"Edit",
+      "done":"Done",
+      "send":"Send Survey",
+      "publishSucceeded":"Survey Is Published Successfully",
+      "publishFailed":"Publishing Survey Is Failed,Try Again"
     }
   }
 }

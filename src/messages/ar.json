@@ -522,6 +522,18 @@
       "placeholder": "أدخل سؤالك",
       "multi": "خيارات متعددة",
       "comment": "مربع تعليق"
+    },
+    "CommentQuestionsPreview": {
+    "preview": "معاينة السؤال",
+    "view": "عرض الخطط",
+    "create": "إنشاء استبيان",
+    "addLogo": "إضافة شعار",
+    "explain": "شرح مفاهيم الفيزياء",
+    "edit": "تعديل",
+    "done": "تم",
+    "send": "إرسال الاستبيان",
+    "publishSucceeded":"تم نشر الاستبيان بنجاح",
+    "publishFailed":"لقد فشل نشر الاستبيان,حاول مرة اخري"
     }
   }
 }
