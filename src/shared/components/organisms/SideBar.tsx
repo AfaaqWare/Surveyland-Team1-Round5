@@ -51,7 +51,7 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
     <>
       {isOpen && (
         <div
-          className="fixed inset-x-0 top-16 bottom-0 z-40 bg-black/40 md:hidden"
+          className="fixed inset-0 z-40 bg-black/40 md:hidden"
           onClick={onClose}
         />
       )}
@@ -77,14 +77,14 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
                   className={`flex items-center gap-3 px-3 h-12 rounded-xl text-[15px] transition-colors
                     ${
                       isActive
-                        ? "bg-[#E8F8F9] text-[#00B7C1] font-medium dark:bg-[#00B7C1]/10"
+                        ? "ds-bg ds-text-primary font-medium dark:bg-[#00B7C1]/10"
                         : "ds-text-secondary hover:ds-bg-form"
                     }`}
                 >
                   <item.icon
                     size={20}
                     className={
-                      isActive ? "text-[#00B7C1] shrink-0" : "shrink-0"
+                      isActive ? "ds-text-primary shrink-0" : "shrink-0"
                     }
                   />
                   <span>{item.label}</span>

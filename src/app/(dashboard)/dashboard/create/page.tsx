@@ -1,4 +1,3 @@
-import React from "react";
 import DashboardHeader from "@/modules/dashboard/components/molecules/dashboard-header";
 import AddCoverBtn from "@/modules/dashboard/components/molecules/add-cover-btn";
 import TitleEditor from "@/modules/dashboard/components/molecules/title-editor";

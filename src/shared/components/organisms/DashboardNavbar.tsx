@@ -63,7 +63,8 @@ export default function DashboardNavbar({
                 center={false}
                 size="sm"
                 onClick={onSidebarToggle}
-                className="p-2 rounded-full hover:ds-bg-form ds-text-secondary hover:ds-text-primary">
+                className="p-2 rounded-full hover:ds-bg-form ds-text-secondary hover:ds-text-primary"
+              >
                 <Menu size={20} />
               </Button>
             </div>
@@ -87,7 +88,8 @@ export default function DashboardNavbar({
             variant="ghost"
             center={false}
             size="sm"
-            className="relative p-2 rounded-full hover:ds-bg-form">
+            className="relative p-2 rounded-full hover:ds-bg-form"
+          >
             <Bell size={20} className="ds-text-secondary" />
             <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full" />
           </Button>
@@ -98,7 +100,8 @@ export default function DashboardNavbar({
               center={false}
               size="sm"
               onClick={() => setDropdownOpen((p) => !p)}
-              className="flex items-center gap-2 hover:opacity-80">
+              className="flex items-center gap-2 hover:opacity-80"
+            >
               <span className="hidden sm:block text-base font-medium ds-text-primary">
                 {data?.name ?? ""}
               </span>
@@ -131,14 +134,16 @@ export default function DashboardNavbar({
                   <a
                     href="/dashboard/profile"
                     onClick={() => setDropdownOpen(false)}
-                    className="flex items-center gap-3 px-4 py-3 ds-text-sm ds-text-secondary hover:ds-bg-form transition-colors">
+                    className="flex items-center gap-3 px-4 py-3 ds-text-sm ds-text-secondary hover:ds-bg-form transition-colors"
+                  >
                     <UserCircle size={16} />
                     {t("dashboard.navbar.editProfile")}
                   </a>
                   <div className="h-px ds-bg-form mx-3" />
                   <button
                     onClick={handleLogout}
-                    className="flex items-center gap-3 w-full px-4 py-3 ds-text-sm text-red-500 hover:bg-red-50 transition-colors">
+                    className="flex items-center gap-3 w-full px-4 py-3 ds-text-sm text-red-500 hover:bg-red-50 transition-colors"
+                  >
                     <LogOut size={16} />
                     {t("dashboard.navbar.logout")}
                   </button>
