@@ -39,7 +39,7 @@ export default function DashboardTemplate({ children }: Props) {
             </>
           )}
         </div>
-        <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
+        <main className="flex-1 md:ml-52 pt-20 p-6">{children}</main>
       </div>
     </div>
   );
