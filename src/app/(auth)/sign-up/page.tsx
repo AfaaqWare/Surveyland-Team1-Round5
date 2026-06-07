@@ -1,6 +1,5 @@
-import AuthTemplate from "@/modules/auth/components/template/AuthTemplate";
 import SignupForm from "@/modules/auth/components/organisms/SignupForm";
-import React from "react";
+import AuthTemplate from "@/shared/components/template/AuthTemplate";
 
 export default function page() {
   return (

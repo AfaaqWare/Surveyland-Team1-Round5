@@ -9,11 +9,13 @@ import Images from "@/shared/components/atoms/Images";
 import Text from "@/shared/components/atoms/Text";
 import Title from "@/shared/components/atoms/Title";
 import Button from "@/shared/components/atoms/Button";
+import { noSurvey } from "@/assets/images/images";
 function SurveyCardSkeleton() {
   return (
     <div
       className="flex items-center gap-4 px-5 py-4 ds-rounded-lg border border-[var(--color-text-secondary)]/20 ds-bg animate-pulse"
-      style={{ boxShadow: "var(--shadow-sm)" }}>
+      style={{ boxShadow: "var(--shadow-sm)" }}
+    >
       <div className="w-5 h-5 ds-rounded-sm ds-bg-form" />
       <div className="w-20 h-6 rounded-full ds-bg-form" />
       <div className="flex-1 space-y-2">
@@ -30,21 +32,20 @@ function EmptyState() {
   return (
     <div className="flex flex-col items-center justify-center py-16 gap-5">
       <Images
-        src="/images/notFound.jpeg"
+        src={noSurvey}
         alt="No surveys yet"
-        className="w-72 h-auto"
+        className=" h-auto"
+        width={600}
+        height={600}
+        priority={true}
+        center={true}
       />
       <div className="text-center space-y-1">
-        <Title className="ds-text-base font-semibold ds-text">
-          No surveys yet
-        </Title>
         <Text className="ds-text-sm ds-text-secondary">
-          No surveys have been created. To create surveys, click "Create Survey"
+          No surveys have been created. To create surveys, click Create Survey
         </Text>
       </div>
-      <Button className="px-5 py-2 ds-rounded-md ds-text-sm font-medium text-white bg-[var(--color-primary)] hover:opacity-90 transition-opacity">
-        Create Survey
-      </Button>
+      <Button size="md">Create Survey</Button>
     </div>
   );
 }

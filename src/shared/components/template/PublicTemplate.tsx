@@ -1,4 +1,5 @@
 import FooterSection from "../organisms/FooterSection";
+import ConditionalNavbar from "@/shared/components/organisms/ConditionalNav";
 
 interface Props {
   children: React.ReactNode;
@@ -6,6 +7,7 @@ interface Props {
 export default function PublicTemplate({ children }: Props) {
   return (
     <div>
+      <ConditionalNavbar />
       <main className="ds-container">{children}</main>
       <FooterSection />
     </div>
