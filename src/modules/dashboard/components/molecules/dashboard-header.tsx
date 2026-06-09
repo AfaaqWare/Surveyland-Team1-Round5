@@ -3,7 +3,7 @@ import Title from "@/shared/components/atoms/Title";
 import React from "react";
 import { useTranslations } from "next-intl";
 
-export default function DashboardHeader({ title }: { title: string }) {
+export default function DashboardHeader2({ title }: { title: string }) {
   const t = useTranslations();
 
   return (

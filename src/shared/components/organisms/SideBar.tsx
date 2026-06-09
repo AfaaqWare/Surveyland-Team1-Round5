@@ -60,11 +60,10 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
       <aside
         className={`
     shrink-0 transition-transform duration-300
-     md:translate-x-0 md:block
     fixed top-16 left-0 z-50 h-[calc(100%-4rem)] w-64
+    md:static md:top-auto md:left-auto md:z-auto md:h-full md:w-64 md:translate-x-0
     ${isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
-  `}
-      >
+  `}>
         <div className="flex flex-col ds-bg rounded-2xl shadow-sm md:ml-6 md:mt-5 md:mb-5 md:h-[calc(100vh-40px)] m-3 md:m-0">
           <nav className=" py-4 px-3 flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
@@ -79,8 +78,7 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
                       isActive
                         ? "ds-bg ds-text-primary font-medium dark:bg-[#00B7C1]/10"
                         : "ds-text-secondary hover:ds-bg-form"
-                    }`}
-                >
+                    }`}>
                   <item.icon
                     size={20}
                     className={
@@ -95,8 +93,7 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
           <div className="pb-4 px-3">
             <button
               onClick={handleLogout}
-              className="flex items-center gap-3 w-full px-3 h-12 rounded-xl text-[15px] text-red-500 hover:bg-red-50 dark:hover:bg-red-950 transition-colors"
-            >
+              className="flex items-center gap-3 w-full px-3 h-12 rounded-xl text-[15px] text-red-500 hover:bg-red-50 dark:hover:bg-red-950 transition-colors">
               <LogOut size={20} className="shrink-0" />
               <span>{t("logout")}</span>
             </button>
