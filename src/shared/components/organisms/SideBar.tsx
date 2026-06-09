@@ -64,7 +64,7 @@ export default function SideBar({ isOpen, onClose }: SideBarProps) {
     md:static md:top-auto md:left-auto md:z-auto md:h-full md:w-64 md:translate-x-0
     ${isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}
   `}>
-        <div className="flex flex-col ds-bg rounded-2xl shadow-sm md:ml-6 md:mt-5 md:mb-5 md:h-[calc(100vh-40px)] m-3 md:m-0">
+        <div className="flex flex-col ds-bg rounded-2xl shadow-sm md:ml-6 md:mt-4 md:mb-4 md:h-[calc(100vh-112px)] m-3 md:m-0">
           <nav className=" py-4 px-3 flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive = pathname === item.href;

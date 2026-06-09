@@ -519,7 +519,11 @@
       "publishedSurveys": "الاستبيانات المنشورة",
       "publishedSurveysSubtitle": "نشطة وتجمع ردوداً",
       "totalResponses": "إجمالي الردود",
-      "totalResponsesSubtitle": "جميع الاستبيانات"
+      "totalResponsesSubtitle": "جميع الاستبيانات",
+      "overviewTitle": "نظرة عامة على حالة الاستبيانات",
+      "published": "منشور",
+      "draft": "مسودة",
+      "closed": "مغلق"
     },
     "addCoverBtn": "إضافة غلاف",
     "titleEditor": {

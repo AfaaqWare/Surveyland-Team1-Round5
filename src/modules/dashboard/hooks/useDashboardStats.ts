@@ -1,3 +1,5 @@
+"use client";
+
 import { getAllResponses } from "../api/getResponses";
 import { getAllSurveys } from "../surveys/api/survey.api";
 import { useApiQuery } from "@/shared/hooks/useApiQuery";

@@ -2,12 +2,21 @@
 
 import Text from "@/shared/components/atoms/Text";
 import { STAT_CARDS } from "../../constants/dashboard.constants";
-import { useDashboardStats } from "../../hooks/useDashboardStats";
 import StatusCard from "../molecules/StatusCard";
 import { useTranslations } from "next-intl";
+import { DashboardStats } from "../../types/dashboard.types";
 
-export default function StatusRow() {
-  const { dashboardStats, isLoading, isError } = useDashboardStats();
+interface StatsRowProps {
+  dashboardStats: DashboardStats;
+  isLoading: boolean;
+  isError: boolean;
+}
+
+export default function StatsRow({
+  dashboardStats,
+  isLoading,
+  isError,
+}: StatsRowProps) {
   const t = useTranslations();
 
   const cards = [
@@ -36,27 +45,23 @@ export default function StatusRow() {
       value: dashboardStats.totalResponses,
     },
   ];
+
+  if (isLoading) return <Text center={true}>Loading...</Text>;
+  if (isError) return <Text center={true} className="text-red-500">Error loading stats</Text>;
+
   return (
-    <div className="flex gap-4">
-      {isLoading ? (
-        <Text center={true}>Loading..</Text>
-      ) : isError ? (
-        <Text center={true}>Error loading status</Text>
-      ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {cards.map((card) => (
-            <StatusCard
-              key={card.id}
-              label={card.label}
-              value={card.value}
-              subtitle={card.subtitle}
-              icon={card.icon}
-              iconBgColor={card.iconBgColor}
-              iconColor={card.iconColor}
-            />
-          ))}
-        </div>
-      )}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      {cards.map((card) => (
+        <StatusCard
+          key={card.id}
+          label={card.label}
+          value={card.value}
+          subtitle={card.subtitle}
+          icon={card.icon}
+          iconBgColor={card.iconBgColor}
+          iconColor={card.iconColor}
+        />
+      ))}
     </div>
   );
 }

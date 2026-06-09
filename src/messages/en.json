@@ -517,7 +517,11 @@
       "publishedSurveys": "Published Surveys",
       "publishedSurveysSubtitle": "Live and collecting",
       "totalResponses": "Total Responses",
-      "totalResponsesSubtitle": "All surveys"
+      "totalResponsesSubtitle": "All surveys",
+      "overviewTitle": "Survey Status Overview",
+      "published": "Published",
+      "draft": "Draft",
+      "closed": "Closed"
     },
     "addCoverBtn": "Add Cover",
     "titleEditor": {
