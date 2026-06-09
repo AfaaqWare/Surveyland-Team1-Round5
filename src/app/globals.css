@@ -95,6 +95,38 @@
     background-color: var(--color-bg-dark);
   }
 
+  /* Action Card - Teal */
+  .ds-action-teal-bg {
+    background-color: var(--color-action-teal-bg);
+  }
+  .ds-action-teal-icon {
+    color: var(--color-action-teal-icon);
+  }
+
+  /* Action Card - Blue */
+  .ds-action-blue-bg {
+    background-color: var(--color-action-blue-bg);
+  }
+  .ds-action-blue-icon {
+    color: var(--color-action-blue-icon);
+  }
+
+  /* Action Card - Green */
+  .ds-action-green-bg {
+    background-color: var(--color-action-green-bg);
+  }
+  .ds-action-green-icon {
+    color: var(--color-action-green-icon);
+  }
+
+  /* Action Card - Purple */
+  .ds-action-purple-bg {
+    background-color: var(--color-action-purple-bg);
+  }
+  .ds-action-purple-icon {
+    color: var(--color-action-purple-icon);
+  }
+
   /* ================= COLORS ================= */
   .ds-text-primary {
     color: var(--color-text-primary);

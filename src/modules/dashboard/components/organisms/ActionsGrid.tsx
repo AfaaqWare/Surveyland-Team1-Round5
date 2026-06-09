@@ -16,8 +16,8 @@ export default function ActionsGrid() {
             key={action.id}
             label={action.label}
             icon={action.icon}
-            iconbgColor={action.iconbgColor}
-            iconColor={action.iconColor}
+            bgClass={action.bgClass}
+            iconClass={action.iconClass}
             href={action.href}
           />
         ))}
