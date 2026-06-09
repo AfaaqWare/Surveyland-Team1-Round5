@@ -35,6 +35,7 @@ import team2 from "./team2.png";
 import team3 from "./team3.png";
 import team4 from "./team4.png";
 import aboutHeroSection2 from "./AboutHeroSection.png";
+import EditSurveyImg from "./EditSurveyImg.svg";
 export {
   aboutHeroSection2,
   hero1,
@@ -73,4 +74,5 @@ export {
   sec2imgcard2,
   sec2imgcard3,
   sec2imgcard4,
+  EditSurveyImg,
 };

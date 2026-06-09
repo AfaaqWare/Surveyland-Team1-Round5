@@ -5,6 +5,7 @@ import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
 import addCoverIcon from "./add-cover.svg";
+import { PiTelegramLogo } from "react-icons/pi";
 
 export {
   addCoverIcon,
@@ -20,4 +21,5 @@ export {
   FaGithub,
   MdOutlineEmail,
   TbLockPassword,
+  PiTelegramLogo,
 };
