@@ -1,4 +1,4 @@
-import { PlusCircle, NotebookText, Share2, CirclePlus } from "lucide-react";
+import { PlusCircle, NotebookText, Share2, CirclePlus, FileX } from "lucide-react";
 import { ClipboardList, FileText, Send, ChartPie } from "lucide-react";
 
 export const QUICK_ACTIONS = [
@@ -46,25 +46,47 @@ export const STAT_CARDS = [
   {
     id: "totalSurveys",
     icon: ClipboardList,
-    iconBgColor: "#EBF9FA",
-    iconColor: "#00B7C1",
+    bgClass: "ds-total-bg",
+    iconClass: "ds-total-icon",
   },
   {
     id: "draftSurveys",
     icon: FileText,
-    iconBgColor: "#FFF8EC",
-    iconColor: "#FFA630",
+    bgClass: "ds-draft-bg",
+    iconClass: "ds-draft-icon",
   },
   {
     id: "publishedSurveys",
     icon: Send,
-    iconBgColor: "#EBFAF0",
-    iconColor: "#2F9E44",
+    bgClass: "ds-publish-bg",
+    iconClass: "ds-publish-icon",
   },
   {
     id: "totalResponses",
     icon: ChartPie,
-    iconBgColor: "#F0EBFA",
-    iconColor: "#7950F2",
+    bgClass: "ds-res-bg ",
+    iconClass: "ds-res-icon",
   },
 ];
+
+export const SURVEY_STATUS_ICON_STYLES: Record<
+  string,
+  { bgClass: string; iconClass: string; icon: React.ElementType }
+> = {
+  open: {
+    bgClass: "ds-badge-gray-bg",
+    iconClass: "ds-badge-gray-text",
+    icon: FileText,
+  },
+  draft: { bgClass: "ds-draft-bg", iconClass: "ds-draft-icon", icon: FileText },
+  published: {
+    bgClass: "ds-publish-bg",
+    iconClass: "ds-publish-icon",
+    icon: Send,
+  },
+  closed: {
+    bgClass: "ds-badge-purple-bg",
+    iconClass: "ds-badge-purple-text",
+    icon: FileX,
+  },
+};

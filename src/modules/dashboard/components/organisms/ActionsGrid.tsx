@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 export default function ActionsGrid() {
   const t = useTranslations("dashboard.stats");
   return (
-    <div className="w-96 items-center ds-bg p-5 rounded-2xl shadow-2xs hover:ds-shadow-sm cursor-pointer">
+    <div className="w-94 items-center ds-bg p-5 py-8 rounded-2xl shadow-2xs hover:ds-shadow-sm cursor-pointer">
       <Title size="sm" variant="dark" className="font-semibold mb-5 capitalize">
         {t("overviewTitle")}
       </Title>

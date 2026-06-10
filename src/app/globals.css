@@ -127,6 +127,53 @@
     color: var(--color-action-purple-icon);
   }
 
+  /* Status Badge */
+  .ds-badge-teal-bg {
+    background-color: var(--color-badge-teal-bg);
+  }
+  .ds-badge-teal-text {
+    color: var(--color-badge-teal-text);
+  }
+  .ds-badge-yellow-bg {
+    background-color: var(--color-badge-yellow-bg);
+  }
+  .ds-badge-yellow-text {
+    color: var(--color-badge-yellow-text);
+  }
+  .ds-badge-purple-bg {
+    background-color: var(--color-badge-purple-bg);
+  }
+  .ds-badge-purple-text {
+    color: var(--color-badge-purple-text);
+  }
+
+  /* Status Card Icon Box */
+
+  .ds-total-bg {
+    background-color: var(--color-total-bg);
+  }
+  .ds-total-icon {
+    color: var(--color-total-icon);
+  }
+  .ds-draft-bg {
+    background-color: var(--color-draft-bg);
+  }
+  .ds-draft-icon {
+    color: var(--color-draft-icon);
+  }
+  .ds-publish-bg {
+    background-color: var(--color-publish-bg);
+  }
+  .ds-publish-icon {
+    color: var(--color-publish-icon);
+  }
+  .ds-res-bg {
+    background-color: var(--color-res-bg);
+  }
+  .ds-res-icon {
+    color: var(--color-res-icon);
+  }
+
   /* ================= COLORS ================= */
   .ds-text-primary {
     color: var(--color-text-primary);
@@ -142,6 +189,9 @@
   }
   .ds-text-white {
     color: var(--color-text-white);
+  }
+  .ds-text-dark-blue {
+    color: var(--color-dark-blue);
   }
   /* ================= BORDERS ================= */
   .ds-border-gray {

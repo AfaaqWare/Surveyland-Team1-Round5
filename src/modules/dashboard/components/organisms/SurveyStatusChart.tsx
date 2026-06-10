@@ -58,8 +58,8 @@ export default function SurveyStatusChart({
     );
 
   return (
-    <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4 w-96">
-      <Title size="sm" variant="dark" className="font-semibold capitalize">
+    <div className="ds-bg rounded-2xl ds-shadow-sm p-8 flex flex-col gap-4 w-93">
+      <Title size="sm" variant="dark" className="font-semibold capitalize mb-2">
         {t("overviewTitle")}
       </Title>
 
@@ -75,7 +75,7 @@ export default function SurveyStatusChart({
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 flex-1">
+        <div className="flex flex-col gap-3 flex-1 ">
           {chartData.map((item) => (
             <ChartItem
               key={item.label}

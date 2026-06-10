@@ -525,6 +525,10 @@
       "draft": "مسودة",
       "closed": "مغلق"
     },
+    "recentSurveys": {
+      "title": "الاستبيانات الأخيرة",
+      "viewAll": "عرض الكل"
+    },
     "addCoverBtn": "إضافة غلاف",
     "titleEditor": {
       "untitled": "بدون عنوان",

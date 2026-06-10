@@ -523,6 +523,10 @@
       "draft": "Draft",
       "closed": "Closed"
     },
+    "recentSurveys": {
+      "title": "Recent Surveys",
+      "viewAll": "View All"
+    },
     "addCoverBtn": "Add Cover",
     "titleEditor": {
       "untitled": "untitled",
