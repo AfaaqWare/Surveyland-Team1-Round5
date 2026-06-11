@@ -7,6 +7,7 @@ import { useTranslations } from "next-intl";
 import ChartItem from "../molecules/ChartItem";
 import { DashboardStats } from "../../types/dashboard.types";
 import DonutChart from "../molecules/DonutChart";
+import Skeleton from "@/shared/components/atoms/Skeleton";
 
 interface SurvetStatusChartProps {
   dashboardStats: DashboardStats;
@@ -44,7 +45,20 @@ export default function SurveyStatusChart({
     },
   ];
 
-  if (isLoading) return <Text center={true}>Loading...</Text>;
+  if (isLoading)
+    return (
+      <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col min-h-98">
+        <Skeleton className="h-5 w-40 mb-6" />
+        <div className="flex items-center justify-between flex-1 my-auto gap-6">
+          <Skeleton className="w-44 h-44 rounded-full shrink-0" />
+          <div className="flex flex-col gap-4 flex-1">
+            <Skeleton className="h-4 w-full" />
+            <Skeleton className="h-4 w-full" />
+            <Skeleton className="h-4 w-full" />
+          </div>
+        </div>
+      </div>
+    );
   if (isError)
     return (
       <Text center={true} className="text-red-500">
