@@ -193,6 +193,10 @@
   .ds-text-dark-blue {
     color: var(--color-dark-blue);
   }
+
+  .ds-bg-icon-activity {
+    background-color: var(--color-bg-icon-activity);
+  }
   /* ================= BORDERS ================= */
   .ds-border-gray {
     border: 1px solid var(--color-border-gray);

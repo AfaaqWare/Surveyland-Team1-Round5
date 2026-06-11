@@ -14,7 +14,7 @@ export default function ChartItem({
   return (
     <div className="flex gap-2">
       <div
-        className="h-4 w-4 rounded-full"
+        className="h-2 w-2 rounded-full mt-1.5"
         style={{ backgroundColor: color }}
       />
       <Text size="sm" variant="dark" center={false} className="font-semibold mr-5">

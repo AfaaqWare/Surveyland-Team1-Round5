@@ -18,7 +18,7 @@ export default function RecentSurveysTable() {
 
   return (
     <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
-      <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-3">
+      <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-2">
         <Title
           size="sm"
           variant="dark"

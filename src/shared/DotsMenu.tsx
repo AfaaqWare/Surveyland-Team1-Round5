@@ -5,12 +5,12 @@ interface DotsMenuProps {
   className?: string;
 }
 
-export default function DotsMenu({ onClick, className }: DotsMenuProps) {
+export default function DotsMenu({ onClick }: DotsMenuProps) {
   return (
     <button
       onClick={onClick}
       className="p-2 rounded-full hover:ds-bg-form transition-colors">
-      <MoreVertical size={20} className="ds-text-secondary" />
+      <MoreVertical size={24} className="ds-text-secondary cursor-pointer" />
     </button>
   );
 }

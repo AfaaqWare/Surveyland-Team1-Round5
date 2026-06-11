@@ -3,9 +3,8 @@ import { Survey } from "../../surveys/api/survey.api";
 import StatusBadge from "../../surveys/components/atoms/StatusBadge";
 import CountLabel from "../atoms/CountLabel";
 import IconBox from "../atoms/IconBox";
-import Text from "@/shared/components/atoms/Text";
-import Title from "@/shared/components/atoms/Title";
-import { timeAgo } from "@/shared/utils/TimeAgo";
+import SurveyTitle from "./SurveyTitle";
+
 
 interface SurveyRowProps {
   survey: Survey;
@@ -25,16 +24,9 @@ export default function SurveyRow({
 }: SurveyRowProps) {
   return (
     <div className="flex items-center w-full py-3 border-b border-gray-100 dark:border-gray-800 last:border-0">
-      <div className="flex items-center gap-3 w-[35%]">
+      <div className="flex items-center gap-3 w-[30%]">
         <IconBox icon={icon} bgClass={bgClass} iconClass={iconClass} />
-        <div className="flex flex-col gap-0.5 min-w-0">
-          <Title center={false} variant="dark" size="xs" className="truncate">
-            {survey.title}
-          </Title>
-          <Text size="xs" variant="secondary" center={false}>
-            {timeAgo(survey.updatedAt)}
-          </Text>
-        </div>
+        <SurveyTitle survey={survey} />
       </div>
       <div className="w-[25%] flex justify-center">
         <StatusBadge status={survey.status} />
@@ -42,7 +34,7 @@ export default function SurveyRow({
       <div className="w-[20%] flex justify-center">
         <CountLabel count={count} label={label} />
       </div>
-      <div className="w-[20%] flex justify-end">
+      <div className="w-[22%] flex justify-end">
         <DotsMenu />
       </div>
     </div>

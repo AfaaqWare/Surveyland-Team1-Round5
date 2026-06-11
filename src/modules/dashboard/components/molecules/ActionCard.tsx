@@ -18,8 +18,8 @@ export default function ActionCard({
   return (
     <Link
       href={href}
-      className={`flex items-center gap-3 px-4 py-3 rounded-2xl transition-shadow min-w-36 ${bgClass}`}>
-      <Icon size={24} className={`shrink-0 ${iconClass}`} />
+      className={`flex items-center gap-4 px-5 py-5 rounded-2xl transition-shadow ${bgClass}`}>
+      <Icon size={28} className={`shrink-0 ${iconClass}`} />
       <Text
         size="sm"
         variant="dark"
