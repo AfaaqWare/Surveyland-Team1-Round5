@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-import { TokenService } from "@/services/tokenService";
+import { AuthService } from "@/services/authService";
 
 export default function ProtectedRoute({
   children,
@@ -10,15 +10,12 @@ export default function ProtectedRoute({
   children: React.ReactNode;
 }) {
   const router = useRouter();
-  const token = TokenService.getToken();
 
   useEffect(() => {
-    if (!token) {
+    if (!AuthService.isAuthenticated()) {
       router.replace("/sign-in");
     }
-  }, [token, router]);
-
-  if (!token) return null;
+  }, [router]);
 
   return <>{children}</>;
 }

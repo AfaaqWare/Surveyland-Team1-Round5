@@ -1,7 +1,7 @@
 "use client";
 import TradingAction from "@/shared/components/organisms/TradingAction";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
-import imgHero from "../../../assets/images/aboutimage.svg";
+import { hero1 } from "@/assets/images/images";
 import HeroSections from "@/shared/components/organisms/HeroSections";
 import { AboutData } from "@/modules/landing/utils/data";
 import { useTranslations } from "next-intl";
@@ -21,14 +21,13 @@ export default function Page() {
           text={t(AboutData[0].text)}
           btn1={t(AboutData[0].btn1 ?? "")}
           btn2={t(AboutData[0].btn2 ?? "")}
-          img={imgHero}
+          img={hero1}
         ></HeroSections>
         <TradingAction />
         <OurMissionHeros />
         <LeadershipCards />
-        <AboutCards /> {/* Mohamed Nawsany */}
+        <AboutCards />
         <BoxesAboutSection />
-        <ThirdHero />
       </>
     </PublicTemplate>
   );

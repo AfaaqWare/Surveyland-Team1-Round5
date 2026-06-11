@@ -1,6 +1,6 @@
 "use client";
 import ReverseHeros from "@/shared/components/organisms/ReverseHero";
-import { OurMissionImg } from "../../../assets/images/images";
+import { aboutHeroSection2 } from "@/assets/images/images";
 import { useTranslations } from "next-intl";
 export default function OurMissionHeros() {
   const t = useTranslations();
@@ -10,8 +10,7 @@ export default function OurMissionHeros() {
         title={t("aboutPage.heroSection2.title")}
         text={t("aboutPage.heroSection2.text")}
         btn1={t("aboutPage.heroSection2.btn")}
-        img={OurMissionImg}
-        withShape={true}
+        img={aboutHeroSection2}
       ></ReverseHeros>
     </>
   );
