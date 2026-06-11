@@ -8,8 +8,8 @@ export default function page() {
   return (
     <div className="flex flex-col gap-11 items-start ">
       <DashboardHeader
-        title="Create Survey"
-        subtitle="Create a new Survey and start collecting responses"
+        title={t("createSurvey.pageTitle")}
+        subtitle={t("createSurvey.pageDescription")}
       />
       <CreateForm />
     </div>

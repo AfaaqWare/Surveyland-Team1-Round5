@@ -520,6 +520,32 @@
       "placeholder": "Enter Your Question",
       "multi": "Multi Choice    ",
       "comment": "Comment Box"
+    },
+    "createSurvey": {
+      "pageTitle": "Create Survey ",
+      "pageDescription": "Create a new Survey and start collecting responses",
+      "form": {
+        "input1": {
+          "label": "Title *",
+          "description": "Give your survey a clear and descriptive title.",
+          "placeholder": "e.g. Customer Satifaction Survey"
+        },
+        "input2": {
+          "label": "Description *",
+          "description": "Give your survey a clear and descriptive title.",
+          "placeholder": "e.g. Help us improve by sharing your experience"
+        },
+        "input3": {
+          "label": "Deadline *",
+          "description": "Choose the last date of receiving responses",
+          "placeholder": "Select deadline"
+        },
+        "uploadTitle": "Drag and Drop an image here",
+        "or": "or",
+        "uploadDescription": "PNG , JPG or WEBP ( Max. 1MB)",
+        "choose": "choose file"
+      },
+      "btn": "Create Survey"
     }
   }
 }

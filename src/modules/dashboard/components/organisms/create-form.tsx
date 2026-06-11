@@ -77,44 +77,44 @@ export default function CreateForm() {
       <InputBlock
         type="text"
         name="title"
-        label={"Title"}
-        description={"Give your survey a clear and descriptive title."}
-        placeholder={"e.g. Customer Satifaction Survey"}
+        label={t("createSurvey.form.input1.label")}
+        description={t("createSurvey.form.input1.description")}
+        placeholder={t("createSurvey.form.input1.placeholder")}
         value={form.title}
         onChange={handleChange}
       />
       <InputBlock
         type="textaria"
         name="description"
-        label={"Description"}
-        description={"Give your survey a clear and descriptive title."}
-        placeholder={"e.g. Help us improve by sharing your experience"}
+        label={t("createSurvey.form.input2.label")}
+        description={t("createSurvey.form.input2.description")}
+        placeholder={t("createSurvey.form.input2.placeholder")}
         value={form.description}
         onChange={handleChange}
       />
       <InputBlock
         type="date"
         name="deadline"
-        label={"Deadline"}
-        description={"Choose the last date of receiving responses"}
-        placeholder={"Select deadline"}
+        label={t("createSurvey.form.input3.label")}
+        description={t("createSurvey.form.input3.description")}
+        placeholder={t("createSurvey.form.input3.placeholder")}
         value={form.deadline}
         onChange={handleChange}
       />
       <div className="flex justify-center items-center flex-col gap-3 ds-bg-light-blue rounded-lg .ds-text-black! p-5">
         <Image src={upload} alt="" />
         <Title size="sm" className="ds-text-black!">
-          Drag and Drop an image here
+          {t("createSurvey.form.uploadTitle")}
         </Title>
         <Title size="sm" className="ds-text-black!">
-          or
+          {t("createSurvey.form.or")}
         </Title>
         <Button
           type="button"
           variant="secondary"
           onClick={() => fileInputRef.current?.click()}
         >
-          choose file
+          {t("createSurvey.form.choose")}
         </Button>
         <input
           ref={fileInputRef}
@@ -124,10 +124,17 @@ export default function CreateForm() {
           onChange={handleFileChange}
           className="hidden"
         />
-        <Text>{file ? file.name : "PNG , JPG or WEBP ( Max. 1MB)"}</Text>
+        <Text>
+          {file ? file.name : t("createSurvey.form.uploadDescription")}
+        </Text>
       </div>
-      <Button type="submit" center={false} loading={isPending} disabled={isPending}>
-        {isPending ? "Creating..." : "Create Survey"}
+      <Button
+        type="submit"
+        center={false}
+        loading={isPending}
+        disabled={isPending}
+      >
+        {isPending ? "Creating..." : t("createSurvey.btn")}
       </Button>
     </form>
   );
