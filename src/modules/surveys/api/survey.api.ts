@@ -1,10 +1,26 @@
 import ApiClient from "@/services/ApiClient";
 
+export interface Question {
+  qid: string;
+  questionText: string;
+  type: "mcq" | "text" | "rating";
+  choices: string[];
+  isRequired: boolean;
+}
+
 export interface Survey {
   id: string;
+  userId: string;
   title: string;
+  description: string;
+  deadline: string;
+  cover: string | null;
   status: "open" | "draft" | "published" | "closed";
+  link: string | null;
+  createdAt: string;
   updatedAt: string;
+  lastMilestone: number;
+  questions: Question[];
 }
 
 export interface GetAllSurveysResponse {

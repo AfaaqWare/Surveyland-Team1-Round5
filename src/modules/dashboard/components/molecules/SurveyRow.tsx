@@ -1,10 +1,9 @@
 import DotsMenu from "@/shared/DotsMenu";
-import { Survey } from "../../surveys/api/survey.api";
-import StatusBadge from "../../surveys/components/atoms/StatusBadge";
+import { Survey } from "../../../surveys/api/survey.api";
+import StatusBadge from "../../../surveys/components/atoms/StatusBadge";
 import CountLabel from "../atoms/CountLabel";
 import IconBox from "../atoms/IconBox";
 import SurveyTitle from "./SurveyTitle";
-
 
 interface SurveyRowProps {
   survey: Survey;
