@@ -17,6 +17,7 @@ import {
   SlidersHorizontal,
   Settings,
   LogOut,
+  Plus
 } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { TokenService } from "@/services/tokenService";
@@ -30,6 +31,7 @@ export default function SideBar() {
   const NAV_ITEMS = [
     { label: t("dashboard"), icon: LayoutDashboard, href: "/dashboard" },
     { label: t("editProfile"), icon: UserRound, href: "/dashboard/profile" },
+    { label: t("Create Survey"), icon: Plus, href: "/dashboard/create" },
     { label: t("surveyHistory"), icon: History, href: "/dashboard/history" },
     { label: t("savedSurveys"), icon: BarChart2, href: "/dashboard/saved" },
     { label: t("notifications"), icon: Bell, href: "/dashboard/notifications" },

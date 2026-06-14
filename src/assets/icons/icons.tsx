@@ -1,4 +1,4 @@
-import { Sun, Moon, ListMinus, Check, Eye, EyeOff } from "lucide-react";
+import { Sun, Moon, ListMinus, Check, Eye, EyeOff ,Plus } from "lucide-react";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
@@ -18,4 +18,5 @@ export {
   FaGithub,
   MdOutlineEmail,
   TbLockPassword,
+  Plus
 };

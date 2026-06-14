@@ -20,7 +20,6 @@ export default function OTPForm({ email }: OTPFormProps) {
   const router = useRouter();
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
   const [timeLeft, setTimeLeft] = useState(120);
-  const [canResend, setCanResend] = useState(false);
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
 
   const { mutate: verifyOtp, isPending: isVerifying } = useVerifyOtp();
@@ -29,7 +28,6 @@ export default function OTPForm({ email }: OTPFormProps) {
   // Timer effect
   useEffect(() => {
     if (timeLeft <= 0) {
-      setCanResend(true);
       return;
     }
 
@@ -109,7 +107,7 @@ export default function OTPForm({ email }: OTPFormProps) {
             inputRefs.current[0]?.focus();
           }
         },
-        onError: (error) => {
+        onError: () => {
           errorAlert(t("auth.otp.error"));
           setOtp(["", "", "", "", "", ""]);
           inputRefs.current[0]?.focus();
@@ -127,7 +125,6 @@ export default function OTPForm({ email }: OTPFormProps) {
           if (response.success) {
             successAlert(response.message || t("auth.otp.resend-success"));
             setTimeLeft(120);
-            setCanResend(false);
             setOtp(["", "", "", "", "", ""]);
             inputRefs.current[0]?.focus();
 

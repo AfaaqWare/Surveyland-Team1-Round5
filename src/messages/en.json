@@ -80,8 +80,7 @@
         "card8": {
           "title": "Student Satisfaction Survey",
           "text": "Measures overall educational experience"
-        },
-        "btn": " Use Template"
+        }
       }
     },
     "fourthSection": {
@@ -318,7 +317,7 @@
     },
     "box5": {
       "title": "Is SurveyLand free ?",
-      "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
+      "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
     },
     "box6": {},
     "box7": {
@@ -331,7 +330,7 @@
     },
     "box9": {
       "title": "What can I use SurveyLand for ?",
-      "text": "SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
+      "text": "SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
     }
   },
   "pricingPage": {
@@ -341,7 +340,6 @@
     "btn2": "Yearly",
     "cardBtn": "Choose plan",
     "cardtitle": "What’s included",
-
     "card1": {
       "title": "Basic",
       "description": "Create interactive forms that connect to your workflow",
@@ -426,21 +424,19 @@
       "resend-success": "A new verification code has been sent to your email",
       "resend-error": "Failed to resend code. Please try again.",
       "send-again": "Didn't receive the code? "
-    }
-,
+    },
     "otp-register": {},
     "forget": {},
     "otp-verify": {},
     "new-password": {
-      "title":"Create New Password",
-      "subtitle":"Please enter your new password below. Make sure it’s strong and secure",
-       "text":"Password must be at least 8 characters, include an uppercase letter and a number",
-       "btnLoading":"Loading",
-       "btnReset":"Reset Password",
-       "password":"Password",
-       "confirmPassword":"Confirm Password"
-
-      },
+      "title": "Create New Password",
+      "subtitle": "Please enter your new password below. Make sure it’s strong and secure",
+      "text": "Password must be at least 8 characters, include an uppercase letter and a number",
+      "btnLoading": "Loading",
+      "btnReset": "Reset Password",
+      "password": "Password",
+      "confirmPassword": "Confirm Password"
+    },
     "done": {},
     "get-profile": {},
     "topbar": {
@@ -454,6 +450,7 @@
     "sidebar": {
       "dashboard": "Dashboard",
       "editProfile": "Edit Profile",
+      "Create Survey": "Create Survey",
       "surveyHistory": "Survey History",
       "savedSurveys": "Saved Surveys",
       "notifications": "Notifications",
@@ -481,5 +478,20 @@
       "editProfile": "Edit Profile",
       "logout": "Log out"
     }
+  },
+  "editSurvey": {
+    "title": "Title",
+    "description": "Survey Give your survey a clear and descriptive title.",
+    "description1": "Description.",
+    "text1": "Give your survey a clear and descriptive title.",
+    "placeholder1": "New description",
+    "deadline": "Deadline",
+    "text2": "Choose the last date of receiving responses",
+    "placeholder2": "10 may 2025",
+    "status": "Status",
+    "text3": "Set the Currnet status of your survey",
+    "placeholder3": "draft",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes"
   }
 }
