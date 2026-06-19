@@ -1,4 +1,4 @@
-import TemplatePage from "@/modules/dashboard/components/TemplatePage";
+import TemplatePage from "@/modules/dashboard/components/template/TemplatePage";
 
 export default function page() {
   return <TemplatePage />;

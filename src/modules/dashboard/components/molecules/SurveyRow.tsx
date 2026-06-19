@@ -11,16 +11,14 @@ interface SurveyRowProps {
   bgClass: string;
   iconClass: string;
   icon: React.ElementType;
-  count: number;
-  label: string;
+  totalResponses: number;
 }
 export default function SurveyRow({
   icon,
   bgClass,
   iconClass,
   survey,
-  count,
-  label,
+  totalResponses,
 }: SurveyRowProps) {
   return (
     <div className="flex items-center w-full py-3 border-b border-gray-100 dark:border-gray-800 last:border-0">
@@ -32,7 +30,7 @@ export default function SurveyRow({
         <StatusBadge status={survey.status} />
       </div>
       <div className="w-[20%] flex justify-center">
-        <CountLabel count={count} label={label} />
+        <CountLabel count={totalResponses} label="Responses" />
       </div>
       <div className="w-[22%] flex justify-end">
         <DotsMenu />

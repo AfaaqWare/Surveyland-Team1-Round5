@@ -47,7 +47,7 @@ export default function SurveyStatusChart({
 
   if (isLoading)
     return (
-      <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col min-h-98">
+      <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col">
         <Skeleton className="h-5 w-40 mb-6" />
         <div className="flex items-center justify-between flex-1 my-auto gap-6">
           <Skeleton className="w-44 h-44 rounded-full shrink-0" />
