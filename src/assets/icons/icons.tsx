@@ -6,8 +6,10 @@ import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
 import addCoverIcon from "./add-cover.svg";
 import { PiTelegramLogo } from "react-icons/pi";
+import upload from "./upload.svg";
 
 export {
+  upload,
   addCoverIcon,
   Sun,
   Moon,
