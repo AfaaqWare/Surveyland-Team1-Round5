@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 interface Props {
   size?: number;
-  color?: "black" | "disabled";
+  color?: "black" | "disabled" | "white" | "red";
   className?: string;
   IconComponent: React.ComponentType<{
     size?: number;
@@ -17,6 +17,8 @@ export default function Icon({
   const colors = {
     black: "ds-text-primary",
     disabled: "ds-text-disabled",
+    white: "ds-text-white",
+    red: "text-red-500",
   };
   return <IconComponent size={size} className={cn(colors[color], className)} />;
 }

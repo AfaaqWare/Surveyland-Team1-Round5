@@ -34,9 +34,12 @@ import team1 from "./team1.png";
 import team2 from "./team2.png";
 import team3 from "./team3.png";
 import team4 from "./team4.png";
+import noSurvey from "./no-survey.svg";
 import aboutHeroSection2 from "./AboutHeroSection.png";
 import EditSurveyImg from "./EditSurveyImg.svg";
+
 export {
+  noSurvey,
   aboutHeroSection2,
   hero1,
   team1,

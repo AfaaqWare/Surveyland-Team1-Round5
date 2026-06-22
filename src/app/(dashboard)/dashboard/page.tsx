@@ -1,5 +1,5 @@
-import TemplatePage from "@/modules/dashboard/components/template/TemplatePage";
+import React from "react";
 
 export default function page() {
-  return <TemplatePage />;
+  return <div>Dashboard</div>;
 }
