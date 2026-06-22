@@ -507,9 +507,27 @@
       "logout": "تسجيل الخروج"
     },
     "header": {
-      "title": "اختر نوع السؤال في الاستبيان",
-      "btn1": "عرض الخطط",
-      "btn2": "إنشاء استبيان"
+      "title": "لوحة التحكم",
+      "welcome": "مرحباً، {name}. إليك ما يحدث مع استبياناتك.",
+      "createSurvey": "إنشاء استبيان"
+    },
+    "stats": {
+      "totalSurveys": "إجمالي الاستبيانات",
+      "totalSurveysSubtitle": "كل الوقت",
+      "draftSurveys": "الاستبيانات المسودة",
+      "draftSurveysSubtitle": "لم تُنشر بعد",
+      "publishedSurveys": "الاستبيانات المنشورة",
+      "publishedSurveysSubtitle": "نشطة وتجمع ردوداً",
+      "totalResponses": "إجمالي الردود",
+      "totalResponsesSubtitle": "جميع الاستبيانات",
+      "overviewTitle": "نظرة عامة على حالة الاستبيانات",
+      "published": "منشور",
+      "draft": "مسودة",
+      "closed": "مغلق"
+    },
+    "recentSurveys": {
+      "title": "الاستبيانات الأخيرة",
+      "viewAll": "عرض الكل"
     },
     "addCoverBtn": "إضافة غلاف",
     "titleEditor": {

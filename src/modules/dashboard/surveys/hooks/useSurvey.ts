@@ -3,6 +3,7 @@ import { getAllSurveys, Survey } from "../api/survey.api";
 
 interface UseSurveysReturn {
   surveys: Survey[];
+  total: number;
   isLoading: boolean;
   isError: boolean;
 }
@@ -13,9 +14,11 @@ export function useSurveys(): UseSurveysReturn {
     queryFn: getAllSurveys,
   });
 
-  return {
-    surveys: data?.data ?? [],
-    isLoading,
-    isError,
-  };
+return {
+  surveys: data?.data ?? [],
+  total: data?.total ?? 0,
+  isLoading,
+  isError,
+};
 }
+

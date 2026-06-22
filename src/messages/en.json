@@ -505,9 +505,27 @@
       "logout": "Log out"
     },
     "header": {
-      "title": "Choose the type of question  in Survey",
-      "btn1": "View Plans",
-      "btn2": "Create Survey"
+      "title": "Dashboard",
+      "welcome": "Welcome back, {name}. Here's what's happening with your surveys.",
+      "createSurvey": "Create Survey"
+    },
+    "stats": {
+      "totalSurveys": "Total Surveys",
+      "totalSurveysSubtitle": "All time",
+      "draftSurveys": "Draft Surveys",
+      "draftSurveysSubtitle": "Not published yet",
+      "publishedSurveys": "Published Surveys",
+      "publishedSurveysSubtitle": "Live and collecting",
+      "totalResponses": "Total Responses",
+      "totalResponsesSubtitle": "All surveys",
+      "overviewTitle": "Survey Status Overview",
+      "published": "Published",
+      "draft": "Draft",
+      "closed": "Closed"
+    },
+    "recentSurveys": {
+      "title": "Recent Surveys",
+      "viewAll": "View All"
     },
     "addCoverBtn": "Add Cover",
     "titleEditor": {

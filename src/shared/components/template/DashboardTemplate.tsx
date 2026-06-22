@@ -4,16 +4,14 @@ import { useState } from "react";
 import { ReactNode } from "react";
 import DashboardNavbar from "../organisms/DashboardNavbar";
 import SideBar from "../organisms/SideBar";
-import AdminSidebar from "../organisms/AdminSidebar";
-import { AuthService } from "@/services/authService";
-import { ROLES } from "@/shared/utils/constants";
+
 interface Props {
   children: ReactNode;
 }
 
 export default function DashboardTemplate({ children }: Props) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  const role = AuthService.getRole();
+
   return (
     <div className="flex flex-col w-full min-h-screen ds-bg-alt">
       <DashboardNavbar
