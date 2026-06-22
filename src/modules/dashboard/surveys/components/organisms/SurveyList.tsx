@@ -4,10 +4,9 @@ import { useState } from "react";
 import { useSurveys } from "../../hooks/useSurvey";
 import { Survey } from "../../api/survey.api";
 import SurveyCard from "./SurveyCard";
-
+import Link from "next/link";
 import Images from "@/shared/components/atoms/Images";
 import Text from "@/shared/components/atoms/Text";
-import Title from "@/shared/components/atoms/Title";
 import Button from "@/shared/components/atoms/Button";
 import { noSurvey } from "@/assets/images/images";
 function SurveyCardSkeleton() {
@@ -97,14 +96,20 @@ export default function SurveyList() {
   return (
     <div className="space-y-3">
       {surveys.map((survey) => (
-        <SurveyCard
+        <Link
           key={survey.id}
-          survey={survey}
-          selected={selected.has(survey.id)}
-          onToggle={() => toggleSelect(survey.id)}
-          onSend={() => handleSend(survey)}
-          onMore={() => handleMore(survey)}
-        />
+          href={`/dashboard/surveys/${survey.id}`}
+          className="block"
+        >
+          <SurveyCard
+            key={survey.id}
+            survey={survey}
+            selected={selected.has(survey.id)}
+            onToggle={() => toggleSelect(survey.id)}
+            onSend={() => handleSend(survey)}
+            onMore={() => handleMore(survey)}
+          />
+        </Link>
       ))}
     </div>
   );

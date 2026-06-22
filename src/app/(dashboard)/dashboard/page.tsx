@@ -1,8 +1,5 @@
-import SurveyList from "@/modules/dashboard/surveys/components/organisms/SurveyList";
+import React from "react";
+
 export default function page() {
-  return (
-    <div className="ds-container ds-py-lg">
-      <SurveyList />
-    </div>
-  );
+  return <div>Dashboard</div>;
 }

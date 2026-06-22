@@ -11,8 +11,8 @@ interface Props {
   center?: boolean;
 }
 export default function Images({
-  src,
-  alt,
+  src = "",
+  alt = "images",
   className,
   width = 100,
   height = 100,

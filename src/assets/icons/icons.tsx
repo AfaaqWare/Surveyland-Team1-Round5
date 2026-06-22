@@ -1,4 +1,21 @@
-import { Sun, Moon, ListMinus, Check, Eye, EyeOff } from "lucide-react";
+import {
+  Sun,
+  Moon,
+  ListMinus,
+  Check,
+  Eye,
+  EyeOff,
+  ClipboardList,
+  Calendar,
+  User,
+  Pencil,
+  ExternalLink,
+  Clock9,
+  Link,
+  List,
+  Disc,
+  Trash,
+} from "lucide-react";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
@@ -9,7 +26,13 @@ import { PiTelegramLogo } from "react-icons/pi";
 import upload from "./upload.svg";
 
 export {
+  Disc,
+  List,
+  Link,
+  Clock9,
   upload,
+  Pencil,
+  ExternalLink,
   addCoverIcon,
   Sun,
   Moon,
@@ -24,4 +47,8 @@ export {
   MdOutlineEmail,
   TbLockPassword,
   PiTelegramLogo,
+  User,
+  Calendar,
+  ClipboardList,
+  Trash,
 };

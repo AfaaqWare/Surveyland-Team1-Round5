@@ -1,10 +1,12 @@
 import SurveyList from "@/modules/dashboard/surveys/components/organisms/SurveyList";
-
+import DashboardTemplate from "@/shared/components/template/DashboardTemplate";
 export default function Page() {
   // ← capital P
   return (
-    <div className="ds-container ds-py-lg">
-      <SurveyList />
-    </div>
+    <DashboardTemplate>
+      <div className="ds-container ds-py-lg">
+        <SurveyList />
+      </div>
+    </DashboardTemplate>
   );
 }

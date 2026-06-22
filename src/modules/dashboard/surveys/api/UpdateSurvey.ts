@@ -13,6 +13,6 @@ interface SurveyParams {
 export function UpdateSurvey({
   surveyId,
   form,
-}: SurveyParams): Promise<string> {
-  return ApiClient.put<string>(`/survey/${surveyId}`, form);
+}: SurveyParams): Promise<SurveyParams> {
+  return ApiClient.put<SurveyParams>(`/survey/${surveyId}`, form);
 }
