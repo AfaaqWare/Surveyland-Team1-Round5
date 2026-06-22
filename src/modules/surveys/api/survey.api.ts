@@ -33,3 +33,11 @@ export interface GetAllSurveysResponse {
 export function getAllSurveys(): Promise<GetAllSurveysResponse> {
   return ApiClient.get<GetAllSurveysResponse>("/survey?page=1&pageSize=200");
 }
+
+export function deleteSurvey(id: string): Promise<void> {
+  return ApiClient.delete(`/survey/${id}`);
+}
+
+export function publishSurvey(id: string): Promise<{ link: string }> {
+  return ApiClient.patch<{ link: string }>(`/survey/${id}/link`);
+}
