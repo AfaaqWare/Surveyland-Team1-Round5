@@ -1,5 +1,5 @@
-import React from "react";
+import AuthTemplate from "@/shared/components/template/AuthTemplate";
 
 export default function page() {
-  return <div>otp-verify</div>;
+  return <AuthTemplate>otp-verify</AuthTemplate>;
 }

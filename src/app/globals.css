@@ -94,6 +94,9 @@
   .ds-bg-dark-gray {
     background-color: var(--color-bg-dark);
   }
+  .ds-bg-light-blue {
+    background-color: var(--color-light-blue);
+  }
 
   /* Action Card - Teal */
   .ds-action-teal-bg {
@@ -190,12 +193,8 @@
   .ds-text-white {
     color: var(--color-text-white);
   }
-  .ds-text-dark-blue {
-    color: var(--color-dark-blue);
-  }
-
-  .ds-bg-icon-activity {
-    background-color: var(--color-bg-icon-activity);
+  .ds-text-black {
+    color: var(--color-black);
   }
   /* ================= BORDERS ================= */
   .ds-border-gray {

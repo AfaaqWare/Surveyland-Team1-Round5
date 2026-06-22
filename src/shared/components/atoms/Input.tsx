@@ -36,7 +36,7 @@ const InputForm = forwardRef<HTMLInputElement, InputFormProps>(
           {...rest}
           className={clsx(
             width,
-            "h-10 rounded-md border-1 border-[#00B7C1] p-3/75 outline-none placeholder:text-gray-400",
+            "h-10 px-2 rounded-md border-1 border-[#00B7C1] p-3/75 outline-none placeholder:text-gray-400",
             className,
             {
               "text-right placeholder:text-right": locale === "ar",
