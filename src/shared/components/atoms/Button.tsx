@@ -11,7 +11,8 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
     | "outline1"
     | "orange"
     | "white"
-    | "red";
+    | "red"
+    | "outline2";
   tag?: "button" | "link";
   href?: string;
   size?: "sm" | "md" | "lg" | "xl";
@@ -101,13 +102,15 @@ const Button = ({
     ghost: "ds-text-primary capitalize cursor-pointer",
     outline1:
       "border-2 ds-text-alt  capitalize focus:ring-primary-500 cursor-pointer",
+    outline2:
+      "border-2 ds-text-alt ds-text-two capitalize focus:ring-primary-500 cursor-pointer",
     white:
       "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
   };
 
   const sizes = {
-    sm: "px-3 py-1.5 text-sm",
+    sm: "px-2.5 py-1.5 text-sm",
     md: "px-5 py-[8px] text-[16px]",
     lg: "px-6 py-3 text-[20px]",
     xl: "px-18 py-4 text-lg",
