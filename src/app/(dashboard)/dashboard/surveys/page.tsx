@@ -1,8 +1,8 @@
-import SurveyList from "@/modules/dashboard/surveys/components/organisms/SurveyList";
+import SurveysPageTemplate from "@/modules/surveys/SurveysPageTemplate";
 export default function page() {
   return (
     <div className="ds-container ">
-      <SurveyList />
+      <SurveysPageTemplate />
     </div>
   );
 }

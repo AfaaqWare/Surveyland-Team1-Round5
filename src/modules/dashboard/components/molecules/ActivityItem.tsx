@@ -1,5 +1,5 @@
 import { timeAgoShort } from "@/shared/utils/TimeAgo";
-import { Survey } from "../../surveys/api/survey.api";
+import { Survey } from "../../../surveys/api/survey.api";
 import IconBox from "../atoms/IconBox";
 import SurveyTitle from "./SurveyTitle";
 import Text from "@/shared/components/atoms/Text";

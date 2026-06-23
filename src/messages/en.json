@@ -539,52 +539,59 @@
       "multi": "Multi Choice    ",
       "comment": "Comment Box"
     },
-    "editSurvey": {
-      "edit": "Edit Survey",
-      "canEdit": "you can Edit your Survey",
-      "title": "Title",
-      "subtitle": "Give your survey a clear and descriptive title.",
-      "titlePlaceholder": "Write New Title",
-      "description": "Description",
-      "subdescription": "Give your survey a clear and descriptive title.",
-      "descriptionPlaceholder": "Write New Description",
-      "deadline": "Deadline",
-      "subdeadline": "Choose the last date of receiving responses",
-      "status": "Status",
-      "substatus": "Set the Currnet status of your survey ",
-      "image": "Image",
-      "subimage": "This image will be displayed on your survey page",
-      "cancel": "Cancel",
-      "save": "Save Changes",
-      "loading": "Loading",
-      "succeeded": "The Survey Is Updated Successfully",
-      "failed": "Updating Survey Failed, Try Again"
-    },
-    "createSurvey": {
-      "pageTitle": "Create Survey ",
-      "pageDescription": "Create a new Survey and start collecting responses",
-      "form": {
-        "input1": {
-          "label": "Title *",
-          "description": "Give your survey a clear and descriptive title.",
-          "placeholder": "e.g. Customer Satifaction Survey"
-        },
-        "input2": {
-          "label": "Description *",
-          "description": "Give your survey a clear and descriptive title.",
-          "placeholder": "e.g. Help us improve by sharing your experience"
-        },
-        "input3": {
-          "label": "Deadline *",
-          "description": "Choose the last date of receiving responses",
-          "placeholder": "Select deadline"
-        },
-        "uploadTitle": "Drag and Drop an image here",
-        "or": "or",
-        "uploadDescription": "PNG , JPG or WEBP ( Max. 1MB)",
-        "choose": "choose file"
+    "editSurvey":{
+      "edit":"Edit Survey",
+      "canEdit":"you can Edit your Survey",
+      "title":"Title",
+      "subtitle":"Give your survey a clear and descriptive title.",
+      "titlePlaceholder":"Write New Title",
+      "description":"Description",
+      "subdescription":"Give your survey a clear and descriptive title.",
+      "descriptionPlaceholder":"Write New Description",
+      "deadline":"Deadline",
+      "subdeadline":"Choose the last date of receiving responses",
+      "status":"Status",
+      "substatus":"Set the Currnet status of your survey ",
+      "image":"Image",
+      "subimage":"This image will be displayed on your survey page",
+      "cancel":"Cancel",
+      "save":"Save Changes",
+      "loading":"Loading",
+      "succeeded":"The Survey Is Updated Successfully",
+      "failed":"Updating Survey Failed, Try Again"
+    }
+  },
+  "createSurvey": {
+    "pageTitle": "Create Survey",
+    "pageDescription": "Create a new survey and start collecting responses",
+    "form": {
+      "input1": {
+        "label": "Title *",
+        "description": "Give your survey a clear and descriptive title.",
+        "placeholder": "e.g. Customer Satisfaction Survey"
       },
+      "input2": {
+        "label": "Description *",
+        "description": "Provide a clear description of your survey's purpose.",
+        "placeholder": "e.g. Help us improve by sharing your experience"
+      },
+      "input3": {
+        "label": "Deadline *",
+        "description": "Choose the last date for receiving responses",
+        "placeholder": "Choose deadline"
+      },
+      "uploadTitle": "Drag and drop an image here",
+      "or": "or",
+      "uploadDescription": "PNG, JPG or WEBP (max 1MB)",
+      "choose": "Choose a file",
       "btn": "Create Survey"
+    }
+  },
+  "surveys": {
+    "header": {
+      "title": "My Surveys",
+      "subtitle": "Manage, Edit and track all your Survey",
+      "createSurvey": "Create Survey"
     }
   }
 }

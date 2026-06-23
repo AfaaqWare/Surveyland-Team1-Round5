@@ -90,7 +90,7 @@ const Button = ({
   ...props
 }: ButtonProps) => {
   const baseClasses =
-    "inline-flex items-center justify-center font-medium transition-all duration-200 hover:scale-[1.04] focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
+    "inline-flex items-center justify-center font-medium focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variants = {
     primary:
@@ -129,8 +129,7 @@ const Button = ({
             isRounded ? "rounded-full" : "rounded-md",
             className,
             center ? "text-center" : "",
-          )}
-        >
+          )}>
           {children}
         </Link>
       ) : (
@@ -146,8 +145,7 @@ const Button = ({
             fullWidth && "w-full",
             isRounded ? "rounded-full" : "rounded-md",
             className,
-          )}
-        >
+          )}>
           {children}
         </button>
       )}

@@ -1,4 +1,4 @@
-import EditSurveyForm from "@/modules/dashboard/surveys/components/organisms/EditSurveyForm";
+import EditSurveyForm from "@/modules/surveys/components/organisms/EditSurveyForm";
 
 interface PageProps {
   params: {

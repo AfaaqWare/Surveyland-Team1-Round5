@@ -1,7 +1,7 @@
 "use client";
 
 import { getAllResponses } from "../api/getResponses";
-import { getAllSurveys } from "../surveys/api/survey.api";
+import { getAllSurveys } from "../../surveys/api/survey.api";
 import { useApiQuery } from "@/shared/hooks/useApiQuery";
 
 export function useDashboardStats() {
@@ -18,11 +18,10 @@ export function useDashboardStats() {
     data: Surveydata,
     isLoading: SurveyLoading,
     isError: SurveyError,
-} = useApiQuery({
+  } = useApiQuery({
     queryKey: ["surveys"],
     queryFn: getAllSurveys,
-})
-
+  });
 
   const totalSurveys = Surveydata?.total ?? 0;
   const draftSurveys =
@@ -33,11 +32,11 @@ export function useDashboardStats() {
 
   return {
     dashboardStats: {
-        totalSurveys,
-        draftSurveys,
-        publishedSurveys,
-        totalResponses,
-    }, 
+      totalSurveys,
+      draftSurveys,
+      publishedSurveys,
+      totalResponses,
+    },
     isLoading: SurveyLoading || responsesLoading,
     isError: SurveyError || responsesError,
   };
