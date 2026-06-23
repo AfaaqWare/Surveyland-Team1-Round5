@@ -20,7 +20,9 @@ export default function TemplatePage() {
       />
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
         <div className="flex flex-col gap-6 lg:col-span-3">
-          <RecentSurveysTable />
+          <RecentSurveysTable
+            totalResponses={dashboardStats?.totalResponses ?? 0}
+          />
           <RecentActivityList />
         </div>
         <div className="flex flex-col gap-6 lg:col-span-2">

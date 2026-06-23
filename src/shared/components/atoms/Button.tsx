@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import { cn } from "@/lib/cn"; // أو حسب مكان ملف cn
+import { cn } from "@/lib/cn"; 
 import Link from "next/link";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -12,6 +12,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
     | "orange"
     | "white"
     | "red"
+    | "blue"
     | "outline2";
   tag?: "button" | "link";
   href?: string;
@@ -33,7 +34,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {ReactNode} [props.children]
  * Content displayed inside the button.
  *
- * @param {"primary" | "secondary" | "ghost" | "outline1 | "orange"} [props.variant="primary"]
+ * @param {"primary" | "secondary" | "ghost" | "outline1 | "orange" | "blue"} [props.variant="primary"]
  * Visual style variant of the button.
  *
  * @param {"button" | "link"} [props.tag="button"]
@@ -107,6 +108,7 @@ const Button = ({
     white:
       "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
+    blue: "ds-action-blue-icon capitalize cursor-pointer",
   };
 
   const sizes = {
