@@ -560,5 +560,38 @@
       "succeeded":"The Survey Is Updated Successfully",
       "failed":"Updating Survey Failed, Try Again"
     }
+  },
+  "createSurvey": {
+    "pageTitle": "Create Survey",
+    "pageDescription": "Create a new survey and start collecting responses",
+    "form": {
+      "input1": {
+        "label": "Title *",
+        "description": "Give your survey a clear and descriptive title.",
+        "placeholder": "e.g. Customer Satisfaction Survey"
+      },
+      "input2": {
+        "label": "Description *",
+        "description": "Provide a clear description of your survey's purpose.",
+        "placeholder": "e.g. Help us improve by sharing your experience"
+      },
+      "input3": {
+        "label": "Deadline *",
+        "description": "Choose the last date for receiving responses",
+        "placeholder": "Choose deadline"
+      },
+      "uploadTitle": "Drag and drop an image here",
+      "or": "or",
+      "uploadDescription": "PNG, JPG or WEBP (max 1MB)",
+      "choose": "Choose a file",
+      "btn": "Create Survey"
+    }
+  },
+  "surveys": {
+    "header": {
+      "title": "My Surveys",
+      "subtitle": "Manage, Edit and track all your Survey",
+      "createSurvey": "Create Survey"
+    }
   }
 }

@@ -89,7 +89,7 @@ const Button = ({
   ...props
 }: ButtonProps) => {
   const baseClasses =
-    "inline-flex items-center justify-center font-medium transition-all duration-200 hover:scale-[1.04] focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
+    "inline-flex items-center justify-center font-medium focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variants = {
     primary:
@@ -100,7 +100,7 @@ const Button = ({
       "border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
     ghost: "ds-text-primary capitalize cursor-pointer",
     outline1:
-      "border-2 ds-text-alt  capitalize focus:ring-primary-500 cursor-pointer",
+      "border-2 ds-text-alt capitalize focus:ring-primary-500 cursor-pointer",
     white:
       "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
@@ -126,8 +126,7 @@ const Button = ({
             isRounded ? "rounded-full" : "rounded-md",
             className,
             center ? "text-center" : "",
-          )}
-        >
+          )}>
           {children}
         </Link>
       ) : (
@@ -143,8 +142,7 @@ const Button = ({
             fullWidth && "w-full",
             isRounded ? "rounded-full" : "rounded-md",
             className,
-          )}
-        >
+          )}>
           {children}
         </button>
       )}

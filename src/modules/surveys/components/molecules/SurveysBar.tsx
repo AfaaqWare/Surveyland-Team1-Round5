@@ -24,12 +24,14 @@ export default function SurveysBar({
         activeFilter={activeFilter}
         onFilterChange={onFilterChange}
       />
-      <SearchInput
-        value={searchQuery}
-        onChange={onSearchChange}
-        placeholder="Search Surveys"
-      />
-      <SortDropdown value={sortOrder} onChange={onSortChange} />
+      <div className="flex items-center gap-3">
+        <SearchInput
+          value={searchQuery}
+          onChange={onSearchChange}
+          placeholder="Search Surveys"
+        />
+        <SortDropdown value={sortOrder} onChange={onSortChange} />
+      </div>
     </div>
   );
 }

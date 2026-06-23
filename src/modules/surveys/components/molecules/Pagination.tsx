@@ -14,6 +14,7 @@ export default function Pagination({
 }: PaginationProps) {
   const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
 
+
   return (
     <div className="flex items-center gap-3">
       <button

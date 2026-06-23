@@ -11,7 +11,11 @@ interface UseSurveysReturn {
 export function useSurveys(): UseSurveysReturn {
   const { data, isLoading, isError } = useQuery({
     queryKey: ["surveys"],
-    queryFn: getAllSurveys,
+    queryFn: async () => {
+      const result = await getAllSurveys();
+      console.log("surveys result", result);
+      return result;
+    },
   });
 
 return {
