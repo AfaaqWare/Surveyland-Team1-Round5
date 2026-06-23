@@ -1,11 +1,12 @@
 import ApiClient from "@/services/ApiClient";
 
 export interface SurveyQuestion {
-  id: string;
-  title: string;
-  type: string;
+  qid: string;
+  questionText: string;
+  type: "mcq" | "textarea";
+  choices: string[];
+  isRequired: boolean;
 }
-
 export interface SurveyDetailsResponse {
   questions: SurveyQuestion[];
   id: string;
@@ -21,8 +22,5 @@ export interface SurveyDetailsResponse {
   lastMilestone: number;
 }
 export function getSurveyById(id: string): Promise<SurveyDetailsResponse> {
-  console.log("🔥 API CALLED WITH ID (RAW) =>", id);
-  console.log("🔥 API URL =>", `/survey/${id}`);
-  console.log("🔥 DECODED ID =>", decodeURIComponent(id));
   return ApiClient.get<SurveyDetailsResponse>(`/survey/${id}`);
 }

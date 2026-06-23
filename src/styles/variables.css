@@ -25,7 +25,7 @@
     --color-text-white: #ffffff;
     --color-text-alt: #00b7c1;
     --color-text-disabled: #80828d;
-
+    --color-text-two: #7b809d;
     /*  Action Card  */
     --color-action-teal-bg: #eefafb;
     --color-action-teal-icon: #00b7c1;
@@ -48,14 +48,14 @@
     --color-total-bg: #ebf9fa;
     --color-total-icon: #00b7c1;
     --color-draft-bg: #fff8ec;
-    --color-draft-icon: #FFA630;
-    --color-publish-bg: #EBFAF0;
-    --color-publish-icon: #2F9E44;
+    --color-draft-icon: #ffa630;
+    --color-publish-bg: #ebfaf0;
+    --color-publish-icon: #2f9e44;
     --color-res-bg: #f0ebfa;
     --color-res-icon: #7950f2;
 
-    --color-bg-icon-activity: #08B3C4;
-    
+    --color-bg-icon-activity: #08b3c4;
+
     /* border */
     --color-border-gray: #d9d9d9;
 
