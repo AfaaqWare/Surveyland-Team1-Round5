@@ -15,6 +15,17 @@ import {
   List,
   Disc,
   Trash,
+  LogOut,
+  LayoutDashboard,
+  PieChart,
+  PlusSquare,
+  Users,
+  ClockCheck,
+  SquarePen,
+  Send,
+  Lock,
+  ChartPie,
+  ChartLine,
 } from "lucide-react";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
@@ -26,6 +37,17 @@ import { PiTelegramLogo } from "react-icons/pi";
 import upload from "./upload.svg";
 
 export {
+  Users,
+  ClockCheck,
+  SquarePen,
+  Send,
+  Lock,
+  ChartPie,
+  ChartLine,
+  LayoutDashboard,
+  PieChart,
+  PlusSquare,
+  LogOut,
   Disc,
   List,
   Link,

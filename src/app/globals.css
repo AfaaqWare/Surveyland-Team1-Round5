@@ -199,6 +199,9 @@
   .ds-text-two {
     color: var(--color-text-two);
   }
+  .ds-text-sidebar {
+    color: var(--color-text-sidebar);
+  }
   /* ================= BORDERS ================= */
   .ds-border-gray {
     border: 1px solid var(--color-border-gray);
@@ -333,7 +336,7 @@
     outline: none;
     box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
   }
-  
+
   .ds-disabled:disabled {
     opacity: var(--opacity-disabled);
     pointer-events: none;
