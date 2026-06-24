@@ -124,7 +124,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             collapsed={collapsed}
           />
           <SidebarItem
-            label={t("dashbaord")}
+            label={t("logout")}
             href="/logout"
             icon={<LogOut />}
             collapsed={collapsed}

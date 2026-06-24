@@ -1,3 +1,6 @@
+import { FaListUl } from "react-icons/fa6";
+import { FaPlus } from "react-icons/fa";
+
 import {
   Sun,
   Moon,
@@ -35,7 +38,16 @@ import { TbLockPassword } from "react-icons/tb";
 import addCoverIcon from "./add-cover.svg";
 import { PiTelegramLogo } from "react-icons/pi";
 import upload from "./upload.svg";
-
+import { TiPencil } from "react-icons/ti";
+import { BsThreeDotsVertical } from "react-icons/bs";
+import { GoCircle, GoPlusCircle } from "react-icons/go";
+import {
+  IoCheckmarkCircleOutline,
+  IoCloseCircleOutline,
+} from "react-icons/io5";
+import { RiDeleteBinFill } from "react-icons/ri";
+import { IoMdClose } from "react-icons/io";
+import { FiMinusCircle } from "react-icons/fi";
 export {
   Users,
   ClockCheck,
@@ -69,6 +81,17 @@ export {
   MdOutlineEmail,
   TbLockPassword,
   PiTelegramLogo,
+  TiPencil,
+  FaPlus,
+  BsThreeDotsVertical,
+  GoCircle,
+  IoCheckmarkCircleOutline,
+  RiDeleteBinFill,
+  IoMdClose,
+  FaListUl,
+  FiMinusCircle,
+  GoPlusCircle,
+  IoCloseCircleOutline,
   User,
   Calendar,
   ClipboardList,
