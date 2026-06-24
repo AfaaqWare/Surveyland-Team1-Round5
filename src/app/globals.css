@@ -130,6 +130,10 @@
     color: var(--color-action-purple-icon);
   }
 
+  .ds-bg-icon-activity {
+    background-color: var(--color-bg-icon-activity);
+  }
+
   /* Status Badge */
   .ds-badge-teal-bg {
     background-color: var(--color-badge-teal-bg);
@@ -333,7 +337,7 @@
     outline: none;
     box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
   }
-  
+
   .ds-disabled:disabled {
     opacity: var(--opacity-disabled);
     pointer-events: none;

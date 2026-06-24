@@ -162,5 +162,22 @@
     --color-action-green-icon: #3db85f;
     --color-action-purple-bg: #1e1a40;
     --color-action-purple-icon: #8b87d8;
+
+    /* Borders */
+  --color-border-gray: #3a3b3d;
+
+    /* Status Badge */
+    --color-badge-teal-bg: #0d3d2a;
+    --color-badge-teal-text: #3db87a;
+    --color-badge-yellow-bg: #3d2e0d;
+    --color-badge-yellow-text: #e8a83a;
+    --color-badge-purple-bg: #1e1a40;
+    --color-badge-purple-text: #9b97e0;
+
+    /* Status Card Icon Box */
+    --color-total-bg: #0d3d40;
+    --color-draft-bg: #3d2e0d;
+    --color-publish-bg: #0d2e12;
+    --color-res-bg: #1e1a40;
   }
 }
