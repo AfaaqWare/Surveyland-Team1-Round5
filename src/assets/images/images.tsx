@@ -36,6 +36,9 @@ import team3 from "./team3.png";
 import team4 from "./team4.png";
 import aboutHeroSection2 from "./AboutHeroSection.png";
 import EditSurveyImg from "./EditSurveyImg.svg";
+import  LastUpdatedIcon  from "./LastUpdatedIcon.svg";
+import  QuestionsIcon  from "./QuestionsIcon.svg";
+import DeadlineIcon from "./DeadlineIcon.svg";
 export {
   aboutHeroSection2,
   hero1,
@@ -75,4 +78,7 @@ export {
   sec2imgcard3,
   sec2imgcard4,
   EditSurveyImg,
+  LastUpdatedIcon,
+  QuestionsIcon,
+  DeadlineIcon,
 };

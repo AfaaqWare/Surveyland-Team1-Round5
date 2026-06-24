@@ -7,7 +7,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "ghost" | "outline1" | "orange";
   tag?: "button" | "link";
   href?: string;
-  size?: "sm" | "md" | "lg" | "xl";
+  size?: "xs" | "sm" | "md" | "lg" | "xl";
   loading?: boolean;
   fullWidth?: boolean;
   center?: boolean;
@@ -34,7 +34,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {string} [props.href=""]
  * Navigation path used when `tag="link"`.
  *
- * @param {"sm" | "md" | "lg" | "xl"} [props.size="lg"]
+ * @param {"xs" | "sm" | "md" | "lg" | "xl"} [props.size="lg"]
  * Controls button padding and font size.
  *
  * @param {boolean} [props.loading=false]
@@ -97,6 +97,7 @@ const Button = ({
   };
 
   const sizes = {
+    xs:"text-[10px]",
     sm: "px-3 py-1.5 text-sm",
     md: "px-5 py-[8px] text-[16px]",
     lg: "px-6 py-3 text-[20px]",

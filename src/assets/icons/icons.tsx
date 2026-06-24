@@ -1,13 +1,19 @@
 import { Sun, Moon, ListMinus, Check, Eye, EyeOff } from "lucide-react";
-import { FaXTwitter } from "react-icons/fa6";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+import { FaXTwitter, FaListUl } from "react-icons/fa6";
+import { FaLinkedinIn, FaGithub, FaPlus  } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
 import addCoverIcon from "./add-cover.svg";
 import { PiTelegramLogo } from "react-icons/pi";
 import upload from "./upload.svg";
-
+import { TiPencil } from "react-icons/ti";
+import { BsThreeDotsVertical } from "react-icons/bs";
+import { GoCircle, GoPlusCircle } from "react-icons/go";
+import { IoCheckmarkCircleOutline, IoCloseCircleOutline } from "react-icons/io5";
+import { RiDeleteBinFill } from "react-icons/ri";
+import { IoMdClose } from "react-icons/io";
+import { FiMinusCircle } from "react-icons/fi";
 export {
   upload,
   addCoverIcon,
@@ -24,4 +30,15 @@ export {
   MdOutlineEmail,
   TbLockPassword,
   PiTelegramLogo,
+  TiPencil,
+  FaPlus,
+  BsThreeDotsVertical,
+  GoCircle,
+  IoCheckmarkCircleOutline,
+  RiDeleteBinFill,
+  IoMdClose,
+  FaListUl,
+  FiMinusCircle,
+  GoPlusCircle,
+  IoCloseCircleOutline,
 };
