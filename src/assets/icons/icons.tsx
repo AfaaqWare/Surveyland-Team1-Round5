@@ -1,6 +1,28 @@
+
 import { Sun, Moon, ListMinus, Check, Eye, EyeOff } from "lucide-react";
 import { FaXTwitter, FaListUl } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub, FaPlus  } from "react-icons/fa";
+
+import {
+  Sun,
+  Moon,
+  ListMinus,
+  Check,
+  Eye,
+  EyeOff,
+  ClipboardList,
+  Calendar,
+  User,
+  Pencil,
+  ExternalLink,
+  Clock9,
+  Link,
+  List,
+  Disc,
+  Trash,
+} from "lucide-react";
+import { FaXTwitter } from "react-icons/fa6";
+import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
@@ -15,7 +37,13 @@ import { RiDeleteBinFill } from "react-icons/ri";
 import { IoMdClose } from "react-icons/io";
 import { FiMinusCircle } from "react-icons/fi";
 export {
+  Disc,
+  List,
+  Link,
+  Clock9,
   upload,
+  Pencil,
+  ExternalLink,
   addCoverIcon,
   Sun,
   Moon,
@@ -30,6 +58,7 @@ export {
   MdOutlineEmail,
   TbLockPassword,
   PiTelegramLogo,
+
   TiPencil,
   FaPlus,
   BsThreeDotsVertical,
@@ -41,4 +70,9 @@ export {
   FiMinusCircle,
   GoPlusCircle,
   IoCloseCircleOutline,
+
+  User,
+  Calendar,
+  ClipboardList,
+  Trash,
 };

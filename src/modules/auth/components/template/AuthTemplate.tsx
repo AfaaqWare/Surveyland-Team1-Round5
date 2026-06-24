@@ -5,9 +5,5 @@ export default function AuthTemplate({
 }: {
   children: React.ReactNode;
 }) {
-  return (
-    <div className="ds-bg h-screen">
-      {children}
-    </div>
-  );
+  return <div className="ds-bg h-screen pt-20">{children}</div>;
 }

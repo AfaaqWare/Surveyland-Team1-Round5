@@ -2,7 +2,7 @@ import DashboardHeader from "@/modules/dashboard/components/molecules/dashboard-
 import CreateForm from "@/modules/dashboard/components/organisms/create-form";
 import { useTranslations } from "next-intl";
 
-export default function page() {
+export default function Page() {
   const t = useTranslations();
 
   return (
