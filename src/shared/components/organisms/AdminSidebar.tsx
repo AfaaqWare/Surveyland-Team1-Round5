@@ -12,7 +12,7 @@ import {
 } from "@/assets/icons/icons";
 import { useState } from "react";
 import SidebarItem from "../molecules/SidebarItem";
-
+import { useTranslations } from "next-intl";
 interface AdminSidebarProps {
   isOpen: boolean;
   onClose: () => void;
@@ -20,40 +20,49 @@ interface AdminSidebarProps {
 
 export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const [collapsed, setCollapsed] = useState(false);
+  const t = useTranslations("dashboard.sidebar");
   const menu = [
     {
-      label: "User Magagement",
+      label: t("userMagagement"),
       children: [
-        { icon: <Users />, label: "Dashboard", route: "/dashboard" },
-        { icon: <ClockCheck />, label: "Roles & Permission", route: "/roles" },
+        { icon: <Users />, label: t("dashboard"), route: "/dashboard" },
+        {
+          icon: <ClockCheck />,
+          label: t("rolesPermission"),
+          route: "/roles",
+        },
       ],
     },
     {
-      label: "Survey Management",
+      label: t("surveyManagement"),
       children: [
         {
           icon: <ClipboardList />,
-          label: "All Surveys",
+          label: t("allSurveys"),
           route: "/all-surveys",
         },
         {
           icon: <SquarePen />,
-          label: "Draft Surveys",
+          label: t("draftSurveys"),
           route: "/draft-surveys",
         },
         {
           icon: <Send />,
-          label: "Published Surveys",
+          label: t("publishedSurveys"),
           route: "/published-surveys",
         },
-        { icon: <Lock />, label: "Closed Surveys", route: "/closed-surveys" },
+        {
+          icon: <Lock />,
+          label: t("closedSurveys"),
+          route: "/closed-surveys",
+        },
       ],
     },
     {
-      label: "Responose Management ",
+      label: t("ResponoseManagement"),
       children: [
-        { icon: <ChartPie />, label: "Responses", route: "/responses" },
-        { icon: <ChartLine />, label: "Analytics", route: "/analytics" },
+        { icon: <ChartPie />, label: t("responses"), route: "/responses" },
+        { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
       ],
     },
   ];
@@ -109,13 +118,13 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             Others
           </p>
           <SidebarItem
-            label="Profile"
+            label={t("profile")}
             href="/profile"
             icon={<User />}
             collapsed={collapsed}
           />
           <SidebarItem
-            label="Logout"
+            label={t("dashbaord")}
             href="/logout"
             icon={<LogOut />}
             collapsed={collapsed}

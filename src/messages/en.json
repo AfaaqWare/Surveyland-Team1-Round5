@@ -482,7 +482,18 @@
       "notifications": "Notifications",
       "surveyPreferences": "Survey Preferences",
       "accountSettings": "Account Settings",
-      "logout": "Log out"
+      "logout": "Log out",
+      "userMagagement": "User Magagement",
+      "rolesPermission": "Roles & Permission",
+      "surveyManagement": "Survey Management",
+      "allSurveys": "All Surveys",
+      "draftSurveys": "Draft Surveys",
+      "publishedSurveys": "Published Surveys",
+      "closedSurveys": "Closed Surveys",
+      "ResponoseManagement": "Responose Management",
+      "responses": "Responses",
+      "analytics": "Analytics",
+      "profile": "Profile"
     },
     "profile": {
       "title": "Account Information",
@@ -539,26 +550,26 @@
       "multi": "Multi Choice    ",
       "comment": "Comment Box"
     },
-    "editSurvey":{
-      "edit":"Edit Survey",
-      "canEdit":"you can Edit your Survey",
-      "title":"Title",
-      "subtitle":"Give your survey a clear and descriptive title.",
-      "titlePlaceholder":"Write New Title",
-      "description":"Description",
-      "subdescription":"Give your survey a clear and descriptive title.",
-      "descriptionPlaceholder":"Write New Description",
-      "deadline":"Deadline",
-      "subdeadline":"Choose the last date of receiving responses",
-      "status":"Status",
-      "substatus":"Set the Currnet status of your survey ",
-      "image":"Image",
-      "subimage":"This image will be displayed on your survey page",
-      "cancel":"Cancel",
-      "save":"Save Changes",
-      "loading":"Loading",
-      "succeeded":"The Survey Is Updated Successfully",
-      "failed":"Updating Survey Failed, Try Again"
+    "editSurvey": {
+      "edit": "Edit Survey",
+      "canEdit": "you can Edit your Survey",
+      "title": "Title",
+      "subtitle": "Give your survey a clear and descriptive title.",
+      "titlePlaceholder": "Write New Title",
+      "description": "Description",
+      "subdescription": "Give your survey a clear and descriptive title.",
+      "descriptionPlaceholder": "Write New Description",
+      "deadline": "Deadline",
+      "subdeadline": "Choose the last date of receiving responses",
+      "status": "Status",
+      "substatus": "Set the Currnet status of your survey ",
+      "image": "Image",
+      "subimage": "This image will be displayed on your survey page",
+      "cancel": "Cancel",
+      "save": "Save Changes",
+      "loading": "Loading",
+      "succeeded": "The Survey Is Updated Successfully",
+      "failed": "Updating Survey Failed, Try Again"
     }
   },
   "createSurvey": {
@@ -572,18 +583,18 @@
       },
       "input2": {
         "label": "Description *",
-        "description": "Provide a clear description of your survey's purpose.",
+        "description": "Provide a clear description that explains the purpose of the survey.",
         "placeholder": "e.g. Help us improve by sharing your experience"
       },
       "input3": {
         "label": "Deadline *",
-        "description": "Choose the last date for receiving responses",
-        "placeholder": "Choose deadline"
+        "description": "Select the last date for accepting responses",
+        "placeholder": "Select deadline"
       },
       "uploadTitle": "Drag and drop an image here",
       "or": "or",
-      "uploadDescription": "PNG, JPG or WEBP (max 1MB)",
-      "choose": "Choose a file",
+      "uploadDescription": "PNG, JPG, or WEBP (max 1 MB)",
+      "choose": "Choose File",
       "btn": "Create Survey"
     }
   },
