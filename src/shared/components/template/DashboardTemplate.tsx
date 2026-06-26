@@ -33,7 +33,7 @@ export default function DashboardTemplate({ children }: Props) {
             </>
           )}
         </div>
-        <main className="flex-1 md:ml-5 pt-20 p-6">{children}</main>
+        <main className="flex-1  pt-20 p-3">{children}</main>
       </div>
     </div>
   );

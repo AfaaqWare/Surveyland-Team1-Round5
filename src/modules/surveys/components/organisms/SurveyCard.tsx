@@ -11,6 +11,7 @@ interface Props {
   onCopyLink: () => void;
   onDelete: () => void;
   onShare: () => void;
+  onDetails: () => void;
 }
 
 export default function SurveyCard({
@@ -21,6 +22,7 @@ export default function SurveyCard({
   onCopyLink,
   onDelete,
   onShare,
+  onDetails,
 }: Props) {
   return (
     <div className="flex flex-col ds-bg rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-150">
@@ -36,6 +38,7 @@ export default function SurveyCard({
       <SurveyCardActions
         onPreview={onPreview}
         onEdit={onEdit}
+        onDetails={onDetails}
         onShare={onShare}
       />
     </div>

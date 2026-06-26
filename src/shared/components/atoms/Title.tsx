@@ -16,7 +16,7 @@ export default function Title({
 }: Props) {
   const sizes = {
     xs: "text-xs",
-    sm: "text-base",
+    sm: "text-sm",
     md: "text-2xl",
     lg: "text-3xl",
     xl: "text-4xl",
@@ -28,7 +28,7 @@ export default function Title({
     secondary: "ds-text-secondary",
     alt: "ds-text-alt",
     dark: "text-[var(--color-text-primary)]",
-    basic:"ds-text-white"
+    basic: "ds-text-white",
   };
   return (
     <>

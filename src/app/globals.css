@@ -76,6 +76,9 @@
   .ds-bg-primary-900 {
     background-color: var(--color-primary-900);
   }
+  .ds-bg-primary-250 {
+    background-color: var(--color-primary-250);
+  }
   .ds-bg-primary {
     background-color: var(--color-primary);
   }

@@ -91,7 +91,10 @@ export default function SurveysPageTemplate() {
                 survey={survey}
                 onDelete={() => deleteSurvey(survey.id)}
                 onEdit={() => {
-                  router.push(`/dashboard/surveys/${survey.id}/edit`);
+                  router.push(`/dashboard/surveys/${survey.id}/editsurvey`);
+                }}
+                onDetails={() => {
+                  router.push(`/dashboard/surveys/${survey.id}`);
                 }}
                 onPreview={() =>
                   router.push(`/dashboard/surveys/${survey.id}/preview`)
