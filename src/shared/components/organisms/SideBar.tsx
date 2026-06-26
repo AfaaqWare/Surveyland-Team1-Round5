@@ -31,14 +31,13 @@ export default function Sidebar() {
       icon: <ClipboardList />,
     },
     { label: "Analytics", href: "/dashboard/analytics", icon: <PieChart /> },
-    { label: "Profile", href: "/profile", icon: <User /> },
   ];
 
   return (
     <aside
       className={` border-r ds-bg flex flex-col justify-between  transition-all h-[calc(100vh-80px)]
         
-      ${collapsed ? "w-20" : "w-64"}
+      ${collapsed ? "w-20" : "w-60"}
       `}
     >
       {/* Top */}
@@ -77,10 +76,17 @@ export default function Sidebar() {
       {/* Bottom */}
       <div className="p-3 border-t space-y-2">
         <SidebarItem
+          label="profile"
+          href="/profile"
+          icon={<User />}
+          collapsed={collapsed}
+        />
+        <SidebarItem
           label="Logout"
           href="/logout"
-          icon={<LogOut />}
+          icon={<LogOut color="red" />}
           collapsed={collapsed}
+          className="text-red-500"
         />
       </div>
     </aside>

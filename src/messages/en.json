@@ -532,7 +532,9 @@
       "overviewTitle": "Survey Status Overview",
       "published": "Published",
       "draft": "Draft",
-      "closed": "Closed"
+      "closed": "Closed",
+      "totalUsers": "Total Users",
+      "totalUsersSubtitle": "from last month"
     },
     "recentSurveys": {
       "title": "Recent Surveys",

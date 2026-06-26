@@ -1,6 +1,5 @@
-import { FaListUl } from "react-icons/fa6";
-import { FaPlus } from "react-icons/fa";
-
+import { FaXTwitter, FaListUl } from "react-icons/fa6";
+import { FaLinkedinIn, FaGithub, FaPlus } from "react-icons/fa";
 import {
   Sun,
   Moon,
@@ -29,9 +28,9 @@ import {
   Lock,
   ChartPie,
   ChartLine,
+  Info,
+  PanelLeftOpen,
 } from "lucide-react";
-import { FaXTwitter } from "react-icons/fa6";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
@@ -96,4 +95,6 @@ export {
   Calendar,
   ClipboardList,
   Trash,
+  Info,
+  PanelLeftOpen,
 };

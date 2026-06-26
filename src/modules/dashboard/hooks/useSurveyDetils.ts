@@ -16,7 +16,6 @@ export function useSurveyDetails(id: string): UseSurveyDetailsReturn {
     queryKey: ["survey-details", id],
     queryFn: () => getSurveyById(id),
   });
-  console.log("HOOK RECEIVED ID =", id);
   return {
     survey: data ?? null,
     isLoading,
