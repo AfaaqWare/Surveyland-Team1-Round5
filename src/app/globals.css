@@ -133,6 +133,10 @@
     color: var(--color-action-purple-icon);
   }
 
+  .ds-bg-icon-activity {
+    background-color: var(--color-bg-icon-activity);
+  }
+
   /* Status Badge */
   .ds-badge-teal-bg {
     background-color: var(--color-badge-teal-bg);
