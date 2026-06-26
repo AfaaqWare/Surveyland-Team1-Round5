@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ReactNode } from "react";
 import DashboardNavbar from "@/shared/components/organisms/DashboardNavbar";
-import AdminSidebar from "../components/organisms/AdminSidebar";
+import AdminSidebar from "@/shared/components/organisms/AdminSidebar";
 
 interface Props {
   children: ReactNode;
@@ -18,8 +18,8 @@ export default function AdminTemplate({ children }: Props) {
         showSidebar
         onSidebarToggle={() => setSidebarOpen((p) => !p)}
       />
-      <div className="flex flex-1 pt-20 overflow-hidden h-screen">
-        <div className="hidden md:flex flex-col h-full sticky top-20 self-start">
+      <div className="flex flex-1 pt-20">
+        <div className="hidden md:flex sticky self-start">
           <AdminSidebar
             isOpen={sidebarOpen}
             onClose={() => setSidebarOpen(false)}

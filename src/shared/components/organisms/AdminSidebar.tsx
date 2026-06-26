@@ -1,3 +1,5 @@
+"use client";
+
 import {
   Users,
   ClockCheck,
@@ -13,6 +15,7 @@ import {
 import { useState } from "react";
 import SidebarItem from "../molecules/SidebarItem";
 import { useTranslations } from "next-intl";
+
 interface AdminSidebarProps {
   isOpen: boolean;
   onClose: () => void;
@@ -21,16 +24,13 @@ interface AdminSidebarProps {
 export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const [collapsed, setCollapsed] = useState(false);
   const t = useTranslations("dashboard.sidebar");
+
   const menu = [
     {
       label: t("userMagagement"),
       children: [
         { icon: <Users />, label: t("dashboard"), route: "/dashboard" },
-        {
-          icon: <ClockCheck />,
-          label: t("rolesPermission"),
-          route: "/roles",
-        },
+        { icon: <ClockCheck />, label: t("rolesPermission"), route: "/roles" },
       ],
     },
     {
@@ -51,11 +51,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
           label: t("publishedSurveys"),
           route: "/published-surveys",
         },
-        {
-          icon: <Lock />,
-          label: t("closedSurveys"),
-          route: "/closed-surveys",
-        },
+        { icon: <Lock />, label: t("closedSurveys"), route: "/closed-surveys" },
       ],
     },
     {
@@ -69,11 +65,9 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
 
   return (
     <aside
-      className={`border-r ds-bg flex flex-col justify-between  transition-all h-[calc(100vh-80px)]
-        
-      ${collapsed ? "w-20" : "w-64"}
-      `}
-    >
+      className={`ds-bg flex flex-col justify-between transition-all h-full ${
+        collapsed ? "w-20" : "w-64" 
+      }`}>
       {/* Header / Profile */}
       <div className="p-4 flex items-center justify-between border-b border-b-md">
         {!collapsed && (
@@ -82,11 +76,9 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             <p className="text-xs text-gray-500">Admin</p>
           </div>
         )}
-
         <button
           onClick={() => setCollapsed(!collapsed)}
-          className="text-gray-500"
-        >
+          className="text-gray-500">
           ☰
         </button>
       </div>
@@ -94,13 +86,13 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       {/* Menu */}
       <nav className="p-4 space-y-1 border-b border-b-md flex flex-col gap-3">
         {menu.map((item) => (
-          <div className="flex flex-col gap-2">
+          <div key={item.label} className="flex flex-col gap-2">
             <p className="ds-text-sidebar font-semibold text-xs leading-none">
               {item.label}
             </p>
-
             {item.children.map((child) => (
               <SidebarItem
+                key={child.route}
                 label={child.label}
                 href={child.route}
                 icon={child.icon}
