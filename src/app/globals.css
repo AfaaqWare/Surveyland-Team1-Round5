@@ -76,6 +76,9 @@
   .ds-bg-primary-900 {
     background-color: var(--color-primary-900);
   }
+  .ds-bg-primary-250 {
+    background-color: var(--color-primary-250);
+  }
   .ds-bg-primary {
     background-color: var(--color-primary);
   }
@@ -333,7 +336,7 @@
     outline: none;
     box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
   }
-  
+
   .ds-disabled:disabled {
     opacity: var(--opacity-disabled);
     pointer-events: none;
