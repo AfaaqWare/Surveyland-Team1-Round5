@@ -523,7 +523,9 @@
       "overviewTitle": "نظرة عامة على حالة الاستبيانات",
       "published": "منشور",
       "draft": "مسودة",
-      "closed": "مغلق"
+      "closed": "مغلق",
+      "totalUsers": "إجمالي المستخدمين",
+      "totalUsersSubtitle": "من الشهر الماضي"
     },
     "recentSurveys": {
       "title": "الاستبيانات الأخيرة",

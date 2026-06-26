@@ -43,9 +43,12 @@ export default function AdminRecentResponsesList() {
 
   const recent = responsesData?.data.slice(0, 4) ?? [];
 
-  const getSurveyTitle = (surveyId: string) => {
-    return surveysData?.data.find((s) => s.id === surveyId)?.title ?? surveyId;
-  };
+const getSurveyTitle = (surveyId: string) => {
+  return (
+    surveysData?.data.find((s) => s.id === surveyId)?.title ?? "Deleted Survey"
+  );
+};
+
 
   return (
     <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
