@@ -4,12 +4,12 @@ import { FaXTwitter, FaListUl } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub, FaPlus  } from "react-icons/fa";
 
 import {
-  Sun,
-  Moon,
-  ListMinus,
-  Check,
-  Eye,
-  EyeOff,
+  // Sun,
+  // Moon,
+  // ListMinus,
+  // Check,
+  // Eye,
+  // EyeOff,
   ClipboardList,
   Calendar,
   User,
@@ -21,8 +21,8 @@ import {
   Disc,
   Trash,
 } from "lucide-react";
-import { FaXTwitter } from "react-icons/fa6";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+// import { FaXTwitter } from "react-icons/fa6";
+// import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
