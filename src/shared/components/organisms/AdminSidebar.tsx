@@ -29,7 +29,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     {
       label: t("userMagagement"),
       children: [
-        { icon: <Users />, label: t("dashboard"), route: "/dashboard" },
+        { icon: <Users />, label: t("dashboard"), route: "/admin/dashboard" },
         { icon: <ClockCheck />, label: t("rolesPermission"), route: "/roles" },
       ],
     },
