@@ -1,13 +1,9 @@
-import React from "react";
-import AdminSidebar from "@/shared/components/organisms/AdminSidebar";
-interface Props {
+import AdminTemplate from "@/modules/admin/template/AdminTemplate";
+
+export default function AdminDashboardLayout({
+  children,
+}: {
   children: React.ReactNode;
-}
-export default function layout({ children }: Props) {
-  return (
-    <div>
-      <AdminSidebar />
-      {children}
-    </div>
-  );
+}) {
+  return <AdminTemplate>{children}</AdminTemplate>;
 }

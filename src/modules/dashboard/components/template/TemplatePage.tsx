@@ -11,7 +11,7 @@ export default function TemplatePage() {
   const { dashboardStats, isLoading, isError } = useDashboardStats();
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-6 p-3">
       <DashboardHeader />
       <StatusRow
         dashboardStats={dashboardStats}
