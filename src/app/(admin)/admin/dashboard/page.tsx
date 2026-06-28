@@ -42,7 +42,7 @@ export default function AdminDashboardPage() {
             adminDashboardStats={adminDashboardStats}
             isLoading={isLoading}
             isError={isError}
-            centerContent={<Users size={32} color="black" className="ds-action-blue-icon" />}
+            centerContent={<Users size={32} className="text-gray-400" />}
           />
         </div>
       </div>
