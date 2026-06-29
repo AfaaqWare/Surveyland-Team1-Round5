@@ -571,7 +571,9 @@
       "save": "Save Changes",
       "loading": "Loading",
       "succeeded": "The Survey Is Updated Successfully",
-      "failed": "Updating Survey Failed, Try Again"
+      "failed": "Updating Survey Failed, Try Again",
+      "surveynotfound":"Survey Not Found",
+      "surveyimage":"Survey Image"
     }
   },
   "createSurvey": {

@@ -30,6 +30,7 @@ import {
   ChartLine,
   Info,
   PanelLeftOpen,
+  FileText,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
@@ -97,4 +98,5 @@ export {
   Trash,
   Info,
   PanelLeftOpen,
+  FileText,
 };

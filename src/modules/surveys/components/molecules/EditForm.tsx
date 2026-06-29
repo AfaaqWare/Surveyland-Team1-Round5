@@ -2,20 +2,21 @@
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import Image from "next/image";
-import { EditSurveyImg } from "@/assets/images/images";
 import Input from "@/shared/components/atoms/Input";
 import Button from "@/shared/components/atoms/Button";
-import { PiTelegramLogo } from "@/assets/icons/icons";
+import { FileText, PiTelegramLogo } from "@/assets/icons/icons";
 import { FormEvent, useState } from "react";
 import { useUpdateSurvey } from "../../hooks/useUpdateSurvey";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
+import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
 interface Prop {
   surveyId: string;
 }
 export default function EditForm({ surveyId }: Prop) {
   const t = useTranslations();
   const { mutate, isPending } = useUpdateSurvey();
+  const { data, isPending: isPendingImage } = useGetSurveyById({ surveyId });
   const [formInputs, setFormInputs] = useState({
     title: "",
     description: "",
@@ -147,11 +148,21 @@ export default function EditForm({ surveyId }: Prop) {
               {t("dashboard.editSurvey.subimage")}
             </Text>
           </div>
-          <Image
-            src={EditSurveyImg}
-            alt="Edit Survey Image"
-            className="w-84 h-90"
-          />
+          {isPendingImage ? (
+            t("dashboard.editSurvey.loading")
+          ) : !data ? (
+            t("dashboard.editSurvey.surveynotfound")
+          ) : data.cover ? (
+            <Image
+              src={data.cover}
+              alt={t("dashboard.editSurvey.surveyimage")}
+              width={336}
+              height={360}
+              className="w-84 h-90"
+            />
+          ) : (
+            <FileText className="w-84 h-90 text-gray-300 dark:text-gray-600" />
+          )}
         </div>
       </div>
       {/* Buttons */}
