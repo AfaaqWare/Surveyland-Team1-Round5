@@ -578,6 +578,7 @@
     "GetAllUsers": {
       "Title": "الحصول على جميع المستخدمين",
       "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land"
+    },
     "addQuestion": {
       "publishedSuccessfully": "تم نشر الرابط بنجاح",
       "publishedFailed": "فشل نشر الرابط، حاول مرة أخرى",
@@ -598,7 +599,7 @@
       "loadingQuestions": "جارٍ تحميل الأسئلة...",
       "couldNotLoadQuestions": "تعذر تحميل الأسئلة",
       "noQuestions": "لا توجد أسئلة لهذا الاستبيان",
-      "writeAnswer":"أكتب اجابتك هنا...",
+      "writeAnswer": "أكتب اجابتك هنا...",
       "required": "مطلوب",
       "notRequired": "غير مطلوب",
       "edit": "تعديل",
@@ -615,7 +616,7 @@
       "configureQuestion": "٢. إعداد السؤال",
       "questionText": "نص السؤال",
       "choices": "الاختيارات",
-      "enterQuestion":"أدخل سؤالك هنا...",
+      "enterQuestion": "أدخل سؤالك هنا...",
       "choice": "اختيار",
       "addChoice": "إضافة اختيار",
       "requiredQuestion": "سؤال مطلوب",

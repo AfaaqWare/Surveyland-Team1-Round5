@@ -576,6 +576,7 @@
     "GetAllUsers": {
       "Title": "Get All Users",
       "subtitle": "see all regsitered users in Survey Land"
+    },
     "addQuestion":{
       "publishedSuccessfully":"Link Is Published Successfully",
       "publishedFailed":"Link Is Falied To Publish, Try Again",
@@ -653,4 +654,5 @@
       "createSurvey": "Create Survey"
     }
   }
+}
 }

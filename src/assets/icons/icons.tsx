@@ -30,6 +30,12 @@ import {
   ChartLine,
   Info,
   PanelLeftOpen,
+  ListMinus,
+  Sun,
+  Moon,
+  Eye,
+  EyeOff,
+  Check,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
