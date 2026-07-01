@@ -30,9 +30,10 @@ import {
   ChartLine,
   Info,
   PanelLeftOpen,
+  FileText,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
-import { MdOutlineEmail } from "react-icons/md";
+import { MdOutlineEmail, MdPersonOutline } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
 import addCoverIcon from "./add-cover.svg";
 import { PiTelegramLogo } from "react-icons/pi";
@@ -47,6 +48,7 @@ import {
 import { RiDeleteBinFill } from "react-icons/ri";
 import { IoMdClose } from "react-icons/io";
 import { FiMinusCircle } from "react-icons/fi";
+import { LuTimer } from "react-icons/lu";
 export {
   Users,
   ClockCheck,
@@ -97,4 +99,7 @@ export {
   Trash,
   Info,
   PanelLeftOpen,
+  FileText,
+  LuTimer,
+  MdPersonOutline,
 };

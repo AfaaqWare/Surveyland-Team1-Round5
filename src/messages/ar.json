@@ -595,7 +595,7 @@
       "loadingQuestions": "جارٍ تحميل الأسئلة...",
       "couldNotLoadQuestions": "تعذر تحميل الأسئلة",
       "noQuestions": "لا توجد أسئلة لهذا الاستبيان",
-      "writeAnswer":"أكتب اجابتك هنا...",
+      "writeAnswer": "أكتب اجابتك هنا...",
       "required": "مطلوب",
       "notRequired": "غير مطلوب",
       "edit": "تعديل",
@@ -612,7 +612,7 @@
       "configureQuestion": "٢. إعداد السؤال",
       "questionText": "نص السؤال",
       "choices": "الاختيارات",
-      "enterQuestion":"أدخل سؤالك هنا...",
+      "enterQuestion": "أدخل سؤالك هنا...",
       "choice": "اختيار",
       "addChoice": "إضافة اختيار",
       "requiredQuestion": "سؤال مطلوب",
@@ -651,5 +651,28 @@
       "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
       "createSurvey": "إنشاء استطلاع"
     }
+  },
+  "createResponse": {
+    "responseSucceeded": "تم إرسال الرد بنجاح",
+    "responseFailed": "فشل إرسال الرد، يرجى المحاولة مرة أخرى",
+    "loading": "جارٍ تحميل تفاصيل الاستبيان...",
+    "surveyNotFound": "لم يتم العثور على الاستبيان",
+    "surveyImage": "صورة الاستبيان",
+    "deadlineIcon": "أيقونة الموعد النهائي",
+    "deadline": "الموعد النهائي:",
+    "duration": "يستغرق من 5 إلى 7 دقائق",
+    "information": "معلوماتك",
+    "name": "الاسم الكامل",
+    "enterName": "أدخل اسمك الكامل هنا",
+    "email": "البريد الإلكتروني",
+    "enterEmail": "أدخل عنوان بريدك الإلكتروني هنا",
+    "informationKept": "سيتم الحفاظ على سرية معلوماتك.",
+    "surveyQuestions": "أسئلة الاستبيان",
+    "writeAnswer": "اكتب إجابتك هنا",
+    "required": "مطلوب",
+    "notRequired": "غير مطلوب",
+    "totalQuestions": "إجمالي الأسئلة",
+    "submitting": "جارٍ الإرسال...",
+    "submitResponse": "إرسال الرد"
   }
 }
