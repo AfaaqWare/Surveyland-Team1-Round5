@@ -10,6 +10,7 @@
     --color-primary-300: #d6f2f5;
     --color-primary-600: #31d3dc;
     --color-primary-900: #a0e4ef;
+    --color-primary-250: #f6fbfe;
     --color-orange: #ffa630;
     --color-light-blue: #e5f7f9;
 
@@ -26,6 +27,8 @@
     --color-text-alt: #00b7c1;
     --color-text-disabled: #80828d;
     --color-text-two: #7b809d;
+    --color-text-sidebar: #697078;
+
     /*  Action Card  */
     --color-action-teal-bg: #eefafb;
     --color-action-teal-icon: #00b7c1;

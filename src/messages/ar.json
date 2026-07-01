@@ -484,7 +484,18 @@
       "notifications": "الإشعارات",
       "surveyPreferences": "تفضيلات الاستبيان",
       "accountSettings": "إعدادات الحساب",
-      "logout": "تسجيل الخروج"
+      "logout": "تسجيل الخروج",
+      "userMagagement": "إدارة المستخدمين",
+      "rolesPermission": "الأدوار والصلاحيات",
+      "surveyManagement": "إدارة الاستبيانات",
+      "allSurveys": "جميع الاستبيانات",
+      "draftSurveys": "الاستبيانات المسودة",
+      "publishedSurveys": "الاستبيانات المنشورة",
+      "closedSurveys": "الاستبيانات المغلقة",
+      "ResponoseManagement": "إدارة الردود",
+      "responses": "الردود",
+      "analytics": "التحليلات",
+      "profile": "الملف الشخصي"
     },
     "profile": {
       "title": "معلومات الحساب",
@@ -523,7 +534,9 @@
       "overviewTitle": "نظرة عامة على حالة الاستبيانات",
       "published": "منشور",
       "draft": "مسودة",
-      "closed": "مغلق"
+      "closed": "مغلق",
+      "totalUsers": "إجمالي المستخدمين",
+      "totalUsersSubtitle": "من الشهر الماضي"
     },
     "recentSurveys": {
       "title": "الاستبيانات الأخيرة",

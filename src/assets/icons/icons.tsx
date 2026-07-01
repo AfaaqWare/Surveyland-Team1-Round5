@@ -1,8 +1,5 @@
-
-import { Sun, Moon, ListMinus, Check, Eye, EyeOff } from "lucide-react";
 import { FaXTwitter, FaListUl } from "react-icons/fa6";
-import { FaLinkedinIn, FaGithub, FaPlus  } from "react-icons/fa";
-
+import { FaLinkedinIn, FaGithub, FaPlus } from "react-icons/fa";
 import {
   // Sun,
   // Moon,
@@ -20,9 +17,20 @@ import {
   List,
   Disc,
   Trash,
+  LogOut,
+  LayoutDashboard,
+  PieChart,
+  PlusSquare,
+  Users,
+  ClockCheck,
+  SquarePen,
+  Send,
+  Lock,
+  ChartPie,
+  ChartLine,
+  Info,
+  PanelLeftOpen,
 } from "lucide-react";
-// import { FaXTwitter } from "react-icons/fa6";
-// import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
 import { TbLockPassword } from "react-icons/tb";
@@ -32,11 +40,25 @@ import upload from "./upload.svg";
 import { TiPencil } from "react-icons/ti";
 import { BsThreeDotsVertical } from "react-icons/bs";
 import { GoCircle, GoPlusCircle } from "react-icons/go";
-import { IoCheckmarkCircleOutline, IoCloseCircleOutline } from "react-icons/io5";
+import {
+  IoCheckmarkCircleOutline,
+  IoCloseCircleOutline,
+} from "react-icons/io5";
 import { RiDeleteBinFill } from "react-icons/ri";
 import { IoMdClose } from "react-icons/io";
 import { FiMinusCircle } from "react-icons/fi";
 export {
+  Users,
+  ClockCheck,
+  SquarePen,
+  Send,
+  Lock,
+  ChartPie,
+  ChartLine,
+  LayoutDashboard,
+  PieChart,
+  PlusSquare,
+  LogOut,
   Disc,
   List,
   Link,
@@ -58,7 +80,6 @@ export {
   MdOutlineEmail,
   TbLockPassword,
   PiTelegramLogo,
-
   TiPencil,
   FaPlus,
   BsThreeDotsVertical,
@@ -70,9 +91,10 @@ export {
   FiMinusCircle,
   GoPlusCircle,
   IoCloseCircleOutline,
-
   User,
   Calendar,
   ClipboardList,
   Trash,
+  Info,
+  PanelLeftOpen,
 };
