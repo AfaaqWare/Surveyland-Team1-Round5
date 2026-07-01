@@ -571,7 +571,9 @@
       "save": "Save Changes",
       "loading": "Loading",
       "succeeded": "The Survey Is Updated Successfully",
-      "failed": "Updating Survey Failed, Try Again"
+      "failed": "Updating Survey Failed, Try Again",
+      "surveynotfound":"Survey Not Found",
+      "surveyimage":"Survey Image"
     }
   },
   "createSurvey": {
@@ -598,6 +600,11 @@
       "uploadDescription": "PNG, JPG, or WEBP (max 1 MB)",
       "choose": "Choose File",
       "btn": "Create Survey"
+      "failed": "Updating Survey Failed, Try Again"
+    },
+    "GetAllUsers": {
+      "Title": "Get All Users",
+      "subtitle": "see all regsitered users in Survey Land"
     },
     "addQuestion":{
       "publishedSuccessfully":"Link Is Published Successfully",
@@ -643,6 +650,32 @@
       "saveQuestion":"Save Question"
     }
   },
+  "createSurvey": {
+    "pageTitle": "Create Survey",
+    "pageDescription": "Create a new survey and start collecting responses",
+    "form": {
+      "input1": {
+        "label": "Title *",
+        "description": "Give your survey a clear and descriptive title.",
+        "placeholder": "e.g. Customer Satisfaction Survey"
+      },
+      "input2": {
+        "label": "Description *",
+        "description": "Provide a clear description that explains the purpose of the survey.",
+        "placeholder": "e.g. Help us improve by sharing your experience"
+      },
+      "input3": {
+        "label": "Deadline *",
+        "description": "Select the last date for accepting responses",
+        "placeholder": "Select deadline"
+      },
+      "uploadTitle": "Drag and drop an image here",
+      "or": "or",
+      "uploadDescription": "PNG, JPG, or WEBP (max 1 MB)",
+      "choose": "Choose File",
+      "btn": "Create Survey"
+    }
+  },
   "surveys": {
     "header": {
       "title": "My Surveys",
@@ -673,4 +706,5 @@
     "submitting":"Submitting",
     "submitResponse":"Submit Response"
   }
+}
 }
