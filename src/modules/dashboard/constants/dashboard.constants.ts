@@ -1,4 +1,10 @@
-import { PlusCircle, NotebookText, Share2, CirclePlus, FileX } from "lucide-react";
+import {
+  PlusCircle,
+  NotebookText,
+  Share2,
+  CirclePlus,
+  FileX,
+} from "lucide-react";
 import { ClipboardList, FileText, Send, ChartPie } from "lucide-react";
 
 export const QUICK_ACTIONS = [
@@ -33,6 +39,14 @@ export const QUICK_ACTIONS = [
     bgClass: "ds-action-purple-bg",
     iconClass: "ds-action-purple-icon",
     href: "/dashboard/share",
+  },
+  {
+    id: 5,
+    label: "All Users",
+    icon: CirclePlus,
+    bgClass: "ds-action-purple-bg",
+    iconClass: "ds-action-purple-icon",
+    href: "/dashboard/users",
   },
 ];
 

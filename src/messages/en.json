@@ -573,6 +573,9 @@
       "succeeded": "The Survey Is Updated Successfully",
       "failed": "Updating Survey Failed, Try Again"
     },
+    "GetAllUsers": {
+      "Title": "Get All Users",
+      "subtitle": "see all regsitered users in Survey Land"
     "addQuestion":{
       "publishedSuccessfully":"Link Is Published Successfully",
       "publishedFailed":"Link Is Falied To Publish, Try Again",

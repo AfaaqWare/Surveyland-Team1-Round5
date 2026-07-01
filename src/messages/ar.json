@@ -575,6 +575,9 @@
       "succeeded": "تم تحديث الاستبيان بنجاح",
       "failed": "فشل تحديث الاستبيان، حاول مرة أخرى"
     },
+    "GetAllUsers": {
+      "Title": "الحصول على جميع المستخدمين",
+      "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land"
     "addQuestion": {
       "publishedSuccessfully": "تم نشر الرابط بنجاح",
       "publishedFailed": "فشل نشر الرابط، حاول مرة أخرى",

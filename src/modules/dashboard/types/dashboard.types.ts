@@ -60,3 +60,13 @@ export interface SurveyStatusData {
   value: number;
   color: string;
 }
+// interface for get all users
+export interface User {
+  id: number;
+  name: string;
+  image: string;
+  email: string;
+  isEmailVerified: boolean;
+  role: string;
+  createdAt: string;
+}
