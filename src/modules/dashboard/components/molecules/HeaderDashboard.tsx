@@ -21,11 +21,12 @@ export default function HeaderDashboard({
   const t = useTranslations();
   return (
     <div className=" my-10 ">
-      <div className="flex justify-between">
-        <div>
+      <div className="flex flex-col md:flex-row justify-between">
+        <div className=" mb-4">
           <Title size="md">{t(title)}</Title>
           <Text className="mt-2">{t(text)}</Text>
         </div>
+        
         {isBtn && (
           <div className="flex gap-5">
             <Button size="sm" className="h-12 gap-2" variant="white">

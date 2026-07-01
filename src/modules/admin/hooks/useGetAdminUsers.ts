@@ -1,8 +1,8 @@
 "use client";
 import { useApiQuery } from "@/shared/hooks/useApiQuery";
-import { getUsersApi } from "../../api/get-users-api";
+import { getUsersApi } from "../api/getUsers";
 
-export function useGetUsers() {
+export function useGetAdminUsers() {
   return useApiQuery({
     queryKey: ["users"],
     queryFn: () => getUsersApi(),

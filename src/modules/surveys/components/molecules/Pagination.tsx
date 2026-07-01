@@ -20,7 +20,7 @@ export default function Pagination({
       <button
         onClick={() => onPageChange(currentPage - 1)}
         disabled={currentPage === 1}
-        className="p-2 rounded-xl border ds-border-gray ds-disabled">
+        className="p-2 rounded-xl border ds-border-gray ds-disabled cursor-pointer">
         <ChevronLeft size={16} className="ds-text-secondary" />
       </button>
 
@@ -29,7 +29,7 @@ export default function Pagination({
           key={page}
           onClick={() => onPageChange(page)}
           className={cn(
-            "w-9 h-9 rounded-xl border text-sm font-semibold",
+            "w-9 h-9 rounded-xl border text-sm font-semibold cursor-pointer",
             page === currentPage
               ? "ds-border-primary ds-text-alt"
               : "ds-border-gray ds-text-primary",
@@ -41,7 +41,7 @@ export default function Pagination({
       <button
         onClick={() => onPageChange(currentPage + 1)}
         disabled={currentPage === totalPages}
-        className="p-2 rounded-xl border ds-border-gray ds-disabled">
+        className="p-2 rounded-xl border ds-border-gray ds-disabled cursor-pointer">
         <ChevronRight size={16} className="ds-text-secondary" />
       </button>
     </div>

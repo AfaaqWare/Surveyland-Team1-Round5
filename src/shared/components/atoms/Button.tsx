@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import { cn } from "@/lib/cn"; // أو حسب مكان ملف cn
+import { cn } from "@/lib/cn"; 
 import Link from "next/link";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -12,10 +12,11 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
     | "orange"
     | "white"
     | "red"
+    | "blue"
     | "outline2";
   tag?: "button" | "link";
   href?: string;
-  size?: "sm" | "md" | "lg" | "xl";
+  size?: "xs" | "sm" | "md" | "lg" | "xl";
   loading?: boolean;
   fullWidth?: boolean;
   center?: boolean;
@@ -33,7 +34,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {ReactNode} [props.children]
  * Content displayed inside the button.
  *
- * @param {"primary" | "secondary" | "ghost" | "outline1 | "orange"} [props.variant="primary"]
+ * @param {"primary" | "secondary" | "ghost" | "outline1 | "orange" | "blue"} [props.variant="primary"]
  * Visual style variant of the button.
  *
  * @param {"button" | "link"} [props.tag="button"]
@@ -42,7 +43,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {string} [props.href=""]
  * Navigation path used when `tag="link"`.
  *
- * @param {"sm" | "md" | "lg" | "xl"} [props.size="lg"]
+ * @param {"xs" | "sm" | "md" | "lg" | "xl"} [props.size="lg"]
  * Controls button padding and font size.
  *
  * @param {boolean} [props.loading=false]
@@ -107,10 +108,16 @@ const Button = ({
     white:
       "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
+    blue: "ds-action-blue-icon capitalize cursor-pointer",
   };
 
   const sizes = {
+
+    xs:"text-[10px]",
+    sm: "px-3 py-1.5 text-sm",
+
     sm: "px-2.5 py-1.5 text-sm",
+
     md: "px-5 py-[8px] text-[16px]",
     lg: "px-6 py-3 text-[20px]",
     xl: "px-18 py-4 text-lg",
