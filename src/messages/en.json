@@ -682,6 +682,29 @@
       "subtitle": "Manage, Edit and track all your Survey",
       "createSurvey": "Create Survey"
     }
+  },
+  "createResponse":{
+    "responseSucceeded":"Response Is Created Successfully",
+    "responseFailed":"Response Is Failed To Create,Try Again",
+    "loading":"Loading Survey Details...",
+    "surveyNotFound":"Survey Not Found",
+    "surveyImage":"Survey Image",
+    "deadlineIcon":"Deadline Icon",
+    "deadline":"Deadline:",
+    "duration":"Take 5 - 7 minutes",
+    "information":"Your Information",
+    "name":"Full Name",
+    "enterName":"Enter Your Full Name Here",
+    "email":"Email Address",
+    "enterEmail":"Enter Your Email Address Here",
+    "informationKept":"Your information will be kept confidential.",
+    "surveyQuestions":"Survey Questions",
+    "writeAnswer":"Write Your Answer Here",
+    "required":"Required",
+    "notRequired":"Not Required",
+    "totalQuestions":"Total Questions",
+    "submitting":"Submitting",
+    "submitResponse":"Submit Response"
   }
 }
 }
