@@ -30,6 +30,7 @@ import {
   ChartLine,
   Info,
   PanelLeftOpen,
+  FileText,
   ListMinus,
   Sun,
   Moon,
@@ -103,4 +104,5 @@ export {
   Trash,
   Info,
   PanelLeftOpen,
+  FileText,
 };
