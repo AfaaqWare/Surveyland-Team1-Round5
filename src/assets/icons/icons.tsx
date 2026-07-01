@@ -1,12 +1,12 @@
 import { FaXTwitter, FaListUl } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub, FaPlus } from "react-icons/fa";
 import {
-  Sun,
-  Moon,
-  ListMinus,
-  Check,
-  Eye,
-  EyeOff,
+  // Sun,
+  // Moon,
+  // ListMinus,
+  // Check,
+  // Eye,
+  // EyeOff,
   ClipboardList,
   Calendar,
   User,
