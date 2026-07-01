@@ -1,12 +1,12 @@
 import { FaXTwitter, FaListUl } from "react-icons/fa6";
 import { FaLinkedinIn, FaGithub, FaPlus } from "react-icons/fa";
 import {
-  Sun,
-  Moon,
-  ListMinus,
-  Check,
-  Eye,
-  EyeOff,
+  // Sun,
+  // Moon,
+  // ListMinus,
+  // Check,
+  // Eye,
+  // EyeOff,
   ClipboardList,
   Calendar,
   User,
@@ -31,6 +31,12 @@ import {
   Info,
   PanelLeftOpen,
   FileText,
+  ListMinus,
+  Sun,
+  Moon,
+  Eye,
+  EyeOff,
+  Check,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail } from "react-icons/md";
