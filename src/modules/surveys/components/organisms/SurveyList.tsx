@@ -40,6 +40,7 @@ export default function SurveyList() {
           onPublish={() => console.log("publish", survey.id)}
           onCopyLink={() => console.log("copy link", survey.id)}
           onDelete={() => console.log("delete", survey.id)}
+          onDetails={() => console.log("details", survey.id)}
         />
       ))}
     </div>
