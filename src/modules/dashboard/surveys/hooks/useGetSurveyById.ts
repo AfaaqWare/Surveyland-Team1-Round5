@@ -7,10 +7,11 @@ interface Prop {
 }
 export function useGetSurveyById({ surveyId }: Prop) {
   return useApiQuery({
-    queryKey: ["surveys", "questions"],
+    queryKey: ["survey", surveyId],
     queryFn: () => GetSurveyById({ surveyId }),
     options: {
       retry: 1,
+      enabled: !!surveyId, 
     },
   });
 }
