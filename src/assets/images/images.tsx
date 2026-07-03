@@ -30,9 +30,11 @@ import team1 from "./team1.png";
 import team2 from "./team2.png";
 import team3 from "./team3.png";
 import team4 from "./team4.png";
+import AddLogoImage from "./AddLogoImage.png";
+import arrowdown from "./arrowdown.png";
+import PlusIcon from "./PlusIcon.png";
 import noSurvey from "./no-survey.svg";
 import aboutHeroSection2 from "./AboutHeroSection.png";
-import AddLogoImage from "./AddLogoImage.png";
 import EditSurveyImg from "./EditSurveyImg.svg";
 import LastUpdatedIcon from "./LastUpdatedIcon.svg";
 import QuestionsIcon from "./QuestionsIcon.svg";
@@ -74,6 +76,8 @@ export {
   aboutHeroImg,
   OurMissionImg,
   AddLogoImage,
+  arrowdown,
+  PlusIcon,
   EditSurveyImg,
   LastUpdatedIcon,
   QuestionsIcon,

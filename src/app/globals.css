@@ -97,6 +97,7 @@
   .ds-bg-dark-gray {
     background-color: var(--color-bg-dark);
   }
+  
   .ds-bg-light-blue {
     background-color: var(--color-light-blue);
   }
@@ -231,6 +232,11 @@
     border-width: var(--border-width-md);
     border-style: solid;
     border-color: var(--border-color);
+  }
+  .ds-border-secondary{
+    border-width: var(--border-width-sm);
+    border-style: solid;
+    border-color: var(--border-color-muted);
   }
   /* ================= RADIUS ================= */
   .ds-rounded-sm {
