@@ -6,7 +6,7 @@ interface Props {
   center?: boolean;
   className?: string;
 }
-export default function Title({
+export default function Text({
   children,
   size = "md",
   variant = "secondary",
@@ -24,8 +24,8 @@ export default function Title({
     secondary: "ds-text-secondary ",
     disabled: "ds-text-disabled",
     dark: "text-[var(--color-text-primary)]",
-    basic:"ds-text-white",
-    alt:"ds-text-alt"
+    basic: "ds-text-white",
+    alt: "ds-text-alt",
   };
   return (
     <>

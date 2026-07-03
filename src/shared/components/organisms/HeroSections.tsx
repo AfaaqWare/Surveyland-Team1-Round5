@@ -12,14 +12,14 @@ interface props {
 }
 export default function HeroSections({ title, text, btn1, btn2, img }: props) {
   return (
-    <div className="flex items-center justify-between ">
-      <div className="flex flex-col gap-y-8 w-160 h-100  justify-center">
+    <div className="flex items-center justify-between md:flex-row flex-col min-h-[86vh]">
+      <div className="">
         <Title>{title}</Title>
         <Text size="lg" center={false} className="max-w-md">
           {text}
         </Text>
         {/* btns */}
-        <div className="flex gap-6">
+        <div className="">
           <Button size="md">{btn1 ?? ""}</Button>
           <Button variant="outline1" size="md">
             {btn2 ?? ""}
@@ -27,7 +27,7 @@ export default function HeroSections({ title, text, btn1, btn2, img }: props) {
         </div>
       </div>
       {/* img */}
-      <Images src={img} alt="hero" width={488} height={482} />
+      <Images src={img} alt="hero" width={400} height={400} />
     </div>
   );
 }

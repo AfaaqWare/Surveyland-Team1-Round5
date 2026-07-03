@@ -1,8 +1,10 @@
 import NewPasswordFom from "@/modules/auth/components/NewPasswordFom";
-import React from "react";
+import AuthTemplate from "@/shared/components/template/AuthTemplate";
 
 export default function page() {
-  return  <div>
-              <NewPasswordFom/>
-          </div>;
+  return (
+    <AuthTemplate>
+      <NewPasswordFom />
+    </AuthTemplate>
+  );
 }

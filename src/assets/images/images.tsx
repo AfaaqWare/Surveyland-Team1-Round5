@@ -1,9 +1,5 @@
 import hero from "./heroimage.png";
-import about from "./aboutimage.svg";
-import cardImage1 from "./sec2imgcard1.png";
-import cardImage2 from "./sec2imgcard2.png";
-import cardImage3 from "./sec2imgcard3.png";
-import cardImage4 from "./sec2imgcard4.png";
+import hero1 from "./hero1.svg";
 import sec2imgcard1 from "./sec2imgcard1.png";
 import sec2imgcard2 from "./sec2imgcard2.png";
 import sec2imgcard3 from "./sec2imgcard3.png";
@@ -37,17 +33,26 @@ import team4 from "./team4.png";
 import AddLogoImage from "./AddLogoImage.png";
 import arrowdown from "./arrowdown.png";
 import PlusIcon from "./PlusIcon.png";
+import noSurvey from "./no-survey.svg";
+import aboutHeroSection2 from "./AboutHeroSection.png";
+import EditSurveyImg from "./EditSurveyImg.svg";
+import LastUpdatedIcon from "./LastUpdatedIcon.svg";
+import QuestionsIcon from "./QuestionsIcon.svg";
+import DeadlineIcon from "./DeadlineIcon.svg";
+
 export {
+  noSurvey,
+  aboutHeroSection2,
+  hero1,
   team1,
   team2,
   team3,
   team4,
   hero,
-  about,
-  cardImage1,
-  cardImage2,
-  cardImage3,
-  cardImage4,
+  sec2imgcard1,
+  sec2imgcard2,
+  sec2imgcard3,
+  sec2imgcard4,
   education1,
   education2,
   education3,
@@ -70,11 +75,11 @@ export {
   sec4imgcard4,
   aboutHeroImg,
   OurMissionImg,
-  sec2imgcard1,
-  sec2imgcard2,
-  sec2imgcard3,
-  sec2imgcard4,
   AddLogoImage,
   arrowdown,
   PlusIcon,
+  EditSurveyImg,
+  LastUpdatedIcon,
+  QuestionsIcon,
+  DeadlineIcon,
 };

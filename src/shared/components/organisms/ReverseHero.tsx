@@ -2,12 +2,13 @@ import Title from "../atoms/Title";
 import Text from "../atoms/Text";
 import Images from "../atoms/Images";
 import Button from "../atoms/Button";
+import { StaticImageData } from "next/image";
 
 interface props {
   title: string;
   text: string;
   btn1: string;
-  img: string;
+  img: string | StaticImageData;
   withShape?: boolean; // 👈 الجديد
 }
 export default function HeroSections({

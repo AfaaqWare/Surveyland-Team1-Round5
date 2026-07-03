@@ -11,6 +11,8 @@
     --color-primary-600: #31d3dc;
     --color-primary-900: #a0e4ef;
     --color-orange: #ffa630;
+    --color-primary-250: #f6fbfe;
+    --color-light-blue: #e5f7f9;
 
     /* UI Backgrounds */
     --color-bg: #ffffff;
@@ -19,10 +21,46 @@
 
     /* Text Colors */
     --color-text-primary: #1e1f24;
+    --color-black: #1e1f24;
     --color-text-secondary: #62636c;
     --color-text-white: #ffffff;
     --color-text-alt: #00b7c1;
     --color-text-disabled: #80828d;
+    --color-text-two: #7b809d;
+    --color-text-sidebar: #697078;
+
+    /*  Action Card  */
+    --color-action-teal-bg: #eefafb;
+    --color-action-teal-icon: #00b7c1;
+    --color-action-blue-bg: #eff6fc;
+    --color-action-blue-icon: #0463dc;
+    --color-action-green-bg: #f2faf3;
+    --color-action-green-icon: #1c9342;
+    --color-action-purple-bg: #f6f4fc;
+    --color-action-purple-icon: #6561c6;
+
+    /* Status Badge */
+    --color-badge-teal-bg: #e3f8ef;
+    --color-badge-teal-text: #12734b;
+    --color-badge-yellow-bg: #fff2da;
+    --color-badge-yellow-text: #d28913;
+    --color-badge-purple-bg: #e9e8f8;
+    --color-badge-purple-text: #8781d7;
+
+    /* Status Card Icon Box */
+    --color-total-bg: #ebf9fa;
+    --color-total-icon: #00b7c1;
+    --color-draft-bg: #fff8ec;
+    --color-draft-icon: #ffa630;
+    --color-publish-bg: #ebfaf0;
+    --color-publish-icon: #2f9e44;
+    --color-res-bg: #f0ebfa;
+    --color-res-icon: #7950f2;
+
+    --color-bg-icon-activity: #08b3c4;
+
+    /* border */
+    --color-border-gray: #d9d9d9;
 
     /* Dark Mode */
     --color-bg-dark: #252728;
@@ -110,13 +148,39 @@
     --hero-text-max-width: 418px;
   }
   /* Dark Variant */
- .dark {
-  --color-bg: var(--color-bg-dark);
-  --color-bg-alt: var(--color-bg-alt-dark);
-  --color-form: var(--color-form-dark);
-  --color-text-primary: var(--color-text-primary-dark);
-  --color-text-secondary: var(--color-text-secondary-dark);
-  --color-text-disabled: var(--color-text-disabled-dark);
-  --color-text-white: #1e1f24;
-}
+  .dark {
+    --color-bg: var(--color-bg-dark);
+    --color-bg-alt: var(--color-bg-alt-dark);
+    --color-form: var(--color-form-dark);
+    --color-text-primary: var(--color-text-primary-dark);
+    --color-text-secondary: var(--color-text-secondary-dark);
+    --color-text-disabled: var(--color-text-disabled-dark);
+    --color-text-white: #1e1f24;
+
+    --color-action-teal-bg: #0d3d40;
+    --color-action-teal-icon: #00b7c1;
+    --color-action-blue-bg: #0d2a4a;
+    --color-action-blue-icon: #4a9fe8;
+    --color-action-green-bg: #0d2e12;
+    --color-action-green-icon: #3db85f;
+    --color-action-purple-bg: #1e1a40;
+    --color-action-purple-icon: #8b87d8;
+
+    /* Borders */
+  --color-border-gray: #3a3b3d;
+
+    /* Status Badge */
+    --color-badge-teal-bg: #0d3d2a;
+    --color-badge-teal-text: #3db87a;
+    --color-badge-yellow-bg: #3d2e0d;
+    --color-badge-yellow-text: #e8a83a;
+    --color-badge-purple-bg: #1e1a40;
+    --color-badge-purple-text: #9b97e0;
+
+    /* Status Card Icon Box */
+    --color-total-bg: #0d3d40;
+    --color-draft-bg: #3d2e0d;
+    --color-publish-bg: #0d2e12;
+    --color-res-bg: #1e1a40;
+  }
 }

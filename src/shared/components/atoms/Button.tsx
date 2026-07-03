@@ -1,13 +1,22 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import { cn } from "@/lib/cn"; // أو حسب مكان ملف cn
+import { cn } from "@/lib/cn"; 
 import Link from "next/link";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children?: ReactNode;
-  variant?: "primary" | "secondary" | "ghost" | "outline1" | "orange";
+  variant?:
+    | "primary"
+    | "secondary"
+    | "ghost"
+    | "outline1"
+    | "orange"
+    | "white"
+    | "red"
+    | "blue"
+    | "outline2";
   tag?: "button" | "link";
   href?: string;
-  size?: "sm" | "md" | "lg" | "xl";
+  size?: "xs" | "sm" | "md" | "lg" | "xl";
   loading?: boolean;
   fullWidth?: boolean;
   center?: boolean;
@@ -25,7 +34,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {ReactNode} [props.children]
  * Content displayed inside the button.
  *
- * @param {"primary" | "secondary" | "ghost" | "outline1"} [props.variant="primary"]
+ * @param {"primary" | "secondary" | "ghost" | "outline1 | "orange" | "blue"} [props.variant="primary"]
  * Visual style variant of the button.
  *
  * @param {"button" | "link"} [props.tag="button"]
@@ -34,7 +43,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  * @param {string} [props.href=""]
  * Navigation path used when `tag="link"`.
  *
- * @param {"sm" | "md" | "lg" | "xl"} [props.size="lg"]
+ * @param {"xs" | "sm" | "md" | "lg" | "xl"} [props.size="lg"]
  * Controls button padding and font size.
  *
  * @param {boolean} [props.loading=false]
@@ -82,21 +91,29 @@ const Button = ({
   ...props
 }: ButtonProps) => {
   const baseClasses =
-    "inline-flex items-center justify-center font-medium transition-all duration-200 hover:scale-[1.04] focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
+    "inline-flex items-center justify-center font-medium focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variants = {
     primary:
       "ds-bg-primary text-white capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
-     orange:
+    orange:
       "ds-bg-orange text-white capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
-      secondary:
+    secondary:
       "border-2 border-skill text-white capitalize hover:opacity-95 cursor-pointer",
     ghost: "ds-text-primary capitalize cursor-pointer",
     outline1:
       "border-2 ds-text-alt  capitalize focus:ring-primary-500 cursor-pointer",
+    outline2:
+      "border-2 ds-text-alt ds-text-two capitalize focus:ring-primary-500 cursor-pointer",
+    white:
+      "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
+    red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
+    blue: "ds-action-blue-icon capitalize cursor-pointer",
   };
 
   const sizes = {
+
+    xs:"text-[10px]",
     sm: "px-3 py-1.5 text-sm",
     md: "px-5 py-[8px] text-[16px]",
     lg: "px-6 py-3 text-[20px]",
@@ -116,8 +133,7 @@ const Button = ({
             isRounded ? "rounded-full" : "rounded-md",
             className,
             center ? "text-center" : "",
-          )}
-        >
+          )}>
           {children}
         </Link>
       ) : (
@@ -133,8 +149,7 @@ const Button = ({
             fullWidth && "w-full",
             isRounded ? "rounded-full" : "rounded-md",
             className,
-          )}
-        >
+          )}>
           {children}
         </button>
       )}

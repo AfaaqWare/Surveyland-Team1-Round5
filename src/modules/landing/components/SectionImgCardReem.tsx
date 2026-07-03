@@ -5,7 +5,7 @@ import { imgCardDataReem } from "@/shared/utils/imgCardDataReem";
 
 export default function SectionImgCardReem() {
   return (
-    <div className="grid grid-cols-4 gap-6 mt-4">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-4">
       {imgCardDataReem.map((card) => (
         <ImgCard
           key={card.id}
