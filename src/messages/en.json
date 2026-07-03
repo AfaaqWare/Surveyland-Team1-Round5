@@ -552,6 +552,17 @@
       "multi": "Multi Choice    ",
       "comment": "Comment Box"
     },
+    "CommentQuestionsPreview":{
+      "preview":"Preview Question",
+      "view":"View Plans",
+      "create":"Create Survey",
+      "addLogo":"Add Logo",
+      "explain":"Explaining Physics Concepts",
+      "edit":"Edit",
+      "done":"Done",
+      "send":"Send Survey",
+      "publishSucceeded":"Survey Is Published Successfully",
+      "publishFailed":"Publishing Survey Is Failed,Try Again",
     "editSurvey": {
       "edit": "Edit Survey",
       "canEdit": "you can Edit your Survey",
@@ -673,7 +684,7 @@
       "or": "or",
       "uploadDescription": "PNG, JPG, or WEBP (max 1 MB)",
       "choose": "Choose File",
-      "btn": "Create Survey"
+      "btn": "Create Survey",
     }
   },
   "surveys": {

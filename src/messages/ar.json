@@ -554,6 +554,17 @@
       "multi": "خيارات متعددة",
       "comment": "مربع تعليق"
     },
+    "CommentQuestionsPreview": {
+    "preview": "معاينة السؤال",
+    "view": "عرض الخطط",
+    "create": "إنشاء استبيان",
+    "addLogo": "إضافة شعار",
+    "explain": "شرح مفاهيم الفيزياء",
+    "edit": "تعديل",
+    "done": "تم",
+    "send": "إرسال الاستبيان",
+    "publishSucceeded":"تم نشر الاستبيان بنجاح",
+    "publishFailed":"لقد فشل نشر الاستبيان,حاول مرة اخري",
     "editSurvey": {
       "edit": "تعديل الاستبيان",
       "canEdit": "يمكنك تعديل الاستبيان الخاص بك",
@@ -656,7 +667,7 @@
       "title": "استطلاعاتي",
       "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
       "createSurvey": "إنشاء استطلاع"
-    }
+    },
   },
   "createResponse": {
     "responseSucceeded": "تم إرسال الرد بنجاح",
