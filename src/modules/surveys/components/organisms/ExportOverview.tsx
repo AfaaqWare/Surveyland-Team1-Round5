@@ -1,0 +1,71 @@
+"use client";
+import ExportSummaryCard from "@/modules/surveys/components/organisms/ExportSummaryCard";
+import ExportResponsesTable from "@/modules/surveys/components/organisms/ExportResponesTable";
+import ExportSettingsPanel from "@/modules/surveys/components/organisms/ExportPanel";
+import { useExportSurvey } from "../../hooks/useExportSurvey";
+import { exportToExcel } from "../../utils/exportToExcel";
+import HeaderDashboard from "@/modules/dashboard/components/molecules/HeaderDashboard";
+import Title from "@/shared/components/atoms/Title";
+import InfoBox from "../molecules/InfoBox";
+import { useState } from "react";
+import ExportResponsesCards from "./ExportResponsesCards";
+interface Props {
+  surveyId: string;
+}
+export default function ExportOverview({ surveyId }: Props) {
+  const { data, isPending } = useExportSurvey(surveyId);
+  const [fileName, setFileName] = useState(data?.data.surveyTitle ?? "Survey");
+
+  if (isPending) {
+    return <div>Loading...</div>;
+  }
+  if (!data?.data.rows.length) {
+    return "no responses yet";
+  }
+
+  return (
+    <div>
+      <HeaderDashboard
+        title="Export Responses"
+        text="Export all survey responses to Excel file."
+        isBtn={true}
+        selectedSurveyId={surveyId}
+      />
+      <div className="grid lg:grid-cols-[1fr_260px] gap-3 ">
+        <div className="space-y-6 ds-bg p-5 rounded-lg">
+          <div className="flex flex-col md:flex-row gap-1 p">
+            <Title size="md" className="mx-3 font-semibold">
+              Responses Preview
+            </Title>
+            <ExportSummaryCard
+              totalResponses={data?.data.count ?? 0}
+              totalQuestions={data?.data.headers.length ?? 0}
+              totalShowing={data?.data.rows.length}
+            />
+          </div>
+          <InfoBox />
+          <div className="hidden lg:block">
+            <ExportResponsesTable rows={data?.data.rows ?? []} />
+          </div>
+          <div className="block lg:hidden">
+            <ExportResponsesCards rows={data?.data.rows ?? []} />
+          </div>
+        </div>
+
+        <ExportSettingsPanel
+          fileName={fileName}
+          onFileNameChange={setFileName}
+          includeName={true}
+          includeEmail={true}
+          includeDate={true}
+          onToggleName={() => {}}
+          onToggleEmail={() => {}}
+          onToggleDate={() => {}}
+          onExport={() => {
+            exportToExcel(data.data.rows, data.data.headers, fileName);
+          }}
+        />
+      </div>
+    </div>
+  );
+}
