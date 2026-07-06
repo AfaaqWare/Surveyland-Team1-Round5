@@ -59,6 +59,10 @@
 
     --color-bg-icon-activity: #08b3c4;
 
+    --color-card-bg: #ffffff;
+    --color-card-highlight-bg: var(--color-primary-300);
+    --color-text-on-highlight: #1e1f24;
+
     /* border */
     --color-border-gray: #d9d9d9;
 
@@ -167,7 +171,7 @@
     --color-action-purple-icon: #8b87d8;
 
     /* Borders */
-  --color-border-gray: #3a3b3d;
+    --color-border-gray: #3a3b3d;
 
     /* Status Badge */
     --color-badge-teal-bg: #0d3d2a;
@@ -182,5 +186,9 @@
     --color-draft-bg: #3d2e0d;
     --color-publish-bg: #0d2e12;
     --color-res-bg: #1e1a40;
+
+    /* Pricing Cards */
+    --color-card-bg: #181a1b;
+    --color-card-highlight-bg: #a0e4ef;
   }
 }
