@@ -68,7 +68,6 @@
           "title": "Competitor Analysis Survey",
           "text": "Compares your brand to competitors"
         },
-        "btn": "Use Template",
         "card6": {
           "title": "Course Evaluation Survey",
           "text": "Assesses course content and delivery"
@@ -81,7 +80,7 @@
           "title": "Student Satisfaction Survey",
           "text": "Measures overall educational experience"
         },
-        "btn": " Use Template"
+        "btn": "Use Template"
       }
     },
     "fourthSection": {
@@ -320,11 +319,11 @@
     },
     "box4": {
       "title": "Do I need coding experience to create a form ?",
-      "text": "Not at all! WithSurveyLand’s drag-and-drop builder, you don’t need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it’s absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
+      "text": "Not at all! WithSurveyLand's drag-and-drop builder, you don't need any coding experience to create the perfect form for your needs. Advanced users can go directly into the HTML code and make adjustments, but it's absolutely not necessary. With our Theme Designer, you can change the style of your form with just a few clicks."
     },
     "box5": {
       "title": "Is SurveyLand free ?",
-      "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
+      "text": "SurveyLand has multiple subscription options, including a free plan. Free users have access to all of the same features as paid users, but with lower limits on form counts, form submissions, form views, upload space and submission storage. To check out the different options, visit our Pricing page"
     },
     "box6": {},
     "box7": {
@@ -333,11 +332,11 @@
     },
     "box8": {
       "title": "How does SurveyLand work ?",
-      "text": "SurveyLand is a powerful online form builder with an intuitive, no-code interface — perfect for those looking for an easy way to create and customize forms. Create your own forms from scratch or pick from 10,000+ different ready-made templates. Use our drag-and-drop builder to craft the perfect form for your business. Integrate with helpful tools and widgets, change fonts and colors, upload branding assets and images, and so much more. When you’re done, share your form via email, link, QR code, or by embedding it in your website or social media platforms.SurveyLand also offers an entire suite of handy tools that can help you make the most of your data. Browse our tools to learn how to collect e-signatures, generate PDFs, share form reports and charts, create your own online store, and so much more.To get started, simply sign up for one of our plans — ranging from our free Starter plan to a variety of paid plans."
+      "text": "SurveyLand is a powerful online form builder with an intuitive, no-code interface — perfect for those looking for an easy way to create and customize forms. Create your own forms from scratch or pick from 10,000+ different ready-made templates. Use our drag-and-drop builder to craft the perfect form for your business. Integrate with helpful tools and widgets, change fonts and colors, upload branding assets and images, and so much more. When you're done, share your form via email, link, QR code, or by embedding it in your website or social media platforms.SurveyLand also offers an entire suite of handy tools that can help you make the most of your data. Browse our tools to learn how to collect e-signatures, generate PDFs, share form reports and charts, create your own online store, and so much more.To get started, simply sign up for one of our plans — ranging from our free Starter plan to a variety of paid plans."
     },
     "box9": {
       "title": "What can I use SurveyLand for ?",
-      "text": "SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand’s drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you’re gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand’s PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
+      "text": "SurveyLand is an all-in-one platform that helps people and organizations collect and manage data. You can use SurveyLand's drag-and-drop interface to create customized forms and surveys that are tailored to your unique needs — without any coding knowledge. Use SurveyLand to make collecting information a seamless experience, whether you're gathering customer feedback, processing payments securely, or registering event attendees.SurveyLand also offers an entire suite of tools to streamline data management. Organize form data in SurveyLand Tables, manage responses in SurveyLand Inbox, and create fillable PDF forms in SurveyLand's PDF Editor. It also offers more advanced data management tools, like SurveyLand Workflows to automate workflows, SurveyLand Report Builder for detailed analytics, and SurveyLand Sign to securely collect e-signatures. SurveyLand is a versatile and comprehensive tool that lets you efficiently collect, manage, and analyze data, all in one place."
     }
   },
   "pricingPage": {
@@ -346,8 +345,7 @@
     "btn1": "Monthly",
     "btn2": "Yearly",
     "cardBtn": "Choose plan",
-    "cardtitle": "What’s included",
-
+    "cardtitle": "What's included",
     "card1": {
       "title": "Basic",
       "description": "Create interactive forms that connect to your workflow",
@@ -420,7 +418,7 @@
       "text": "Please enter the verification code sent to your email",
       "back-button": "Back to Sign In",
       "verify-title": "Verify Your Identity",
-      "code-sent": "We’ve sent a 6-digit code to your email, Please enter it below to verify your account",
+      "code-sent": "We've sent a 6-digit code to your email, Please enter it below to verify your account",
       "resend-timer": "Resend code in {time}",
       "resend": "Resend Code",
       "sending": "Sending...",
@@ -453,7 +451,7 @@
   "otp-verify": {},
   "new-password": {
     "title": "Create New Password",
-    "subtitle": "Please enter your new password below. Make sure it’s strong and secure",
+    "subtitle": "Please enter your new password below. Make sure it's strong and secure",
     "text": "Password must be at least 8 characters, include an uppercase letter and a number",
     "btnLoading": "Loading",
     "btnReset": "Reset Password",
@@ -467,12 +465,11 @@
   },
   "get-profile": {},
   "topbar": {
-    "text": "Don’t have account?",
+    "text": "Don't have account?",
     "apply": "Apply Now",
     "login": "Log in",
     "signup": "Sign up"
   },
-
   "dashboard": {
     "sidebar": {
       "dashboard": "Dashboard",
@@ -482,7 +479,18 @@
       "notifications": "Notifications",
       "surveyPreferences": "Survey Preferences",
       "accountSettings": "Account Settings",
-      "logout": "Log out"
+      "logout": "Log out",
+      "userMagagement": "User Magagement",
+      "rolesPermission": "Roles & Permission",
+      "surveyManagement": "Survey Management",
+      "allSurveys": "All Surveys",
+      "draftSurveys": "Draft Surveys",
+      "publishedSurveys": "Published Surveys",
+      "closedSurveys": "Closed Surveys",
+      "ResponoseManagement": "Responose Management",
+      "responses": "Responses",
+      "analytics": "Analytics",
+      "profile": "Profile"
     },
     "profile": {
       "title": "Account Information",
@@ -504,10 +512,48 @@
       "editProfile": "Edit Profile",
       "logout": "Log out"
     },
+    "CommentBoxFirstQuestion": {
+      "AddQuestion": "Add question type Text Area (Comment Box)",
+      "View": "View Plans",
+      "CreateSurvey": "Create Survey",
+      "AddLogo": "Add Logo",
+      "Explaining": "Explaining Physics Concepts",
+      "Edit": "Edit",
+      "Q1": "Q1",
+      "Placeholder": "Enter Your Question",
+      "Comment": "Comment Box",
+      "Next": "NEXT QUESTION",
+      "Cancel": "CANCEL",
+      "Save": "SAVE",
+      "CreatingSucceeded": "The Question Created Successfully",
+      "CreatingFailed": "The Question Failed To Create",
+      "DeletingSucceeded": "The Question Deleted Successfully",
+      "DeletingFailed": "The Question Failed To Delete"
+    },
     "header": {
-      "title": "Choose the type of question  in Survey",
-      "btn1": "View Plans",
-      "btn2": "Create Survey"
+      "title": "Dashboard",
+      "welcome": "Welcome back, {name}. Here's what's happening with your surveys.",
+      "createSurvey": "Create Survey"
+    },
+    "stats": {
+      "totalSurveys": "Total Surveys",
+      "totalSurveysSubtitle": "All time",
+      "draftSurveys": "Draft Surveys",
+      "draftSurveysSubtitle": "Not published yet",
+      "publishedSurveys": "Published Surveys",
+      "publishedSurveysSubtitle": "Live and collecting",
+      "totalResponses": "Total Responses",
+      "totalResponsesSubtitle": "All surveys",
+      "overviewTitle": "Survey Status Overview",
+      "published": "Published",
+      "draft": "Draft",
+      "closed": "Closed",
+      "totalUsers": "Total Users",
+      "totalUsersSubtitle": "from last month"
+    },
+    "recentSurveys": {
+      "title": "Recent Surveys",
+      "viewAll": "View All"
     },
     "addCoverBtn": "Add Cover",
     "titleEditor": {
@@ -518,29 +564,156 @@
     "question": {
       "q": "Q",
       "placeholder": "Enter Your Question",
-      "multi": "Multi Choice    ",
+      "multi": "Multi Choice",
       "comment": "Comment Box"
     },
-    "editSurvey":{
-      "edit":"Edit Survey",
-      "canEdit":"you can Edit your Survey",
-      "title":"Title",
-      "subtitle":"Give your survey a clear and descriptive title.",
-      "titlePlaceholder":"Write New Title",
-      "description":"Description",
-      "subdescription":"Give your survey a clear and descriptive title.",
-      "descriptionPlaceholder":"Write New Description",
-      "deadline":"Deadline",
-      "subdeadline":"Choose the last date of receiving responses",
-      "status":"Status",
-      "substatus":"Set the Currnet status of your survey ",
-      "image":"Image",
-      "subimage":"This image will be displayed on your survey page",
-      "cancel":"Cancel",
-      "save":"Save Changes",
-      "loading":"Loading",
-      "succeeded":"The Survey Is Updated Successfully",
-      "failed":"Updating Survey Failed, Try Again"
+    "CommentQuestionsPreview": {
+      "preview": "Preview Question",
+      "view": "View Plans",
+      "create": "Create Survey",
+      "addLogo": "Add Logo",
+      "explain": "Explaining Physics Concepts",
+      "edit": "Edit",
+      "done": "Done",
+      "send": "Send Survey",
+      "publishSucceeded": "Survey Is Published Successfully",
+      "publishFailed": "Publishing Survey Is Failed,Try Again"
+    },
+    "editSurvey": {
+      "edit": "Edit Survey",
+      "canEdit": "you can Edit your Survey",
+      "title": "Title",
+      "subtitle": "Give your survey a clear and descriptive title.",
+      "titlePlaceholder": "Write New Title",
+      "description": "Description",
+      "subdescription": "Give your survey a clear and descriptive title.",
+      "descriptionPlaceholder": "Write New Description",
+      "deadline": "Deadline",
+      "subdeadline": "Choose the last date of receiving responses",
+      "status": "Status",
+      "substatus": "Set the Currnet status of your survey",
+      "image": "Image",
+      "subimage": "This image will be displayed on your survey page",
+      "cancel": "Cancel",
+      "save": "Save Changes",
+      "loading": "Loading",
+      "succeeded": "The Survey Is Updated Successfully",
+      "failed": "Updating Survey Failed, Try Again",
+      "surveynotfound": "Survey Not Found",
+      "surveyimage": "Survey Image"
+    },
+    "GetAllUsers": {
+      "Title": "Get All Users",
+      "subtitle": "see all regsitered users in Survey Land"
+    },
+    "addQuestion": {
+      "publishedSuccessfully": "Link Is Published Successfully",
+      "publishedFailed": "Link Is Falied To Publish, Try Again",
+      "mySurveys": "My Surveys",
+      "manageSurvey": "Manage, Edit and track all your Survey",
+      "preview": "Preview",
+      "loading": "Loading...",
+      "publish": "Publish",
+      "openBuilder": "Open Builder",
+      "loadingDetails": "Loading Survey Details...",
+      "couldNotLoadDetails": "Could Not Load Survey Details",
+      "deadline": "Deadline",
+      "questions": "Questions",
+      "lastUpdated": "Last Updated",
+      "deletedsuccessfully": "Question Is Deleted Successfully",
+      "failedToDelete": "Failed To Delete Question,Try Again",
+      "addQuestion": "Add New Question",
+      "loadingQuestions": "Loading Questions...",
+      "couldNotLoadQuestions": "Could Not Load Questions",
+      "noQuestions": "There Is No Questions For This Survey",
+      "writeAnswer": "Write Your Answer Here...",
+      "required": "Required",
+      "notRequired": "Not Required",
+      "edit": "Edit",
+      "delete": "Delete",
+      "mcqAdded": "MCQ Question Is Added Successfully",
+      "mcqFailedToAdd": "Failed To Add MCQ Question,Try Again",
+      "textareaAdded": "Textarea Question Is Added Successfully",
+      "textareaFailedToAdd": "Failed To Add Textarea Question,Try Again",
+      "selectType": "1. Select question type",
+      "multipleChoice": "Multiple Choice",
+      "mcq": "MCQ",
+      "textarea": "Text Area",
+      "longAnswer": "Long Answer",
+      "configureQuestion": "2. Configure your question",
+      "questionText": "Question Text",
+      "choices": "Choices",
+      "enterQuestion": "Enter Your Question Here...",
+      "choice": "choice",
+      "addChoice": "Add Choice",
+      "requiredQuestion": "Required Question",
+      "saveQuestion": "Save Question"
+    }
+  },
+  "createSurvey": {
+    "pageTitle": "Create Survey",
+    "pageDescription": "Create a new survey and start collecting responses",
+    "form": {
+      "input1": {
+        "label": "Title *",
+        "description": "Give your survey a clear and descriptive title.",
+        "placeholder": "e.g. Customer Satisfaction Survey"
+      },
+      "input2": {
+        "label": "Description *",
+        "description": "Provide a clear description that explains the purpose of the survey.",
+        "placeholder": "e.g. Help us improve by sharing your experience"
+      },
+      "input3": {
+        "label": "Deadline *",
+        "description": "Select the last date for accepting responses",
+        "placeholder": "Select deadline"
+      },
+      "uploadTitle": "Drag and drop an image here",
+      "or": "or",
+      "uploadDescription": "PNG, JPG, or WEBP (max 1 MB)",
+      "choose": "Choose File",
+      "btn": "Create Survey"
+    }
+  },
+  "surveys": {
+    "header": {
+      "title": "My Surveys",
+      "subtitle": "Manage, Edit and track all your Survey",
+      "createSurvey": "Create Survey"
+    }
+  },
+  "createResponse": {
+    "responseSucceeded": "Response Is Created Successfully",
+    "responseFailed": "Response Is Failed To Create,Try Again",
+    "loading": "Loading Survey Details...",
+    "surveyNotFound": "Survey Not Found",
+    "surveyImage": "Survey Image",
+    "deadlineIcon": "Deadline Icon",
+    "deadline": "Deadline:",
+    "duration": "Take 5 - 7 minutes",
+    "information": "Your Information",
+    "name": "Full Name",
+    "enterName": "Enter Your Full Name Here",
+    "email": "Email Address",
+    "enterEmail": "Enter Your Email Address Here",
+    "informationKept": "Your information will be kept confidential.",
+    "surveyQuestions": "Survey Questions",
+    "writeAnswer": "Write Your Answer Here",
+    "required": "Required",
+    "notRequired": "Not Required",
+    "totalQuestions": "Total Questions",
+    "submitting": "Submitting",
+    "submitResponse": "Submit Response"
+  },
+  "contact": {
+    "response": {
+      "title": "Thank You!",
+      "description": "Your response has been submitted successfully.",
+      "subtitle": "We really appreciate you taking the time to complete this survey. Your feedback helps us improve and make better decisions.",
+      "back_to_home": "Back to Home",
+      "response_time": "Your opinion matters!",
+      "response_time_description": "Every response counts and makes a differenece."
     }
   }
 }

@@ -2,8 +2,18 @@
 
 import { useTheme } from "next-themes";
 import { Sun, Moon } from "@/assets/icons/icons";
+import { useEffect, useState } from "react";
+
 export function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
+
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   const isDark = resolvedTheme === "dark";
 
@@ -22,7 +32,7 @@ export function ThemeToggle() {
       />
 
       <span
-        className={`absolute  justify-center left-2 transform text-xs transition-transform duration-500 md:left-1 ${
+        className={`absolute justify-center left-2 transform text-xs transition-transform duration-500 md:left-1 ${
           isDark ? "translate-x-10" : "translate-x-1"
         }`}
       >
