@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import { cn } from "@/lib/cn"; 
+import { cn } from "@/lib/cn";
 import Link from "next/link";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -13,7 +13,8 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
     | "white"
     | "red"
     | "blue"
-    | "outline2";
+    | "outline2"
+    | "outline3";
   tag?: "button" | "link";
   href?: string;
   size?: "xs" | "sm" | "md" | "lg" | "xl";
@@ -109,11 +110,12 @@ const Button = ({
       "ds-bg text-primary capitalize focus:ring-blue-500 cursor-pointer hover:opacity-95",
     red: "border-2 text-red-500  capitalize focus:ring-primary-500 cursor-pointer",
     blue: "ds-action-blue-icon capitalize cursor-pointer",
+    outline3:
+      "border-2 ds-text-alt   capitalize border-[#00B7C1] cursor-pointer",
   };
 
   const sizes = {
-
-    xs:"text-[10px]",
+    xs: "text-[10px]",
     sm: "px-3 py-1.5 text-sm",
 
     sm: "px-2.5 py-1.5 text-sm",
@@ -136,7 +138,8 @@ const Button = ({
             isRounded ? "rounded-full" : "rounded-md",
             className,
             center ? "text-center" : "",
-          )}>
+          )}
+        >
           {children}
         </Link>
       ) : (
@@ -152,7 +155,8 @@ const Button = ({
             fullWidth && "w-full",
             isRounded ? "rounded-full" : "rounded-md",
             className,
-          )}>
+          )}
+        >
           {children}
         </button>
       )}

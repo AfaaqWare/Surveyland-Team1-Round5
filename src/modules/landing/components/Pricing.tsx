@@ -7,13 +7,13 @@ import Button from "@/shared/components/atoms/Button";
 export default function Pricing() {
   const t = useTranslations();
   return (
-    <div className="flex flex-col justify-center items-center py-28">
+    <div className="flex flex-col justify-center items-center py-28 ds-container">
       <Heading
         title={t("homePage.fourthSection.pricing.title")}
         subtitle={t("homePage.fourthSection.pricing.subtitle")}
       />
 
-      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-20 gap-x-10 ">
+      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 py-20 gap-x-10  gap-5">
         {pricingData.map((price) => (
           <PricingCard
             key={price.id}

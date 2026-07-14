@@ -197,6 +197,7 @@
   .ds-text-disabled {
     color: var(--color-text-disabled);
   }
+  
   .ds-text-white {
     color: var(--color-text-white);
   }

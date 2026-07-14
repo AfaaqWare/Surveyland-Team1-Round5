@@ -5,7 +5,7 @@ interface Props {
 }
 const CTAButtons = ({ textB1, textB2 }: Props) => {
   return (
-    <div className="flex gap-4 flex-col md:flex-row">
+    <div className="flex gap-4 flex-col lg:flex-row items-start">
       <Button
         className="h-10 w-50 font-bold rounded-xl "
         size="md"

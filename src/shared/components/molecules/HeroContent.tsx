@@ -9,23 +9,17 @@ interface Props {
   textB2: string;
   width?: number;
   height?: number;
+  className?: string;
 }
 export const HeroContent = ({
   title,
   text,
   textB1,
   textB2,
-  width,
-  height,
+  className,
 }: Props) => {
   return (
-    <div
-      className={cn(
-        "flex flex-col gap-8 ",
-        height && `h-[${height}px]`,
-        width && `w-[${width}px]`,
-      )}
-    >
+    <div className={cn("flex flex-col gap-8", className)}>
       <Title variant="dark" className="leading-normal font-semibold  ">
         {title}
       </Title>

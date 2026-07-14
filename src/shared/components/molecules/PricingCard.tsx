@@ -18,9 +18,9 @@ export default function PricingCard({
   responses = "100 responses",
   btnname = "Get Started",
 }: Props) {
-  const t=useTranslations()
+  const t = useTranslations();
   return (
-    <div className="w-56 h-78 ds-border-sm ds-rounded-lg py-12 px-6 ds-shadow-sm flex flex-col justify-between items-center hover:scale-105 hover:bg-[#DBF8FA]">
+    <div className="w-56 h-78  ds-bg ds-rounded-lg py-12 px-6 ds-shadow-sm flex flex-col justify-between items-center hover:scale-105 hover:bg-[#00B7C1]">
       <div className="w-38 h-31.5 flex flex-col gap-11">
         <Title size="md" variant="primary" center={true}>
           {t(title)}

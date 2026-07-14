@@ -63,12 +63,14 @@
     --color-border-gray: #d9d9d9;
 
     /* Dark Mode */
-    --color-bg-dark: #252728;
-    --color-bg-alt-dark: #1c1c1d;
-    --color-form-dark: #222325;
+    --color-bg-dark: #181a1b;
+    --color-bg-alt-dark: #1e2021;
+    --color-form-dark: #2a2b2e;
     --color-text-primary-dark: #eeeef0;
     --color-text-secondary-dark: #b2b3bd;
     --color-text-disabled-dark: #a2a4b0;
+    --color-light-blue-dark: #c0e9ed;
+    --color-primary-200-dark: #a0e4ef;
 
     /* Typography */
     --font-sans: "Inter", sans-serif;
@@ -156,7 +158,7 @@
     --color-text-secondary: var(--color-text-secondary-dark);
     --color-text-disabled: var(--color-text-disabled-dark);
     --color-text-white: #1e1f24;
-
+    --color-light-blue: var(--color-light-blue-dark);
     --color-action-teal-bg: #0d3d40;
     --color-action-teal-icon: #00b7c1;
     --color-action-blue-bg: #0d2a4a;
@@ -165,9 +167,10 @@
     --color-action-green-icon: #3db85f;
     --color-action-purple-bg: #1e1a40;
     --color-action-purple-icon: #8b87d8;
+    --color-primary-200: var(--color-primary-200-dark);
 
     /* Borders */
-  --color-border-gray: #3a3b3d;
+    --color-border-gray: #3a3b3d;
 
     /* Status Badge */
     --color-badge-teal-bg: #0d3d2a;

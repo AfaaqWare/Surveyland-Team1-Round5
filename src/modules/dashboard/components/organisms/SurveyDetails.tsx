@@ -6,6 +6,7 @@ import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import { usePathname } from "next/navigation";
 import Button from "@/shared/components/atoms/Button";
+import { usePublishSurvey } from "../../hooks/usePublishSurvey";
 import {
   Calendar,
   User,
@@ -23,6 +24,7 @@ interface Props {
 }
 export default function SurveyDetails({ surveyId }: Props) {
   const { survey, isLoading, isError } = useSurveyDetails(surveyId);
+  const { mutate, data, isPending } = usePublishSurvey();
   const pathname = usePathname();
 
   console.log("PATHNAME =", pathname);
@@ -34,7 +36,8 @@ export default function SurveyDetails({ surveyId }: Props) {
   if (isError) {
     return <div>Something went wrong</div>;
   }
-  console.log(survey.link);
+  const publicLink = data?.link || survey.link;
+
   return (
     <div className="ds-container">
       <HeaderDashboard
@@ -60,6 +63,13 @@ export default function SurveyDetails({ surveyId }: Props) {
               <div className={`px-5 py-1 rounded-full bg-gray-100`}>
                 <Text className="capitalize ds-text-sm">{survey.status}</Text>
               </div>
+              <Button
+                loading={isPending}
+                onClick={() => mutate(surveyId)}
+                size="sm"
+              >
+                Publish Survey
+              </Button>
             </div>
 
             <Title className="ds-text-2xl mb-6">{survey.title}</Title>
@@ -112,10 +122,8 @@ export default function SurveyDetails({ surveyId }: Props) {
           </div>
           <div className="flex gap-3 w-full mb-3 ">
             <Icon IconComponent={Link} size={20} />
-            <Text>Link</Text>
-            <Text size="sm">
-              {survey.link == null ? "No Published yet" : survey.link}
-            </Text>
+            <Text>Link : </Text>
+            <Text size="sm">{publicLink || "No Published yet"}</Text>
           </div>
         </div>
         <div className="ds-bg p-3 rounded-lg w-70">

@@ -103,15 +103,15 @@ export default function CreateForm() {
       />
       <div className="flex justify-center items-center flex-col gap-3 ds-bg-light-blue rounded-lg .ds-text-black! p-5">
         <Image src={upload} alt="" />
-        <Title size="sm" className="ds-text-black!">
+        <Text size="sm" variant="black">
           {t("createSurvey.form.uploadTitle")}
-        </Title>
-        <Title size="sm" className="ds-text-black!">
+        </Text>
+        <Text size="sm" variant="black">
           {t("createSurvey.form.or")}
-        </Title>
+        </Text>
         <Button
           type="button"
-          variant="secondary"
+          variant="outline3"
           onClick={() => fileInputRef.current?.click()}
         >
           {t("createSurvey.form.choose")}

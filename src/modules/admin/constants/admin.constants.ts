@@ -7,7 +7,35 @@ import {
   FileText,
   Send,
   ChartPie,
+  Calendar,
+  Sheet,
 } from "lucide-react";
+export const Responses_states_Cards = [
+  {
+    id: "totalSurveys",
+    icon: ClipboardList,
+    bgClass: "ds-total-bg",
+    iconClass: "ds-total-icon",
+  },
+  {
+    id: "draftSurveys",
+    icon: FileText,
+    bgClass: "ds-draft-bg",
+    iconClass: "ds-draft-icon",
+  },
+  {
+    id: "LastedResponse",
+    icon: Calendar,
+    bgClass: "ds-publish-bg",
+    iconClass: "ds-publish-icon",
+  },
+  {
+    id: "SheetReady",
+    icon: Sheet,
+    bgClass: "ds-res-bg",
+    iconClass: "ds-res-icon",
+  },
+];
 
 export const ADMIN_STAT_CARDS = [
   {

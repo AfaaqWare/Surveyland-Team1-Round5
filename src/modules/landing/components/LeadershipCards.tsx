@@ -7,8 +7,8 @@ import { leadershipCardData } from "../utils/data";
 export default function LeadershipCards() {
   const t = useTranslations();
   return (
-    <>
-      <div className="mt-16">
+    <div className="ds-container">
+      <div className="mt-16 ">
         <BoxesAboutHeading
           title={t("aboutPage.LeadershipCard.title")}
           titlehighlight={t("aboutPage.LeadershipCard.texthighlight")}
@@ -36,6 +36,6 @@ export default function LeadershipCards() {
           />
         ))}
       </div>
-    </>
+    </div>
   );
 }

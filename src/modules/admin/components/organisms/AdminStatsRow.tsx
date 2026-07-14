@@ -47,23 +47,18 @@ export default function AdminStatsRow({
         subtitle: t("dashboard.stats.totalResponsesSubtitle"),
         value: adminDashboardStats.totalResponses,
       },
-      {
-        ...ADMIN_STAT_CARDS.find((card) => card.id === "totalUsers")!,
-        label: t("dashboard.stats.totalUsers"),
-        subtitle: t("dashboard.stats.totalUsersSubtitle"),
-        value: adminDashboardStats.totalUsers,
-      },
     ],
     [adminDashboardStats, t],
   );
 
   if (isLoading)
     return (
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-        {Array.from({ length: 5 }).map((_, i) => (
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {Array.from({ length: 4 }).map((_, i) => (
           <div
             key={i}
-            className="flex items-center gap-4 p-4 ds-bg rounded-2xl shadow-2xs">
+            className="flex items-center gap-4 p-4 ds-bg rounded-2xl shadow-2xs"
+          >
             <Skeleton className="h-14 w-14 rounded-2xl shrink-0" />
             <div className="flex flex-col gap-2 flex-1">
               <Skeleton className="h-3 w-24" />
@@ -83,7 +78,7 @@ export default function AdminStatsRow({
     );
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
       {cards.map((card) => (
         <StatusCard
           key={card.id}

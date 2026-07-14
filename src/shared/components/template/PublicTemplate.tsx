@@ -8,7 +8,7 @@ export default function PublicTemplate({ children }: Props) {
   return (
     <div>
       <ConditionalNavbar />
-      <main className="ds-container pt-20">{children}</main>
+      <main className=" pt-20">{children}</main>
       <FooterSection />
     </div>
   );

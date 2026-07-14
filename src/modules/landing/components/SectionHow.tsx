@@ -8,12 +8,12 @@ export default function SectionHow() {
   const t = useTranslations();
   const data = sectionHowData;
   return (
-    <div>
+    <div className="my-30 ds-container">
       <Heading
         title={t("homePage.howSection.heading")}
         subtitle={t("homePage.howSection.text")}
       />
-      <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-7">
+      <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-7 mt-15">
         {data.map((obj) => (
           <li key={obj.title}>
             <Box title={t(obj.title)} text={t(obj.description)}></Box>
