@@ -7,7 +7,7 @@ interface SurveyParams {
 interface Response {
   link: string;
 }
-export function createPublishLink({
+export function CreatePublishLink({
   surveyId,
 }: SurveyParams): Promise<Response> {
   return ApiClient.patch<Response>(`survey/${surveyId}/link`);

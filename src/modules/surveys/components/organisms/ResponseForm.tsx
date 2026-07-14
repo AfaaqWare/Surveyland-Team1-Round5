@@ -103,7 +103,7 @@ export default function ResponseForm({ link }: Prop) {
       ) : !SurveyData ? (
         t("createResponse.surveyNotFound")
       ) : (
-        <div className="flex flex-col gap-10 p-3 lg:pb-20">
+        <div className="flex flex-col gap-10 p-3 lg:pb-20 ds-container">
           <div className="ds-bg rounded-md flex flex-col gap-4 p-5 ">
             {SurveyData.cover ? (
               <Image
