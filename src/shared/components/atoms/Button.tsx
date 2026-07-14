@@ -117,9 +117,6 @@ const Button = ({
   const sizes = {
     xs: "text-[10px]",
     sm: "px-3 py-1.5 text-sm",
-
-    sm: "px-2.5 py-1.5 text-sm",
-
     md: "px-5 py-[8px] text-[16px]",
     lg: "px-6 py-3 text-[20px]",
     xl: "px-18 py-4 text-lg",

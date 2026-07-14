@@ -10,8 +10,8 @@
     --color-primary-300: #d6f2f5;
     --color-primary-600: #31d3dc;
     --color-primary-900: #a0e4ef;
-    --color-primary-250: #f6fbfe;
     --color-orange: #ffa630;
+    --color-primary-250: #f6fbfe;
     --color-light-blue: #e5f7f9;
 
     /* UI Backgrounds */
@@ -58,6 +58,10 @@
     --color-res-icon: #7950f2;
 
     --color-bg-icon-activity: #08b3c4;
+
+    --color-card-bg: #ffffff;
+    --color-card-highlight-bg: var(--color-primary-300);
+    --color-text-on-highlight: #1e1f24;
 
     /* border */
     --color-border-gray: #d9d9d9;
@@ -185,5 +189,9 @@
     --color-draft-bg: #3d2e0d;
     --color-publish-bg: #0d2e12;
     --color-res-bg: #1e1a40;
+
+    /* Pricing Cards */
+    --color-card-bg: #181a1b;
+    --color-card-highlight-bg: #a0e4ef;
   }
 }

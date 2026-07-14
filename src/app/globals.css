@@ -97,9 +97,21 @@
   .ds-bg-dark-gray {
     background-color: var(--color-bg-dark);
   }
+
   .ds-bg-light-blue {
     background-color: var(--color-light-blue);
   }
+
+  /* Pricing Cards */
+  .ds-bg-card {
+    background-color: var(--color-card-bg);
+  }
+  .ds-bg-card-highlight {
+    background-color: var(--color-card-highlight-bg);
+  }
+  .ds-text-on-highlight {
+  color: var(--color-text-on-highlight);
+}
 
   /* Action Card - Teal */
   .ds-action-teal-bg {
@@ -232,6 +244,11 @@
     border-width: var(--border-width-md);
     border-style: solid;
     border-color: var(--border-color);
+  }
+  .ds-border-secondary {
+    border-width: var(--border-width-sm);
+    border-style: solid;
+    border-color: var(--border-color-muted);
   }
   /* ================= RADIUS ================= */
   .ds-rounded-sm {

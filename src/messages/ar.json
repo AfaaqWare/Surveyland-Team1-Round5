@@ -43,10 +43,6 @@
           "title": "أبحاث المنتج",
           "text": "افهم احتياجات عملائك"
         },
-        "btn": "استخدم القالب",
-        "card3": { "title": "رضا العملاء", "text": "قس مستوى رضا عملائك" },
-        "card4": { "title": "آراء الموظفين", "text": "اجمع آراء فريقك" },
-        "card5": { "title": "أبحاث المنتج", "text": "افهم احتياجات عملائك" },
         "card6": {
           "title": "استطلاع تقييم الدورة",
           "text": "يقيّم محتوى الدورة وطريقة تقديمها"
@@ -59,7 +55,7 @@
           "title": "استطلاع رضا الطلاب",
           "text": "يقيس التجربة التعليمية الشاملة"
         },
-        "btn": " استخدم القالب"
+        "btn": "استخدم القالب"
       }
     },
     "fourthSection": {
@@ -73,7 +69,6 @@
             "subtext1": "100 رد",
             "btn1": "ابدأ الآن"
           },
-
           "box2": {
             "title2": "بلس",
             "text2": "50$ / شهريًا",
@@ -474,7 +469,6 @@
       "signup": "إنشاء حساب"
     }
   },
-
   "dashboard": {
     "sidebar": {
       "dashboard": "الرئيسية",
@@ -517,112 +511,23 @@
       "editProfile": "تعديل الملف الشخصي",
       "logout": "تسجيل الخروج"
     },
-    "header": {
-      "title": "لوحة التحكم",
-      "welcome": "مرحباً، {name}. إليك ما يحدث مع استبياناتك.",
-      "createSurvey": "إنشاء استبيان"
-    },
-    "stats": {
-      "totalSurveys": "إجمالي الاستبيانات",
-      "totalSurveysSubtitle": "كل الوقت",
-      "draftSurveys": "الاستبيانات المسودة",
-      "draftSurveysSubtitle": "لم تُنشر بعد",
-      "publishedSurveys": "الاستبيانات المنشورة",
-      "publishedSurveysSubtitle": "نشطة وتجمع ردوداً",
-      "totalResponses": "إجمالي الردود",
-      "totalResponsesSubtitle": "جميع الاستبيانات",
-      "overviewTitle": "نظرة عامة على حالة الاستبيانات",
-      "published": "منشور",
-      "draft": "مسودة",
-      "closed": "مغلق",
-      "totalUsers": "إجمالي المستخدمين",
-      "totalUsersSubtitle": "من الشهر الماضي"
-    },
-    "recentSurveys": {
-      "title": "الاستبيانات الأخيرة",
-      "viewAll": "عرض الكل"
-    },
-    "addCoverBtn": "إضافة غلاف",
-    "titleEditor": {
-      "untitled": "بدون عنوان",
-      "edit": "تعديل",
-      "save": "حفظ"
-    },
-    "question": {
-      "q": "س",
-      "placeholder": "أدخل سؤالك",
-      "multi": "خيارات متعددة",
-      "comment": "مربع تعليق"
-    },
-    "editSurvey": {
-      "edit": "تعديل الاستبيان",
-      "canEdit": "يمكنك تعديل الاستبيان الخاص بك",
-      "title": "العنوان",
-      "subtitle": "أضف عنوانًا واضحًا ووصفيًا للاستبيان.",
-      "titlePlaceholder": "اكتب عنوانًا جديدًا",
-      "description": "الوصف",
-      "subdescription": "أضف وصفًا واضحًا ووصفيًا للاستبيان.",
-      "descriptionPlaceholder": "اكتب وصفًا جديدًا",
-      "deadline": "الموعد النهائي",
-      "subdeadline": "اختر آخر موعد لاستقبال الردود",
-      "status": "الحالة",
-      "substatus": "حدد الحالة الحالية للاستبيان",
-      "image": "الصورة",
-      "subimage": "سيتم عرض هذه الصورة في صفحة الاستبيان",
-      "cancel": "إلغاء",
-      "save": "حفظ التغييرات",
-      "loading": "جارٍ التحميل",
-      "succeeded": "تم تحديث الاستبيان بنجاح",
-      "failed": "فشل تحديث الاستبيان، حاول مرة أخرى",
-      "surveynotfound":"الاستبيان غير موجود",
-      "surveyimage":"صورة الاستبيان"
-    },
-    "GetAllUsers": {
-      "Title": "الحصول على جميع المستخدمين",
-      "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land"
-    },
-    "addQuestion": {
-      "publishedSuccessfully": "تم نشر الرابط بنجاح",
-      "publishedFailed": "فشل نشر الرابط، حاول مرة أخرى",
-      "mySurveys": "استبياناتي",
-      "manageSurvey": "إدارة وتعديل ومتابعة جميع الاستبيانات الخاصة بك",
-      "preview": "معاينة",
-      "loading": "جارٍ التحميل...",
-      "publish": "نشر",
-      "openBuilder": "فتح المُنشئ",
-      "loadingDetails": "جارٍ تحميل تفاصيل الاستبيان...",
-      "couldNotLoadDetails": "تعذر تحميل تفاصيل الاستبيان",
-      "deadline": "الموعد النهائي",
-      "questions": "الأسئلة",
-      "lastUpdated": "آخر تحديث",
-      "deletedsuccessfully": "تم حذف السؤال بنجاح",
-      "failedToDelete": "فشل حذف السؤال، حاول مرة أخرى",
-      "addQuestion": "إضافة سؤال جديد",
-      "loadingQuestions": "جارٍ تحميل الأسئلة...",
-      "couldNotLoadQuestions": "تعذر تحميل الأسئلة",
-      "noQuestions": "لا توجد أسئلة لهذا الاستبيان",
-      "writeAnswer": "أكتب اجابتك هنا...",
-      "required": "مطلوب",
-      "notRequired": "غير مطلوب",
-      "edit": "تعديل",
-      "delete": "حذف",
-      "mcqAdded": "تمت إضافة سؤال الاختيار من متعدد بنجاح",
-      "mcqFailedToAdd": "فشل إضافة سؤال الاختيار من متعدد، حاول مرة أخرى",
-      "textareaAdded": "تمت إضافة سؤال الإجابة الطويلة بنجاح",
-      "textareaFailedToAdd": "فشل إضافة سؤال الإجابة الطويلة، حاول مرة أخرى",
-      "selectType": "١. اختر نوع السؤال",
-      "multipleChoice": "اختيار من متعدد",
-      "mcq": "اختيار من متعدد",
-      "textarea": "إجابة طويلة",
-      "longAnswer": "إجابة طويلة",
-      "configureQuestion": "٢. إعداد السؤال",
-      "questionText": "نص السؤال",
-      "choices": "الاختيارات",
-      "enterQuestion": "أدخل سؤالك هنا...",
-      "choice": "اختيار",
-      "addChoice": "إضافة اختيار",
-      "requiredQuestion": "سؤال مطلوب",
-      "saveQuestion": "حفظ السؤال"
+    "CommentBoxFirstQuestion": {
+      "AddQuestion": "إضافة سؤال من نوع مربع تعليق (منطقة نصية)",
+      "View": "عرض الخطط",
+      "CreateSurvey": "إنشاء استبيان",
+      "AddLogo": "إضافة شعار",
+      "Explaining": "شرح مفاهيم الفيزياء",
+      "Edit": "تعديل",
+      "Q1": "س1",
+      "Placeholder": "أدخل سؤالك",
+      "Comment": "مربع تعليق",
+      "Next": "السؤال التالي",
+      "Cancel": "إلغاء",
+      "Save": "حفظ",
+      "CreatingSucceeded": "تم إنشاء السؤال بنجاح",
+      "CreatingFailed": "فشل إنشاء السؤال",
+      "DeletingSucceeded": "تم حذف السؤال بنجاح",
+      "DeletingFailed": "فشل حذف السؤال"
     }
   },
   "createSurvey": {
