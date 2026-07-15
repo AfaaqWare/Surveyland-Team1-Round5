@@ -16,7 +16,7 @@
       "cta2": "See How It Works"
     },
     "howSection": {
-      "heading": "How It Works",
+      "heading": "How It <highlight1>Works</highlight1>",
       "text": "Get started in just 3 simple steps",
       "title1": "Create Your Survey",
       "description1": "Choose a template or start from scratch using our easy-to-use builder",
