@@ -11,8 +11,8 @@ const HeroSection = ({ className }: Props) => {
   const t = useTranslations("homePage.heroSection");
 
   return (
-    <div className="pb-6 ds-gap-6xl ds-bg ">
-      <div className="ds-container flex flex-col lg:flex-row gap-7 justify-between items-center w-full lg:h-[90vh] h-auto">
+    <div className="pt-36 lg:pt-34 pb-20 ds-gap-6xl ds-bg">
+      <div className="ds-container flex flex-col lg:flex-row gap-7 justify-between items-center w-full h-auto">
         <HeroContent
           title={t.rich("title", {
             highlight1: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
@@ -28,6 +28,7 @@ const HeroSection = ({ className }: Props) => {
           alt="Hero"
           width={488}
           height={482}
+          className="w-full max-w-70 sm:max-w-87.5 md:max-w-105 lg:max-w-122 h-auto"
         />
       </div>
     </div>

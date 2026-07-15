@@ -6,10 +6,10 @@ interface Props {
 }
 export default function PublicTemplate({ children }: Props) {
   return (
-    <div>
+    <>
       <ConditionalNavbar />
       <main>{children}</main>
       <FooterSection />
-    </div>
+    </>
   );
 }
