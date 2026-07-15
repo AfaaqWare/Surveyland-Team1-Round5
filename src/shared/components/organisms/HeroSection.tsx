@@ -5,13 +5,13 @@ import TextHighlight from "../atoms/TextHighlight";
 import { HeroContent } from "../molecules/HeroContent";
 import { cn } from "@/lib/utils";
 interface Props {
-  className: string;
+  className?: string;
 }
 const HeroSection = ({ className }: Props) => {
   const t = useTranslations("homePage.heroSection");
 
   return (
-    <div className="pt-10 pb-6 ds-gap-6xl ds-bg ">
+    <div className="pb-6 ds-gap-6xl ds-bg ">
       <div className="ds-container flex flex-col lg:flex-row gap-7 justify-between items-center w-full lg:h-[90vh] h-auto">
         <HeroContent
           title={t.rich("title", {

@@ -32,16 +32,14 @@ export default function Navbar() {
 
   return (
     <nav
-      className={
-        (cn("fixed top-0 z-50 h-20 w-full transition-all duration-300"),
-        isScrolled ? "ds-bg-alt  shadow-md" : "ds-bg shadow-sm")
-      }
-    >
+      className={cn(
+        "fixed top-0 z-50 h-20 w-full transition-all duration-300",
+        isScrolled ? "ds-bg-alt shadow-md" : "ds-bg shadow-sm",
+      )}>
       <div
         className={cn(
           "ds-container mx-auto flex items-center justify-between py-2 sm:px-10 md:px-0 md:py-4",
-        )}
-      >
+        )}>
         <Logo />
 
         <DesktopNavLinks
@@ -72,8 +70,7 @@ export default function Navbar() {
         className={cn(
           "ds-bg fixed top-0 right-0 z-40 h-screen w-full transition-transform duration-300 lg:hidden",
           open ? "translate-x-0" : "translate-x-full",
-        )}
-      >
+        )}>
         <MobileNavHeader onClose={closeNavbar} />
         <MobileNavLinks
           mainRoutes={Routes}
