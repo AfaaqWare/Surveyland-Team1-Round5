@@ -4,12 +4,12 @@ import { useApiQuery } from "@/shared/hooks/useApiQuery";
 import { GetAllQuestions } from "../api/GetAllQuestions";
 
 interface Prop {
-  surveyId: string;
+  surveyId: string | undefined;
 }
 export function useGetAllQuestions({ surveyId }: Prop) {
   return useApiQuery({
     queryKey: ["questions"],
     queryFn: () => GetAllQuestions({ surveyId }),
-    options: { retry: 1 },
+    options: { retry: 1, enabled: !!surveyId },
   });
 }
