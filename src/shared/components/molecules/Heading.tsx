@@ -9,10 +9,9 @@ interface HeadingProps {
 export default function Heading({ title, subtitle }: HeadingProps) {
   return (
     <div className="flex flex-col gap-y-4 mb-5">
-      <Title variant="primary" size="lg" center>
+      <Title variant="primary" size="xl" center>
         {title}
       </Title>
-
       {subtitle && (
         <Text size="md" className="text-center">
           {subtitle}

@@ -25,7 +25,12 @@
       "title3": "تحليل الردود",
       "description3": "احصل على رؤى فورية من خلال مخططات واضحة وتقارير قابلة للتنزيل"
     },
-    "thirdSection": {
+    "firstSection": {
+      "header": {
+        "title1": "الأكثر <highlight>شيوعاً</highlight>",
+        "title2": "١. استطلاعات <highlight>آراء العملاء</highlight>",
+        "text": "عرض الكل ←"
+      },
       "imgCards": {
         "card2": {
           "title": "استطلاع الوعي بالعلامة التجارية",
@@ -85,11 +90,16 @@
         "mainbtn": "غير متأكد؟ اطلع على جميع خطط الأسعار"
       }
     },
+    "sixthSection": {
+      "header": {
+        "title2": "٣. التعليم <highlight>والتدريب</highlight>",
+        "text": "عرض الكل ←"
+      }
+    },
     "secondSection": {
       "header": {
-        "title": "2. ابحاث",
-        "titlehighlight": "السوق",
-        "text": "عرض الكل ->"
+        "title": "٢. أبحاث <highlight>السوق</highlight>",
+        "text": "عرض الكل ←"
       },
       "sec2Cards": {
         "card1": {
@@ -112,9 +122,8 @@
     },
     "fifthSection": {
       "header": {
-        "title": "٤. الفعاليات",
-        "titlehighlight": "تقييم",
-        "text": "عرض الكل ->"
+        "title": "٤. الفعاليات <highlight>تقييم</highlight>",
+        "text": "عرض الكل ←"
       },
       "Sec4Cards": {
         "card1": {

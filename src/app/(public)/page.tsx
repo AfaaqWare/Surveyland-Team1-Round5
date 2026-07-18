@@ -10,7 +10,7 @@ import SectionCard2 from "@/modules/landing/components/SectionCard1";
 export default function page() {
   return (
     <PublicTemplate>
-      <HeroSection className="lg:w-[50%]  w-full" />
+      <HeroSection />
       <SectionHow />
       <SectionImgCards />
       <SectionCard2 />

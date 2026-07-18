@@ -114,8 +114,8 @@
     background-color: var(--color-card-highlight-bg);
   }
   .ds-text-on-highlight {
-  color: var(--color-text-on-highlight);
-}
+    color: var(--color-text-on-highlight);
+  }
 
   /* Action Card - Teal */
   .ds-action-teal-bg {
@@ -213,7 +213,7 @@
   .ds-text-disabled {
     color: var(--color-text-disabled);
   }
-  
+
   .ds-text-white {
     color: var(--color-text-white);
   }
@@ -380,6 +380,14 @@
   }
   .ds-shadow-lg {
     box-shadow: var(--shadow-lg);
+  }
+
+  .ds-hover-shadow-md {
+    box-shadow: none;
+    transition: box-shadow var(--motion-normal) var(--ease-out);
+  }
+  .ds-hover-shadow-md:hover {
+    box-shadow: var(--shadow-md);
   }
 
   /* ================= WIDTH ================= */

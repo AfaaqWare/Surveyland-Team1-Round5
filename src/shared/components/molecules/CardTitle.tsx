@@ -1,30 +1,30 @@
+"use client";
+
 import TextHighlight from "../atoms/TextHighlight";
 import Title from "../atoms/Title";
-import Text from "../atoms/Text";
 import { useTranslations } from "next-intl";
-interface Props{
-title:string,
-titlehighlight:string,
-text:string
+import TextLink from "../atoms/TextLink";
+
+interface CardTitleProps {
+  namespace: string;
 }
 
-export default function CardTitle({title,titlehighlight,text}:Props){
-    const t=useTranslations();
-    return(
-        <div className="w-full flex justify-between mt-5 mb-2">
-            <div className="flex gap-1">
-                <Title size="md" variant="dark">
-                   {t(`${title}`)}
-                </Title>
-                <TextHighlight className="text-2xl">
-                     {t(`${titlehighlight}`)}
-                </TextHighlight>
-            </div>
-            <Text size="lg" variant="dark">
-                 {t(`${text}`)}
-            </Text>
+export default function CardTitle({ namespace }: CardTitleProps) {
+  const t = useTranslations(namespace);
 
-        </div>
-
-    );
+  return (
+    <div className="w-full flex justify-between mb-5 mt-7">
+      <Title variant="dark" className="capitalize font-bold text-lg">
+        {t.rich("title", {
+          highlight: (chunks) => <TextHighlight>{chunks}</TextHighlight>,
+        })}
+      </Title>
+      <TextLink
+        href="/"
+        variant="black"
+        className="relative font-medium after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full">
+        {t("text")}
+      </TextLink>
+    </div>
+  );
 }

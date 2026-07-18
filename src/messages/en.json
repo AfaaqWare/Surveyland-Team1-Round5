@@ -16,7 +16,7 @@
       "cta2": "See How It Works"
     },
     "howSection": {
-      "heading": "How It Works",
+      "heading": "How It <highlight1>Works</highlight1>",
       "text": "Get started in just 3 simple steps",
       "title1": "Create Your Survey",
       "description1": "Choose a template or start from scratch using our easy-to-use builder",
@@ -27,9 +27,8 @@
     },
     "secondSection": {
       "header": {
-        "title": "2. Market",
-        "titlehighlight": "Research",
-        "text": "View all ->"
+        "title": "2. Market <highlight>Research</highlight>",
+        "text": "View all →"
       },
       "sec2Cards": {
         "card1": {
@@ -50,7 +49,12 @@
         }
       }
     },
-    "thirdSection": {
+    "firstSection": {
+      "header": {
+        "title1": "Popular <highlight>Templates</highlight>",
+        "title2": "1. Customer Feedback <highlight>Surveys</highlight>",
+        "text": "View all →"
+      },
       "imgCards": {
         "card2": {
           "title": "Brand Awareness Survey",
@@ -112,9 +116,8 @@
     },
     "fifthSection": {
       "header": {
-        "title": "4. Event",
-        "titlehighlight": "Feedback",
-        "text": "View all ->"
+        "title": "4. Event <highlight>Feedback</highlight>",
+        "text": "View all →"
       },
       "Sec4Cards": {
         "card1": {
@@ -133,6 +136,27 @@
           "title": "Virtual Event Survey",
           "text": "Collects feedback on online events"
         }
+      }
+    },
+    "sixthSection": {
+      "header": {
+        "title2": "3. Education & <highlight>Training</highlight>",
+        "text": "View all →"
+      },
+      "imgCards": {
+        "card6": {
+          "title": "Course Evaluation Survey",
+          "text": "Assesses course content and delivery"
+        },
+        "card7": {
+          "title": "Learning Outcomes Survey",
+          "text": "Assesses knowledge or skills gained"
+        },
+        "card8": {
+          "title": "Student Satisfaction Survey",
+          "text": "Measures overall educational experience"
+        },
+        "btn": "Use Template"
       }
     },
     "footer": {
