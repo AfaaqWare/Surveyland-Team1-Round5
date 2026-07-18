@@ -9,7 +9,7 @@ interface Props {
    * `.ds-text-*` utilities.  The default value uses the primary
    * text color from the design system.
    */
-  variant?: "primary" | "secondary" | "disabled";
+  variant?: "primary" | "secondary" | "disabled" | "black";
   className?: string;
 }
 
@@ -23,6 +23,7 @@ export default function TextLink({
     primary: "ds-text-primary",
     secondary: "ds-text-secondary",
     disabled: "ds-text-disabled",
+    black: "ds-text-black",
   };
 
   return (
