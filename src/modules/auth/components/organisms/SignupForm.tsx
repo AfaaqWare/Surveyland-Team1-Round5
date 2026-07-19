@@ -16,6 +16,7 @@ import { useSignup } from "../../hooks/useSignup";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
+import { AxiosError } from "axios";
 
 export default function SignupForm() {
   const { mutate, isPending } = useSignup();
@@ -51,14 +52,20 @@ export default function SignupForm() {
 
     mutate(signupData, {
       onSuccess: () => {
+        sessionStorage.setItem("email-verify",form.email);
         successAlert(t("auth.sign-up.success"));
         router.push("/otp-register");
       },
-      onError: (error: any) => {
+      onError: (error) => {
+        interface ApiError {
+          message: string;
+        }
         // 1. Try to read from Axios response structure
         // 2. Fallback to direct error.message
         // 3. Ultimate fallback to translation file if something breaks completely
-        const backendMessage = error?.response?.data?.message || error?.message;
+        const backendMessage =
+          (error as AxiosError<ApiError>).response?.data?.message ||
+          error?.message;
 
         errorAlert(backendMessage || t("auth.sign-up.error"));
       },
@@ -74,7 +81,7 @@ export default function SignupForm() {
             size="xl"
             variant="basic"
             center={true}
-            className="p-0 normal-case font-regular"
+            className="p-0 normal-case font-bold"
           >
             {t("auth.sign-up.title")}
           </Title>
@@ -82,7 +89,7 @@ export default function SignupForm() {
             size="lg"
             variant="basic"
             center={true}
-            className="p-0 normal-case font-regular"
+            className="p-0 normal-case font-medium"
           >
             {t("auth.sign-up.text")}
           </Text>

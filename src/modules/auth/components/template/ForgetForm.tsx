@@ -9,14 +9,13 @@ import Button from "@/shared/components/atoms/Button";
 import Input from "@/shared/components/atoms/Input";
 import { useForgotPassword } from "../../hooks/useForgotPassword";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { AxiosError } from "axios";
+import { MdOutlineEmail,ArrowLeft} from "@/assets/icons/icons";
 
-interface ForgotPasswordFormProps {
-  onBack?: () => void;
-}
 
-export default function ForgotPasswordForm({
-  onBack,
-}: ForgotPasswordFormProps) {
+
+export default function ForgotPasswordForm(){
+
   const t = useTranslations();
   const router = useRouter();
   const locale = useLocale(); // ✅ add this
@@ -27,6 +26,10 @@ export default function ForgotPasswordForm({
   const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setEmail(e.target.value);
   };
+
+  const handleBack = ()=>{
+    router.push("/sign-in");
+  }
 
   const handleSubmit = () => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -52,14 +55,18 @@ export default function ForgotPasswordForm({
 
             successAlert(response.message || t("auth.forget.success"));
             sessionStorage.setItem("resetEmail", email);
-            router.push(`/otp-forget?email=${encodeURIComponent(email)}`);
+            router.push("/otp-forget");
           } else {
             errorAlert(response.message || t("auth.forget.error"));
           }
         },
-        onError: (error: any) => {
+        onError: (error) => {
+          interface ApiError {
+            message: string;
+          }
           const errorMessage =
-            error?.response?.data?.message || t("auth.forget.error");
+            (error as AxiosError<ApiError>).response?.data?.message ||
+            t("auth.forget.error");
           errorAlert(errorMessage);
         },
       },
@@ -79,18 +86,21 @@ export default function ForgotPasswordForm({
             {t("auth.forget.title")}
           </Title>
 
-          <div className="w-full flex flex-col justify-center items-center gap-10">
+          <div className="w-full flex flex-col justify-center items-center gap-3">
             <div className="w-full flex flex-col justify-center items-center gap-4">
               <Text
                 size="md"
                 variant="secondary"
                 center={true}
-                className="p-0 normal-case font-regular"
+                className="p-0 normal-case font-bold"
               >
                 {t("auth.forget.description")}
               </Text>
 
-              <div className="w-full my-6">
+              <div className="w-full lg:w-100 my-6 relative">
+                <span className="absolute z-2">
+                  <MdOutlineEmail className="w-6 h-5 mt-3.5 ms-3 ds-text-disabled" />
+                </span>
                 <Input
                   type="email"
                   name="email"
@@ -99,20 +109,20 @@ export default function ForgotPasswordForm({
                   placeholder={t("auth.forget.email-placeholder")}
                   disabled={isPending}
                   autoFocus={true}
-                  className="w-full h-12 px-4 ds-bg-form border-2 border-gray-200 rounded-xl 
+                  className="w-full lg:w-100 h-12 px-10 ds-bg-form border-2 border-gray-200 rounded-md 
                            focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20
                            transition-all duration-200"
                 />
               </div>
             </div>
 
-            <div className="w-full flex flex-col gap-3">
+            <div className="w-full flex flex-col gap-5">
               <Button
                 onClick={handleSubmit}
                 variant="primary"
                 size="md"
                 isRounded={true}
-                className="w-full md:w-100 h-10 ds-text-white cursor-pointer"
+                className="w-100 h-10 ds-text-white cursor-pointer rounded-md"
                 disabled={isPending || !email}
               >
                 {isPending
@@ -120,18 +130,17 @@ export default function ForgotPasswordForm({
                   : t("auth.forget.send-button")}
               </Button>
 
-              {onBack && (
                 <Button
-                  onClick={onBack}
+                  onClick={handleBack}
                   variant="secondary"
                   size="md"
                   isRounded={true}
-                  className="w-full md:w-100 h-10 cursor-pointer"
+                  className="w-fit ds-text-primary border-none h-10 cursor-pointer p-0"
                   disabled={isPending}
                 >
+                  <ArrowLeft/>
                   {t("auth.forget.back-to-login")}
                 </Button>
-              )}
             </div>
           </div>
         </div>

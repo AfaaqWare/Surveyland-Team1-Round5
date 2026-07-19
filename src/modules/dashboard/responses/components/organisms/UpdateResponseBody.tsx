@@ -354,7 +354,7 @@ export default function UpdateResponseBody({ responseId }: Prop) {
             </div>
           </div>
           {/* Buttons */}
-          <div className="ds-bg rounded-md px-4 py-6 flex flex-row justify-between items-center">
+          <div className="ds-bg rounded-md px-4 py-6 flex flex-col lg:flex-row justify-center lg:justify-between items-center gap-2">
             <Button
               onClick={handleCancel}
               variant="ghost"
