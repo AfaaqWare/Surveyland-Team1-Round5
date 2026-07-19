@@ -390,6 +390,46 @@
       "feature4": "Unlimited questions"
     }
   },
+  "contactPage": {
+    "header": {
+      "title": "Contact <highlight>Us</highlight>",
+      "subtitle": "Need help? we'd love to hear from you. Get in touch and our team will respond within 24 hours.",
+      "btn": "Send Message"
+    },
+    "info": {
+      "heading": "Get In Touch",
+      "email": {
+        "label": "Email",
+        "value": "Support@surveyland.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "value": "+20100123565"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Mansoura, Egypt"
+      },
+      "hours": {
+        "label": "Working Hours",
+        "value1": "Sun - Thu",
+        "value2": "9:00 AM - 5:00 PM"
+      }
+    },
+    "form": {
+      "heading": "Get In Touch",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter Your Full Name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter Your Email address",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Enter Your subject",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Type your Message here...",
+      "submitBtn": "Send message"
+    }
+  },
+
   "auth": {
     "sign-in": {
       "signintitle": "SIGN IN",

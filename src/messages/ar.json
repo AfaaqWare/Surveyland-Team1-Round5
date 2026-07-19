@@ -375,6 +375,45 @@
       "feature4": "أسئلة غير محدودة"
     }
   },
+  "contactPage": {
+    "header": {
+      "title": "تواصل <highlight>معنا</highlight>",
+      "subtitle": "هل تحتاج إلى مساعدة؟ يسعدنا التواصل معك. راسلنا وسيقوم فريقنا بالرد خلال 24 ساعة.",
+      "btn": "إرسال رسالة"
+    },
+    "info": {
+      "heading": "تواصل معنا",
+      "email": {
+        "label": "البريد الإلكتروني",
+        "value": "Support@surveyland.com"
+      },
+      "phone": {
+        "label": "الهاتف",
+        "value": "+20100123565"
+      },
+      "location": {
+        "label": "الموقع",
+        "value": "المنصورة، مصر"
+      },
+      "hours": {
+        "label": "ساعات العمل",
+        "value1": "الأحد - الخميس",
+        "value2": "9:00 صباحًا - 5:00 مساءً"
+      }
+    },
+    "form": {
+      "heading": "تواصل معنا",
+      "nameLabel": "الاسم الكامل",
+      "namePlaceholder": "أدخل اسمك الكامل",
+      "emailLabel": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل بريدك الإلكتروني",
+      "subjectLabel": "الموضوع",
+      "subjectPlaceholder": "أدخل الموضوع",
+      "messageLabel": "الرسالة",
+      "messagePlaceholder": "اكتب رسالتك هنا...",
+      "submitBtn": "إرسال الرسالة"
+    }
+  },
   "auth": {
     "sign-in": {
       "signintitle": "تسجيل الدخول",
