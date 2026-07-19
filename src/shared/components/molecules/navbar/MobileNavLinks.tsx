@@ -41,14 +41,14 @@ export default function MobileNavLinks({
         <ThemeToggle />
         <Button
           tag="link"
-          href="/login"
+          href="/sign-in"
           className="mt-5"
           size="md"
           variant="ghost"
         >
           {t("homePage.navbar.login")}
         </Button>
-        <Button tag="link" href="/signup" size="md" variant="primary">
+        <Button tag="link" href="/sign-up" size="md" variant="primary">
           {t("homePage.navbar.signup")}
         </Button>
       </div>

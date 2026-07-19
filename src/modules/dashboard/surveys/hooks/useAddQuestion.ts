@@ -10,6 +10,7 @@ export function useAddQuestion() {
     options: {
       onSuccess: () => {
         queryClient.invalidateQueries({ queryKey: ["questions"] });
+        queryClient.invalidateQueries({ queryKey: ["survey"] });
       },
     },
   });
