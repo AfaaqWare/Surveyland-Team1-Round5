@@ -8,8 +8,8 @@ interface HeadingProps {
 
 export default function Heading({ title, subtitle }: HeadingProps) {
   return (
-    <div className="flex flex-col gap-y-4 mb-5">
-      <Title variant="primary" size="xl" center>
+    <div className="flex flex-col gap-y-4 mb-5 font-normal">
+      <Title variant="primary" size="xl" center className="font-normal">
         {title}
       </Title>
       {subtitle && (

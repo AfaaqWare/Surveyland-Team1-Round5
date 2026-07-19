@@ -39,11 +39,13 @@ import EditSurveyImg from "./EditSurveyImg.svg";
 import LastUpdatedIcon from "./LastUpdatedIcon.svg";
 import QuestionsIcon from "./QuestionsIcon.svg";
 import DeadlineIcon from "./DeadlineIcon.svg";
-
+import heroImage from "./hero.png";
+import airplane from "./arrow-vector.png";
 export {
   noSurvey,
   aboutHeroSection2,
   hero1,
+  heroImage,
   team1,
   team2,
   team3,
@@ -82,4 +84,5 @@ export {
   LastUpdatedIcon,
   QuestionsIcon,
   DeadlineIcon,
+  airplane,
 };

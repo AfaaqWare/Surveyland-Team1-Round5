@@ -33,6 +33,21 @@ export const sectionHowData = [
   },
 ];
 
+export const boxesAboutData = [
+  {
+    title: "aboutPage.BoxesSection.Boxes.box1.title",
+    description: "aboutPage.BoxesSection.Boxes.box1.text",
+  },
+  {
+    title: "aboutPage.BoxesSection.Boxes.box2.title",
+    description: "aboutPage.BoxesSection.Boxes.box2.text",
+  },
+  {
+    title: "aboutPage.BoxesSection.Boxes.box3.title",
+    description: "aboutPage.BoxesSection.Boxes.box3.text",
+  },
+];
+
 export const dataBoxes = [
   {
     id: 2,

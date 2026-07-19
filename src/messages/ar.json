@@ -168,25 +168,16 @@
   },
   "aboutPage": {
     "heroSection1": {
-      "title": "استبيانات ذكية وبسيطة",
+      "title": "استبيانات ذكية<highlight1> وبسيطة</highlight1>",
       "text": "أنشئ استبيانات، وشاركها بسهولة، واحصل على آراء حقيقية. يتيح لك Survey Land إنشاء أسئلة اختيار من متعدد، وصناديق تعليقات، والمزيد — كل ذلك في منصة واحدة بسيطة.",
       "btn1": "استكشف",
       "btn2": "إنشاء"
     },
     "secondSection": {
-      "titleSection": "حركة التداول",
-      "smallBox1": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      },
-      "smallBox2": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      },
-      "smallBox": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      }
+      "titleSection": "Trading Action",
+      "smallBox1": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox2": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox3": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" }
     },
     "heroSection2": {
       "title": "مهمتنا",
@@ -240,11 +231,8 @@
       "btn": "انضم إلى الفريق"
     },
     "BoxesSection": {
-      "heading": {
-        "title": "كيف",
-        "titlehighlight": "يعمل",
-        "text": "ابدأ في 3 خطوات بسيطة فقط"
-      },
+      "heading": "كيف <highlight1>يعمل</highlight1>",
+      "text": "ابدأ في 3 خطوات بسيطة فقط",
       "Boxes": {
         "box1": {
           "title": "أنشئ الاستبيان الخاص بك",
@@ -261,7 +249,7 @@
       }
     },
     "heroSection3": {
-      "heading": "قائد الفريق",
+      "heading": "قائد <highlight>الفريق</highlight>",
       "title": "انضم إلى الفريق",
       "description": "تأسست الشركة في عام 2012، وأصبحت الآن شركة تعتمد على العمل عن بُعد مع فريق دولي يضم أكثر من 250 موظفًا. نحن نقدم رواتب تنافسية، ومزايا متنوعة، وفرصًا وظيفية لدعم نموك المهني.",
       "ctaBtn": "تصفح الوظائف المتاحة"
@@ -269,8 +257,7 @@
   },
   "faqsPage": {
     "header": {
-      "titlePrefix": "الأسئلة الأكثر ",
-      "titleHighlight": "شيوعاً",
+      "title": "الأسئلة الأكثر <highlight>شيوعاً</highlight>",
       "subtitle": "تصفح الأسئلة الشائعة لدينا لاستكشاف المشكلات، تعلم أفضل الممارسات، أو الحصول على تعليمات خطوة بخطوة."
     },
     "cardOne": {
@@ -348,7 +335,7 @@
     }
   },
   "pricingPage": {
-    "heading": "الخطط والأسعار",
+    "heading": "الخطط <highlight>والأسعار</highlight>",
     "text": "هل تبحث عن ميزات متقدمة؟ اطّلع على أحدث خططنا",
     "btn1": "شهري",
     "btn2": "سنوي",
@@ -386,6 +373,45 @@
       "feature2": "مستخدمون غير محدودون",
       "feature3": "SurveyLand غير محدود",
       "feature4": "أسئلة غير محدودة"
+    }
+  },
+  "contactPage": {
+    "header": {
+      "title": "تواصل <highlight>معنا</highlight>",
+      "subtitle": "هل تحتاج إلى مساعدة؟ يسعدنا التواصل معك. راسلنا وسيقوم فريقنا بالرد خلال 24 ساعة.",
+      "btn": "إرسال رسالة"
+    },
+    "info": {
+      "heading": "تواصل معنا",
+      "email": {
+        "label": "البريد الإلكتروني",
+        "value": "Support@surveyland.com"
+      },
+      "phone": {
+        "label": "الهاتف",
+        "value": "+20100123565"
+      },
+      "location": {
+        "label": "الموقع",
+        "value": "المنصورة، مصر"
+      },
+      "hours": {
+        "label": "ساعات العمل",
+        "value1": "الأحد - الخميس",
+        "value2": "9:00 صباحًا - 5:00 مساءً"
+      }
+    },
+    "form": {
+      "heading": "تواصل معنا",
+      "nameLabel": "الاسم الكامل",
+      "namePlaceholder": "أدخل اسمك الكامل",
+      "emailLabel": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل بريدك الإلكتروني",
+      "subjectLabel": "الموضوع",
+      "subjectPlaceholder": "أدخل الموضوع",
+      "messageLabel": "الرسالة",
+      "messagePlaceholder": "اكتب رسالتك هنا...",
+      "submitBtn": "إرسال الرسالة"
     }
   },
   "auth": {

@@ -183,37 +183,27 @@
   },
   "aboutPage": {
     "heroSection1": {
-      "title": "Simple Smart Surveys",
+      "title": "Simple Smart <highlight1>Surveys</highlight1>",
       "text": "Create surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
       "btn1": "Explore",
       "btn2": "Create"
     },
     "secondSection": {
-      "titleSection": "Treading Action",
-      "smallBox1": {
-        "title": "$45,345,654",
-        "text": "ALL TIME TRADE VALUE"
-      },
-      "smallBox2": {
-        "title": "$45,345,654",
-        "text": "ALL TIME TRADE VALUE"
-      },
-      "smallBox": {
-        "title": "$45,345,654",
-        "text": "ALL TIME TRADE VALUE"
-      }
+      "titleSection": "Trading <highlight1>Action</highlight1>",
+      "smallBox1": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox2": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox3": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" }
     },
     "heroSection2": {
-      "title": "Our Mission",
-      "text": "Our mission is to empower individuals and businesses to make informed decisions by providing accurate and comprehensive survey data. We strive to be the leading provider of survey solutions, delivering insights that drive growth and success for our clients.",
+      "title": "Our <highlight>Mission</highlight>",
+      "text": "At Typeform, we give forms a better look and feel—so our customers can get more out of them.  Historically, forms haven't been great, but businesses need them and  people can’t avoid them.",
       "btn": "End out Mood"
     },
     "LeadershipCard": {
       "title": "Our leadership",
       "texthighlight": "team",
       "box": {
-        "title": "leader",
-        "subtitle": "ship",
+        "title": "leader <highlight>ship</highlight>",
         "text": "View all "
       },
       "cards": {
@@ -255,11 +245,8 @@
       "btn": "Join team"
     },
     "BoxesSection": {
-      "heading": {
-        "title": "How It",
-        "titlehighlight": "Works",
-        "text": "Get started in just 3 simple steps"
-      },
+      "heading": "How It <highlight1>Works</highlight1>",
+      "text": "Get started in just 3 simple steps",
       "Boxes": {
         "box1": {
           "title": "Create Your Survey",
@@ -277,7 +264,7 @@
     },
     "btn": "Join team",
     "heroSection3": {
-      "heading": "Team Leader",
+      "heading": "Team <highlight>Leader</highlight>",
       "title": "Join the team",
       "description": "Founded in 2012, Typeform is now a remote-first company with an  international team of over 250 employees. We offer competitive  compensation, benefits, and career opportunites to support your  professional growth.",
       "ctaBtn": "Browse Open Roles"
@@ -285,8 +272,7 @@
   },
   "faqsPage": {
     "header": {
-      "titlePrefix": "Frequently Asked ",
-      "titleHighlight": "Questions",
+      "title": "Frequently Asked <highlight>Questions</highlight>",
       "subtitle": "Browse our FAQ to troubleshoot issues, learn best practices, or get step-by-step instructions."
     },
     "cardOne": {
@@ -364,7 +350,7 @@
     }
   },
   "pricingPage": {
-    "heading": "Plans & Pricing",
+    "heading": "Plans & <highlight>Pricing</highlight>",
     "text": "Looking for advanced features? Check out our latest plans",
     "btn1": "Monthly",
     "btn2": "Yearly",
@@ -404,6 +390,46 @@
       "feature4": "Unlimited questions"
     }
   },
+  "contactPage": {
+    "header": {
+      "title": "Contact <highlight>Us</highlight>",
+      "subtitle": "Need help? we'd love to hear from you. Get in touch and our team will respond within 24 hours.",
+      "btn": "Send Message"
+    },
+    "info": {
+      "heading": "Get In Touch",
+      "email": {
+        "label": "Email",
+        "value": "Support@surveyland.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "value": "+20100123565"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Mansoura, Egypt"
+      },
+      "hours": {
+        "label": "Working Hours",
+        "value1": "Sun - Thu",
+        "value2": "9:00 AM - 5:00 PM"
+      }
+    },
+    "form": {
+      "heading": "Get In Touch",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter Your Full Name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter Your Email address",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Enter Your subject",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Type your Message here...",
+      "submitBtn": "Send message"
+    }
+  },
+
   "auth": {
     "sign-in": {
       "signintitle": "SIGN IN",

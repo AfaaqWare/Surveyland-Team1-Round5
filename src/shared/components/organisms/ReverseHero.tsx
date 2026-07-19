@@ -5,11 +5,11 @@ import Button from "../atoms/Button";
 import { StaticImageData } from "next/image";
 
 interface props {
-  title: string;
+  title: React.ReactNode;
   text: string;
   btn1: string;
   img: string | StaticImageData;
-  withShape?: boolean; // 👈 الجديد
+  withShape?: boolean;
 }
 export default function HeroSections({
   title,
@@ -42,7 +42,7 @@ export default function HeroSections({
 
       {/* TEXT */}
       <div className="max-w-xl space-y-6 text-center md:text-left">
-        <Title center={true}>{title}</Title>
+        <Title center={true} className="font-normal">{title}</Title>
         <Text center={true} size="lg" className="leading-relaxed">
           {text}
         </Text>

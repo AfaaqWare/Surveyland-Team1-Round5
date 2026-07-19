@@ -29,6 +29,7 @@
     --color-text-disabled: #80828d;
     --color-text-two: #7b809d;
     --color-text-sidebar: #697078;
+    --color-bg-teal-sheer: #f2fafb;
 
     /*  Action Card  */
     --color-action-teal-bg: #eefafb;
@@ -174,6 +175,7 @@
     --color-action-purple-bg: #1e1a40;
     --color-action-purple-icon: #8b87d8;
     --color-primary-200: var(--color-primary-200-dark);
+    --color-bg-teal-sheer: #0d3d40;
     --color-simple-blue: var(--color-simple-blue-dark);
 
     /* Borders */

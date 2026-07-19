@@ -1,8 +1,11 @@
-import TextHighlight from "../atoms/TextHighlight";
-import Title from "../atoms/Title";
-import Text from "../atoms/Text";
+"use client";
+
 import { useTranslations } from "next-intl";
-export interface Props {
+import Title from "@/shared/components/atoms/Title";
+import Text from "@/shared/components/atoms/Text";
+import TextHighlight from "@/shared/components/atoms/TextHighlight";
+
+interface BoxesAboutHeadingProps {
   title: string;
   titlehighlight: string;
   text?: string;
@@ -13,12 +16,12 @@ export default function BoxesAboutHeading({
   title,
   titlehighlight,
   text,
-  center = false,
-}: Props) {
+  center,
+}: BoxesAboutHeadingProps) {
   const t = useTranslations();
+
   return (
-    <div
-      className={`flex flex-col gap-4 ${center ? "items-center" : "items-start"}`}>
+    <div className="flex flex-col gap-3">
       <Title size="xl" variant="primary" center={center}>
         {t(title)}
         <TextHighlight className="ms-2">{t(titlehighlight)}</TextHighlight>

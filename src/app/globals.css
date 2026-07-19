@@ -102,10 +102,12 @@
     background-color: var(--color-light-blue);
   }
 
-  .ds-bg-simple-blue {
+  .ds-bg-teal-sheer {
+    background-color: var(--color-bg-teal-sheer);
+  }
+    .ds-bg-simple-blue {
     background-color: var(--color-simple-blue);
   }
-
   /* Pricing Cards */
   .ds-bg-card {
     background-color: var(--color-card-bg);
