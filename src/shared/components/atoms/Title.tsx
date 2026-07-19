@@ -2,7 +2,7 @@ import { cn } from "@/lib/cn";
 interface Props {
   children: React.ReactNode;
   size?: "xs" | "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl";
-  variant?: "primary" | "alt" | "dark" | "basic";
+  variant?: "primary" | "alt" | "dark" | "basic" | "secondary";
   center?: boolean;
   className?: string;
   style?: React.CSSProperties;

@@ -1,7 +1,7 @@
 import ApiClient from "@/services/ApiClient";
 
 interface SurveyParams {
-  surveyId: string;
+  surveyId: string | undefined;
 }
 interface QuestionsResponse {
   success: boolean;

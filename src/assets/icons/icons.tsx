@@ -37,6 +37,8 @@ import {
   Eye,
   EyeOff,
   Check,
+  ChevronLeft,
+  ArrowLeft,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail, MdPersonOutline } from "react-icons/md";
@@ -55,6 +57,7 @@ import { RiDeleteBinFill } from "react-icons/ri";
 import { IoMdClose } from "react-icons/io";
 import { FiMinusCircle } from "react-icons/fi";
 import { LuTimer } from "react-icons/lu";
+import { HiOutlineInformationCircle } from "react-icons/hi";
 export {
   Users,
   ClockCheck,
@@ -108,4 +111,7 @@ export {
   FileText,
   LuTimer,
   MdPersonOutline,
+  ChevronLeft,
+  HiOutlineInformationCircle,
+  ArrowLeft,
 };

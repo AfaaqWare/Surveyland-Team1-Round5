@@ -13,6 +13,7 @@
     --color-orange: #ffa630;
     --color-primary-250: #f6fbfe;
     --color-light-blue: #e5f7f9;
+    --color-simple-blue: #d6ebf4;
 
     /* UI Backgrounds */
     --color-bg: #ffffff;
@@ -76,6 +77,7 @@
     --color-text-disabled-dark: #a2a4b0;
     --color-light-blue-dark: #c0e9ed;
     --color-primary-200-dark: #a0e4ef;
+    --color-simple-blue-dark: #31424c;
 
     /* Typography */
     --font-sans: "Inter", sans-serif;
@@ -174,6 +176,7 @@
     --color-action-purple-icon: #8b87d8;
     --color-primary-200: var(--color-primary-200-dark);
     --color-bg-teal-sheer: #0d3d40;
+    --color-simple-blue: var(--color-simple-blue-dark);
 
     /* Borders */
     --color-border-gray: #3a3b3d;
