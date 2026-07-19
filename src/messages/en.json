@@ -272,8 +272,7 @@
   },
   "faqsPage": {
     "header": {
-      "titlePrefix": "Frequently Asked ",
-      "titleHighlight": "Questions",
+      "title": "Frequently Asked <highlight>Questions</highlight>",
       "subtitle": "Browse our FAQ to troubleshoot issues, learn best practices, or get step-by-step instructions."
     },
     "cardOne": {

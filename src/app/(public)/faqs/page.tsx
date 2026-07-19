@@ -12,8 +12,8 @@ import FaqBox8 from "@/modules/landing/components/FaqBox8";
 export default function Page() {
   return (
     <PublicTemplate>
-      <div className="container mx-auto px-4">
-        <FAQHeader />
+      <FAQHeader />
+      <div className="ds-container max-w-3xl mx-auto flex flex-col">
         <FaqCardOne />
         <Secondfaqsbox1 />
         <FAQ3Box />
