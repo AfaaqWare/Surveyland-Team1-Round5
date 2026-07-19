@@ -168,25 +168,16 @@
   },
   "aboutPage": {
     "heroSection1": {
-      "title": "استبيانات ذكية وبسيطة",
+      "title": "استبيانات ذكية<highlight1> وبسيطة</highlight1>",
       "text": "أنشئ استبيانات، وشاركها بسهولة، واحصل على آراء حقيقية. يتيح لك Survey Land إنشاء أسئلة اختيار من متعدد، وصناديق تعليقات، والمزيد — كل ذلك في منصة واحدة بسيطة.",
       "btn1": "استكشف",
       "btn2": "إنشاء"
     },
     "secondSection": {
-      "titleSection": "حركة التداول",
-      "smallBox1": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      },
-      "smallBox2": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      },
-      "smallBox": {
-        "title": "$45,345,654",
-        "text": "إجمالي قيمة التداول"
-      }
+      "titleSection": "Trading Action",
+      "smallBox1": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox2": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
+      "smallBox3": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" }
     },
     "heroSection2": {
       "title": "مهمتنا",
@@ -240,11 +231,8 @@
       "btn": "انضم إلى الفريق"
     },
     "BoxesSection": {
-      "heading": {
-        "title": "كيف",
-        "titlehighlight": "يعمل",
-        "text": "ابدأ في 3 خطوات بسيطة فقط"
-      },
+      "heading": "كيف <highlight1>يعمل</highlight1>",
+      "text": "ابدأ في 3 خطوات بسيطة فقط",
       "Boxes": {
         "box1": {
           "title": "أنشئ الاستبيان الخاص بك",
@@ -261,7 +249,7 @@
       }
     },
     "heroSection3": {
-      "heading": "قائد الفريق",
+      "heading": "قائد <highlight>الفريق</highlight>",
       "title": "انضم إلى الفريق",
       "description": "تأسست الشركة في عام 2012، وأصبحت الآن شركة تعتمد على العمل عن بُعد مع فريق دولي يضم أكثر من 250 موظفًا. نحن نقدم رواتب تنافسية، ومزايا متنوعة، وفرصًا وظيفية لدعم نموك المهني.",
       "ctaBtn": "تصفح الوظائف المتاحة"

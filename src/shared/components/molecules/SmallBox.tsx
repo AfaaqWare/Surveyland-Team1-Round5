@@ -1,7 +1,6 @@
-import React from "react";
-import { cn } from "@/lib/cn";
-import Title from "@/shared/components/atoms/Title";
-import Text from "@/shared/components/atoms/Text";
+import { cn } from "@/lib/utils";
+import Text from "../atoms/Text";
+import Title from "../atoms/Title";
 
 export interface SmallBoxProps {
   value: string | number;
@@ -17,24 +16,21 @@ export const SmallBox: React.FC<SmallBoxProps> = ({
   return (
     <div
       className={cn(
-        "inline-flex  flex-col items-center justify-center ds-bg ds-rounded-xl ds-shadow-md gap-1 px-13.5 py-8",
+        "inline-flex flex-col items-center justify-center ds-bg ds-rounded-xl gap-1 px-13.5 py-8 transition-shadow duration-300 hover:shadow-xl cursor-pointer",
         className,
-      )}
-    >
+      )}>
       <Title
         size="md"
         variant="dark"
         center={false}
-        className="p-0 font-semibold normal-case"
-      >
+        className="p-0 font-semibold normal-case">
         {value}
       </Title>
       <Text
         size="sm"
         variant="dark"
         center={false}
-        className="p-0 font-bold uppercase tracking-widest"
-      >
+        className="p-0 font-bold uppercase tracking-widest">
         {label}
       </Text>
     </div>
