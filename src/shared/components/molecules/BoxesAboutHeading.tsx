@@ -5,9 +5,8 @@ import { useTranslations } from "next-intl";
 export interface Props {
   title: string;
   titlehighlight: string;
-  text: string;
+  text?: string;
   center?: boolean;
-  className?: string;
 }
 
 export default function BoxesAboutHeading({
@@ -15,21 +14,20 @@ export default function BoxesAboutHeading({
   titlehighlight,
   text,
   center = false,
-  className = "",
 }: Props) {
   const t = useTranslations();
   return (
     <div
-      className={`flex flex-col gap-4 ${center ? "items-center" : "items-start"} ${className}`}
-    >
+      className={`flex flex-col gap-4 ${center ? "items-center" : "items-start"}`}>
       <Title size="xl" variant="primary" center={center}>
-        {t(`${title}`)}
-        <TextHighlight className="ms-2">{t(`${titlehighlight}`)}</TextHighlight>
+        {t(title)}
+        <TextHighlight className="ms-2">{t(titlehighlight)}</TextHighlight>
       </Title>
-
-      <Text size="lg" variant="secondary" center={center}>
-        {t(`${text}`)}
-      </Text>
+      {text && (
+        <Text size="lg" variant="secondary" center={center}>
+          {t(text)}
+        </Text>
+      )}
     </div>
   );
 }

@@ -3,11 +3,9 @@ import TradingAction from "@/shared/components/organisms/TradingAction";
 import PublicTemplate from "@/shared/components/template/PublicTemplate";
 import { hero1 } from "@/assets/images/images";
 import HeroSections from "@/shared/components/organisms/HeroSections";
-import { AboutData } from "@/modules/landing/utils/data";
 import { useTranslations } from "next-intl";
 import AboutCards from "@/modules/landing/components/AboutCards";
 import BoxesAboutSection from "@/modules/landing/components/BoxesAboutSection";
-import ThirdHero from "@/modules/landing/components/ThirdHero";
 import OurMissionHeros from "@/modules/landing/components/OurMissionHeros";
 import LeadershipCards from "@/modules/landing/components/LeadershipCards";
 export default function Page() {
@@ -17,12 +15,12 @@ export default function Page() {
     <PublicTemplate>
       <>
         <HeroSections
-          title={t(AboutData[0].title)}
-          text={t(AboutData[0].text)}
-          btn1={t(AboutData[0].btn1 ?? "")}
-          btn2={t(AboutData[0].btn2 ?? "")}
+          namespace="aboutPage.heroSection1"
           img={hero1}
-        ></HeroSections>
+          btn1Key="btn1"
+          btn2Key="btn2"
+        />
+
         <TradingAction />
         <OurMissionHeros />
         <LeadershipCards />
