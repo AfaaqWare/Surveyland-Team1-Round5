@@ -17,8 +17,6 @@ export default function Page() {
         <HeroSections
           namespace="aboutPage.heroSection1"
           img={hero1}
-          btn1Key="btn1"
-          btn2Key="btn2"
         />
 
         <TradingAction />

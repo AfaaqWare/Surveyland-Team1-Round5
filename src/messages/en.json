@@ -183,7 +183,7 @@
   },
   "aboutPage": {
     "heroSection1": {
-      "title": "Simple Smart Surveys",
+      "title": "Simple Smart <highlight1>Surveys</highlight1>",
       "text": "Create surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
       "btn1": "Explore",
       "btn2": "Create"
