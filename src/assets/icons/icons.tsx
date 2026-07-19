@@ -38,6 +38,7 @@ import {
   EyeOff,
   Check,
   ChevronLeft,
+  ArrowLeft,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail, MdPersonOutline } from "react-icons/md";
@@ -112,4 +113,5 @@ export {
   MdPersonOutline,
   ChevronLeft,
   HiOutlineInformationCircle,
+  ArrowLeft,
 };
