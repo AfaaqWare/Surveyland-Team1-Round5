@@ -5,12 +5,12 @@ export const BoxesAboutData = [
     text: "aboutPage.BoxesSection.Boxes.box1.text",
   },
   {
-    id: 1,
+    id: 2,
     title: "aboutPage.BoxesSection.Boxes.box2.title",
     text: "aboutPage.BoxesSection.Boxes.box2.text",
   },
   {
-    id: 1,
+    id: 3,
     title: "aboutPage.BoxesSection.Boxes.box3.title",
     text: "aboutPage.BoxesSection.Boxes.box3.text",
   },
