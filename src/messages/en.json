@@ -350,7 +350,7 @@
     }
   },
   "pricingPage": {
-    "heading": "Plans & Pricing",
+    "heading": "Plans & <highlight>Pricing</highlight>",
     "text": "Looking for advanced features? Check out our latest plans",
     "btn1": "Monthly",
     "btn2": "Yearly",
