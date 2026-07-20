@@ -1,11 +1,11 @@
 import React from "react";
-import AuthTemplate from "@/shared/components/template/AuthTemplate";
 import OTPForgetForm from "@/modules/auth/components/otp-forget-form";
+import GuestTemplate from "@/shared/components/template/GuestTemplate";
 
 export default function Page() {
   return (
-    <AuthTemplate>
+    <GuestTemplate>
       <OTPForgetForm />
-    </AuthTemplate>
+    </GuestTemplate>
   );
 }

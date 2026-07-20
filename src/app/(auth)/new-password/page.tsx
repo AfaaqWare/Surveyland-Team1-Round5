@@ -1,10 +1,10 @@
-import NewPasswordFom from "@/modules/auth/components/NewPasswordFom";
-import AuthTemplate from "@/shared/components/template/AuthTemplate";
+import NewPasswordForm from "@/modules/auth/components/NewPasswordForm";
+import GuestTemplate from "@/shared/components/template/GuestTemplate";
 
 export default function page() {
   return (
-    <AuthTemplate>
-      <NewPasswordFom />
-    </AuthTemplate>
+    <GuestTemplate>
+      <NewPasswordForm/>
+    </GuestTemplate>
   );
 }
