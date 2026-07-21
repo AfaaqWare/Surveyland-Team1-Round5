@@ -20,20 +20,21 @@ export default function DashboardTemplate({ children }: Props) {
         showSidebar
         onSidebarToggle={() => setSidebarOpen((p) => !p)}
       />
-      <div className="flex flex-1 overflow-hidden">
-        <div className="hidden md:flex flex-col h-full sticky top-20 self-start">
+      <div className="flex flex-1">
+        <div className="flex flex-col h-full sticky top-20 self-start">
           {role === ROLES.ADMIN ? (
-            <AdminSidebar />
+            <AdminSidebar
+              isOpen={sidebarOpen}
+              onClose={() => setSidebarOpen(false)}
+            />
           ) : (
-            <>
-              <SideBar />
-              <div className="md:hidden">
-                <SideBar />
-              </div>
-            </>
+            <SideBar
+              isOpen={sidebarOpen}
+              onClose={() => setSidebarOpen(false)}
+            />
           )}
         </div>
-        <main className="flex-1  pt-20 p-3">{children}</main>
+        <main className="flex-1 pt-20 p-3">{children}</main>
       </div>
     </div>
   );
