@@ -129,7 +129,7 @@ export default function VerifyOTPRegister() {
               maxLength={1}
               inputMode="numeric"
               autoComplete="one-time-code"
-              className="ds-border-secondary rounded-md w-10 lg:w-15 h-10 lg:h-15 flex justify-center items-center text-center ds-text-xl"
+              className="ds-bg-form ds-border-secondary rounded-md w-10 lg:w-15 h-10 lg:h-15 flex justify-center items-center text-center ds-text-xl"
               onKeyDown={(e) => handleKeyDown(e, index)}
               value={digit}
               onChange={(e) => handleChange(e, index)}

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations, useLocale } from "next-intl"; // ✅ add useLocale
+import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
@@ -10,15 +10,11 @@ import Input from "@/shared/components/atoms/Input";
 import { useForgotPassword } from "../../hooks/useForgotPassword";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { AxiosError } from "axios";
-import { MdOutlineEmail,ArrowLeft} from "@/assets/icons/icons";
+import { MdOutlineEmail, ArrowLeft } from "@/assets/icons/icons";
 
-
-
-export default function ForgotPasswordForm(){
-
+export default function ForgotPasswordForm() {
   const t = useTranslations();
   const router = useRouter();
-  const locale = useLocale(); // ✅ add this
   const [email, setEmail] = useState("");
 
   const { mutate: forgotPassword, isPending } = useForgotPassword();
@@ -27,9 +23,9 @@ export default function ForgotPasswordForm(){
     setEmail(e.target.value);
   };
 
-  const handleBack = ()=>{
+  const handleBack = () => {
     router.push("/sign-in");
-  }
+  };
 
   const handleSubmit = () => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -130,17 +126,17 @@ export default function ForgotPasswordForm(){
                   : t("auth.forget.send-button")}
               </Button>
 
-                <Button
-                  onClick={handleBack}
-                  variant="secondary"
-                  size="md"
-                  isRounded={true}
-                  className="w-fit ds-text-primary border-none h-10 cursor-pointer p-0"
-                  disabled={isPending}
-                >
-                  <ArrowLeft/>
-                  {t("auth.forget.back-to-login")}
-                </Button>
+              <Button
+                onClick={handleBack}
+                variant="secondary"
+                size="md"
+                isRounded={true}
+                className="w-fit ds-text-primary border-none h-10 cursor-pointer p-0"
+                disabled={isPending}
+              >
+                <ArrowLeft />
+                {t("auth.forget.back-to-login")}
+              </Button>
             </div>
           </div>
         </div>
