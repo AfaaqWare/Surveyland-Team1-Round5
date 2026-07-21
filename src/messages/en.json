@@ -527,7 +527,10 @@
       "message": "Password reset complete! Use the button below to log in.",
       "button": "Return to Login"
     },
-    "get-profile": {},
+    "get-profile": {
+      "sorry": "Sorry, You Don't Have Permission to Access This Page",
+      "button": "Back To Home Page"
+    },
     "topbar": {
       "text": "Don't have account?",
       "apply": "Apply Now",
@@ -555,7 +558,9 @@
       "ResponoseManagement": "Responose Management",
       "responses": "Responses",
       "analytics": "Analytics",
-      "profile": "Profile"
+      "profile": "Profile",
+      "username": "User Name",
+      "others": "Others"
     },
     "profile": {
       "title": "Account Information",
@@ -614,11 +619,30 @@
       "draft": "Draft",
       "closed": "Closed",
       "totalUsers": "Total Users",
-      "totalUsersSubtitle": "from last month"
+      "totalUsersSubtitle": "from last month",
+      "quickActions": "Quick Actions",
+      "create": "Create Survey",
+      "manage": "Manage Users",
+      "view": "View Responses",
+      "export": "Export Reports",
+      "createDesc": "Build A New Survey",
+      "manageDesc": "View And Manage Users",
+      "viewDesc": "Browse All Responses",
+      "exportDesc": "Download Survey Reports"
     },
     "recentSurveys": {
       "title": "Recent Surveys",
-      "viewAll": "View All"
+      "viewAll": "View All",
+      "surveyTitle": "Survey Title",
+      "status": "Status",
+      "responses": "Responses",
+      "updatedAt": "Updated At",
+      "respondent": "Respondent",
+      "preview": "Response Preview",
+      "submittedAt": "Submitted At",
+      "recentResponses": "Recent Responses",
+      "deletedSurvey": "Deleted Survey",
+      "noSurveys": "No Surveys Yet"
     },
     "addCoverBtn": "Add Cover",
     "titleEditor": {
@@ -668,8 +692,19 @@
       "surveyimage": "Survey Image"
     },
     "GetAllUsers": {
-      "Title": "Get All Users",
-      "subtitle": "see all regsitered users in Survey Land"
+      "title": "Get All Users",
+      "subtitle": "see all regsitered users in Survey Land",
+      "user": "User",
+      "emailverify": "Email Verification",
+      "role": "Role",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "verified": "Verified",
+      "notVerified": "Not Verified",
+      "delete": "Delete",
+      "edit": "Edit",
+      "showing": "Showing {from} to {to} of {total} users",
+      "loading": "Loading..."
     },
     "addQuestion": {
       "publishedSuccessfully": "Link Is Published Successfully",
@@ -713,6 +748,30 @@
       "addChoice": "Add Choice",
       "requiredQuestion": "Required Question",
       "saveQuestion": "Save Question"
+    },
+    "responses": {
+      "title": "Responses",
+      "view": "View and manage all survey submissions"
+    },
+    "editRole":{
+      "title":"Edit User Role",
+      "description":"Update the role and permissions for this user.",
+      "loading":"Loading...",
+      "noUser":"No User",
+      "userInfo":"User Information",
+      "name":"Full Name",
+      "email":"Email",
+      "emailStatus":"Email Status",
+      "joinDate": "Joining Date",
+      "verified": "Verified",
+      "notVerified":"Not Verified",
+      "roleManagement": "Role Management",
+      "currentRole": "Current Role",
+      "user": "User",
+      "editor":  "Editor",
+      "admin": "Admin",
+      "cancel": "Cancel",
+      "save": "Save"
     }
   },
   "createSurvey": {

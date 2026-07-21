@@ -41,6 +41,7 @@ import QuestionsIcon from "./QuestionsIcon.svg";
 import DeadlineIcon from "./DeadlineIcon.svg";
 import heroImage from "./hero.png";
 import airplane from "./arrow-vector.png";
+import avatar from "./avatar.png";
 export {
   noSurvey,
   aboutHeroSection2,
@@ -85,4 +86,5 @@ export {
   QuestionsIcon,
   DeadlineIcon,
   airplane,
+  avatar,
 };

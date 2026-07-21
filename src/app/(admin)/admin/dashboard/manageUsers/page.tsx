@@ -8,7 +8,7 @@ import { useUsers } from "@/modules/dashboard/hooks/usegetAllUsers ";
 import { useTranslations } from "next-intl";
 
 export default function Page() {
-  const t = useTranslations();
+  const t = useTranslations("dashboard.GetAllUsers");
   const { data: users, isLoading } = useUsers();
 
   const [currentPage, setCurrentPage] = useState(1);
@@ -30,22 +30,25 @@ export default function Page() {
   console.log("paginatedUsers", paginatedUsers);
 
   if (isLoading) {
-    return <div>Loading...</div>;
+    return <div>{t("loading")}</div>;
   }
 
   return (
     <div>
       <UsersHeader
-        title={t("dashboard.GetAllUsers.Title")}
-        subtitle={t("dashboard.GetAllUsers.subtitle")}
+        title={t("title")}
+        subtitle={t("subtitle")}
       />
 
       <UsersTable users={paginatedUsers} startIndex={startIndex} />
 
       <div className="flex justify-between items-center mt-6">
         <Text className="text-sm text-gray-500">
-          Showing {startIndex + 1} to {Math.min(endIndex, usersData.length)} of{" "}
-          {usersData.length} Users
+          {t("showing", {
+            from: startIndex + 1,
+            to: Math.min(endIndex, usersData.length),
+            total: usersData.length,
+          })}
         </Text>
 
         <div className="flex gap-2">

@@ -31,7 +31,7 @@ export default function SidebarItem({
         classes,
         active
           ? "ds-bg-primary-300 ds-text-alt"
-          : "ds-text-primary hover:bg-[var(--color-primary)]",
+          : "ds-text-primary hover:bg-(--color-primary)",
       )}
     >
       <span className="text-xl">{icon}</span>
