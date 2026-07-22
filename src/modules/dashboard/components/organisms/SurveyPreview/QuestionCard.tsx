@@ -23,7 +23,7 @@ export default function QuestionCard({
   return (
     <Card className="p-5">
       <div className="flex gap-4">
-        <div className="flex h-8 w-8 items-center justify-center rounded-md bg-cyan-500 text-white">
+        <div className="flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-md bg-cyan-500 text-white">
           {index}
         </div>
 

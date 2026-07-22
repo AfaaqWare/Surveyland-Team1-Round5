@@ -576,6 +576,10 @@
       "CreatingFailed": "فشل إنشاء السؤال",
       "DeletingSucceeded": "تم حذف السؤال بنجاح",
       "DeletingFailed": "فشل حذف السؤال"
+    },
+    "surveyPreview": {
+      "title": "معاينة الاستبيان",
+      "text": "هكذا سيظهر استبيانك للمستجيبين."
     }
   },
   "createSurvey": {

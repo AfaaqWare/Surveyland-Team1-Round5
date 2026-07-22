@@ -4,7 +4,7 @@ import OverviewItem from "../../molecules/SurveyPreview/OverviewItem";
 
 interface Props {
   totalQuestions: number;
-  LastUpdated: number;
+  LastUpdated: number | string;
   requiredQuestions: number;
   mcqQuestions: number;
   textAreaQuestions: number;
@@ -18,7 +18,7 @@ export default function SurveyOverview({
   textAreaQuestions,
 }: Props) {
   return (
-    <Card className="w-75 p-5 ds-bg">
+    <Card className="w-full lg:w-75 p-5 ds-bg">
       <Title size="sm">Survey Overview</Title>
 
       <div className="mt-5 space-y-5">

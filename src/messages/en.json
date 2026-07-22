@@ -511,7 +511,7 @@
     "new-password": {
       "notMatch": "Password Doesn't Match",
       "success": "Password Is Reset Successfully",
-      "error": "Password Is Failed To Reset", 
+      "error": "Password Is Failed To Reset",
       "title": "Create New Password",
       "subtitle": "Please enter your new password below. Make sure it's strong and secure",
       "text": "Password must be at least 8 characters, include an uppercase letter and a number",
@@ -711,6 +711,10 @@
       "addChoice": "Add Choice",
       "requiredQuestion": "Required Question",
       "saveQuestion": "Save Question"
+    },
+    "surveyPreview": {
+      "title": "Preview Survey",
+      "text": "This is how your survey will look for respondents."
     }
   },
   "createSurvey": {
