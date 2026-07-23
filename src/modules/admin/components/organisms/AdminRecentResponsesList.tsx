@@ -10,6 +10,7 @@ import { useApiQuery } from "@/shared/hooks/useApiQuery";
 import { getAllResponses } from "@/modules/dashboard/api/getResponses";
 import { getAllSurveys } from "@/modules/surveys/api/survey.api";
 import AdminResponseRow from "../molecules/AdminResponseRow";
+import AdminColumnsTitle from "../molecules/AdminColumnsTitle";
 
 export default function AdminRecentResponsesList() {
   const t = useTranslations("dashboard.recentSurveys");
@@ -43,45 +44,56 @@ export default function AdminRecentResponsesList() {
 
   const recent = responsesData?.data.slice(0, 4) ?? [];
 
-const getSurveyTitle = (surveyId: string) => {
-  return (
-    surveysData?.data.find((s) => s.id === surveyId)?.title ?? "Deleted Survey"
-  );
-};
+  const getSurveyTitle = (surveyId: string) => {
+    return (
+      surveysData?.data.find((s) => s.id === surveyId)?.title ??
+      t("deletedSurvey")
+    );
+  };
 
-
   return (
-    <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
+    <div className="overflow-x-auto ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
       <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-2">
         <Title
           size="sm"
           variant="dark"
           center={false}
-          className="font-semibold capitalize">
-          {t("title")}
+          className="font-semibold normal-case"
+        >
+          {t("recentResponses")}
         </Title>
         <Button
           variant="blue"
           size="sm"
           center={false}
           tag="link"
-          href="/admin/dashboard/responses">
+          href="/dashboard/responses"
+        >
           {t("viewAll")}
         </Button>
       </div>
-      <div className="flex flex-col">
+      <div className="flex flex-col min-w-100">
         {recent.length === 0 ? (
           <Text size="sm" variant="secondary" center={true} className="py-8">
             No responses yet
           </Text>
         ) : (
-          recent.map((response) => (
-            <AdminResponseRow
-              key={response.id}
-              response={response}
-              surveyTitle={getSurveyTitle(response.surveyId)}
+          <div className="min-w-100">
+            <AdminColumnsTitle
+              firstCol="dashboard.recentSurveys.surveyTitle"
+              secondCol="dashboard.recentSurveys.respondent"
+              thirdCol="dashboard.recentSurveys.preview"
+              fourthCol="dashboard.recentSurveys.submittedAt"
+              widths={{ w1: "25%", w2: "25%", w3: "30%", w4: "20%" }}
             />
-          ))
+            {recent.map((response) => (
+              <AdminResponseRow
+                key={response.id}
+                response={response}
+                surveyTitle={getSurveyTitle(response.surveyId)}
+              />
+            ))}
+          </div>
         )}
       </div>
     </div>

@@ -1,3 +1,4 @@
+import ProtectedAdminRoute from "@/guards/ProtectedAdminRoute";
 import AdminTemplate from "@/modules/admin/template/AdminTemplate";
 
 export default function AdminDashboardLayout({
@@ -5,5 +6,9 @@ export default function AdminDashboardLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <AdminTemplate>{children}</AdminTemplate>;
+  return (
+    <ProtectedAdminRoute>
+      <AdminTemplate>{children}</AdminTemplate>
+    </ProtectedAdminRoute>
+  );
 }

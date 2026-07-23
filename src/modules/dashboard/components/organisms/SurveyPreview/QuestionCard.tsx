@@ -44,7 +44,7 @@ export default function QuestionCard({
           ) : (
             <textarea
               placeholder="Write your answer here..."
-              className="min-h-[100px] w-full rounded-xl border border-gray-200 p-4 outline-none"
+              className="min-h-25 w-full rounded-xl border border-gray-200 p-4 outline-none"
             />
           )}
         </div>

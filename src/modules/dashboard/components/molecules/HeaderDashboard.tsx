@@ -1,4 +1,3 @@
-import Images from "@/shared/components/atoms/Images";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import Icon from "@/shared/components/atoms/Icon";

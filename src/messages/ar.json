@@ -509,7 +509,10 @@
       "message": "تم إعادة تعيين كلمة المرور! استخدم الزر أدناه لتسجيل الدخول.",
       "button": "العودة لتسجيل الدخول"
     },
-    "get-profile": {},
+    "get-profile": {
+      "sorry": "عذرًا، لا تملك صلاحية الوصول إلى هذه الصفحة",
+      "button": "العودة للصفحة الرئيسية"
+    },
     "topbar": {
       "text": "ليس لديك حساب؟",
       "apply": "سجل الآن",
@@ -537,7 +540,9 @@
       "ResponoseManagement": "إدارة الردود",
       "responses": "الردود",
       "analytics": "التحليلات",
-      "profile": "الملف الشخصي"
+      "profile": "الملف الشخصي",
+      "username": "اسم المستخدم",
+      "others": "خيارات أخري"
     },
     "profile": {
       "title": "معلومات الحساب",
@@ -577,6 +582,88 @@
       "DeletingSucceeded": "تم حذف السؤال بنجاح",
       "DeletingFailed": "فشل حذف السؤال"
     },
+    "responses": {
+      "title": "الردود",
+      "view": "عرض وإدارة جميع الردود على الاستبيانات"
+    },
+    "header": {
+      "title": "لوحة التحكم",
+      "welcome": "مرحبًا بعودتك، {name}. إليك آخر المستجدات حول استبياناتك.",
+      "createSurvey": "إنشاء استبيان"
+    },
+    "stats": {
+      "totalSurveys": "إجمالي الاستبيانات",
+      "totalSurveysSubtitle": "منذ البداية",
+      "draftSurveys": "الاستبيانات المسودة",
+      "draftSurveysSubtitle": "لم يتم نشرها بعد",
+      "publishedSurveys": "الاستبيانات المنشورة",
+      "publishedSurveysSubtitle": "منشورة وتستقبل الردود",
+      "totalResponses": "إجمالي الردود",
+      "totalResponsesSubtitle": "جميع الاستبيانات",
+      "overviewTitle": "نظرة عامة على حالة الاستبيانات",
+      "published": "منشور",
+      "draft": "مسودة",
+      "closed": "مغلق",
+      "totalUsers": "إجمالي المستخدمين",
+      "totalUsersSubtitle": "من الشهر الماضي",
+      "quickActions": "الإجراءات السريعة",
+      "create": "إنشاء استبيان",
+      "manage": "إدارة المستخدمين",
+      "view": "عرض الردود",
+      "export": "تصدير التقارير",
+      "createDesc": "إنشاء استبيان جديد",
+      "manageDesc": "عرض وإدارة المستخدمين",
+      "viewDesc": "عرض جميع الردود",
+      "exportDesc": "تنزيل تقارير الاستبيانات"
+    },
+    "recentSurveys": {
+      "title": "أحدث الاستبينات",
+      "viewAll": "عرض الكل",
+      "surveyTitle": "عنوان الاستبيان",
+      "status": "الحالة",
+      "responses": "الردود",
+      "updatedAt": "آخر تحديث",
+      "respondent": "المستجيب",
+      "preview": "معاينة الرد",
+      "submittedAt": "تاريخ الإرسال",
+      "recentResponses": "أحدث الردود",
+      "deletedSurvey": "استبيان محذوف",
+      "noSurveys": "لا توجد استبيانات حتي الان"
+    },
+    "GetAllUsers": {
+      "title": "جميع المستخدمين",
+      "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land",
+      "user": "المستخدم",
+      "emailverify": "التحقق من البريد الإلكتروني",
+      "role": "الدور",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات",
+      "verified": "تم التحقق",
+      "notVerified": "غير مُتحقق",
+      "delete": "حذف",
+      "edit": "تعديل",
+      "showing": "عرض {from} إلى {to} من أصل {total} مستخدم",
+      "loading": "جار التحميل..."
+    },
+    "editRole": {
+      "title": "تعديل دور المستخدم",
+      "description": "حدّث دور المستخدم والصلاحيات الخاصة به.",
+      "loading": "جارٍ التحميل...",
+      "noUser": "لا يوجد مستخدم",
+      "userInfo": "معلومات المستخدم",
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "emailStatus": "حالة البريد الإلكتروني",
+      "joinDate": "تاريخ الانضمام",
+      "verified": "تم التحقق",
+      "notVerified": "غير مُتحقق",
+      "roleManagement": "إدارة الأدوار",
+      "currentRole": "الدور الحالي",
+      "user": "مستخدم",
+      "editor": "محرر",
+      "admin": "مدير",
+      "cancel": "إلغاء",
+      "save": "حفظ",
     "ResponsesTable": {
       "respondent": "المجيب",
       "email": "البريد الإلكتروني",

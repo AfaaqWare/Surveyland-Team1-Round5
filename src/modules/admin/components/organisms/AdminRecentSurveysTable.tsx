@@ -9,6 +9,7 @@ import { SURVEY_STATUS_ICON_STYLES } from "@/modules/dashboard/constants/dashboa
 import Skeleton from "@/shared/components/atoms/Skeleton";
 import ListRowSkeleton from "@/modules/dashboard/components/molecules/ListRowSkeleton";
 import AdminSurveyRow from "../molecules/AdminSurveyRow";
+import AdminColumnsTitle from "../molecules/AdminColumnsTitle";
 
 interface AdminRecentSurveysTableProps {
   totalResponses: number;
@@ -38,13 +39,14 @@ export default function AdminRecentSurveysTable({
   const recent = data?.data.slice(0, 4) ?? [];
 
   return (
-    <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
+    <div className="overflow-x-auto ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
       <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-2">
         <Title
           size="sm"
           variant="dark"
           center={false}
-          className="font-semibold capitalize">
+          className="font-semibold capitalize"
+        >
           {t("title")}
         </Title>
         <Button
@@ -52,29 +54,39 @@ export default function AdminRecentSurveysTable({
           size="sm"
           center={false}
           tag="link"
-          href="/admin/dashboard/surveys">
+          href="/surveys"
+        >
           {t("viewAll")}
         </Button>
       </div>
-      <div className="flex flex-col">
+      <div className="flex flex-col min-w-100">
         {recent.length === 0 ? (
           <Text size="sm" variant="secondary" center={true} className="py-8">
-            No surveys yet
+            {t("noSurveys")}
           </Text>
         ) : (
-          recent.map((survey) => {
-            const iconProps = SURVEY_STATUS_ICON_STYLES[survey.status];
-            return (
-              <AdminSurveyRow
-                key={survey.id}
-                survey={survey}
-                icon={iconProps.icon}
-                bgClass={iconProps.bgClass}
-                iconClass={iconProps.iconClass}
-                totalResponses={totalResponses}
-              />
-            );
-          })
+          <div className="min-w-100">
+            <AdminColumnsTitle
+              firstCol="dashboard.recentSurveys.surveyTitle"
+              secondCol="dashboard.recentSurveys.status"
+              thirdCol="dashboard.recentSurveys.responses"
+              fourthCol="dashboard.recentSurveys.updatedAt"
+              widths={{ w1: "30%", w2: "25%", w3: "20%", w4: "25%" }}
+            />
+            {recent.map((survey) => {
+              const iconProps = SURVEY_STATUS_ICON_STYLES[survey.status];
+              return (
+                <AdminSurveyRow
+                  key={survey.id}
+                  survey={survey}
+                  icon={iconProps.icon}
+                  bgClass={iconProps.bgClass}
+                  iconClass={iconProps.iconClass}
+                  totalResponses={totalResponses}
+                />
+              );
+            })}
+          </div>
         )}
       </div>
     </div>
