@@ -576,6 +576,16 @@
       "CreatingFailed": "فشل إنشاء السؤال",
       "DeletingSucceeded": "تم حذف السؤال بنجاح",
       "DeletingFailed": "فشل حذف السؤال"
+    },
+    "ResponsesTable": {
+      "respondent": "المجيب",
+      "email": "البريد الإلكتروني",
+      "surveyId": "معرّف الاستبيان",
+      "answers": "الإجابات",
+      "submittedAt": "تاريخ الإرسال",
+      "actions": "الإجراءات",
+      "showing": "عرض {from} إلى {to} من أصل {total} استجابة",
+      "loading": "جار التحميل..."
     }
   },
   "createSurvey": {
