@@ -50,8 +50,11 @@ export default function SurveyDetails({ surveyId }: Props) {
     (q) => q.type === "textarea",
   ).length;
   const recentQuestions = survey.questions.slice(0, 3);
-  
+
   const handleDelete = async () => {
+    console.log("surveyId prop:", surveyId);
+    console.log("survey.id from API:", survey.id);
+
     const confirmed = await confirmAlert();
     if (!confirmed) return;
 
@@ -77,14 +80,22 @@ export default function SurveyDetails({ surveyId }: Props) {
 
       <div className="grid grid-cols-3 w-full gap-10 p-5 ds-bg rounded-lg">
         <div className="col-span-1">
-          <Images
-            src={survey.cover}
-            alt={survey.title}
-            width={500}
-            height={500}
-            className="object-cover rounded-xl"
-            priority
-          />
+          {survey.cover ? (
+            <Images
+              src={survey.cover}
+              alt={survey.title}
+              width={500}
+              height={500}
+              className="object-cover rounded-xl"
+              priority
+            />
+          ) : (
+            <div className="w-full h-full min-h-[300px] flex items-center justify-center rounded-xl bg-gray-100">
+              <Text size="sm" variant="secondary">
+                No cover image
+              </Text>
+            </div>
+          )}
         </div>
         <div className="flex flex-col items-start justify-around gap-4 py-12 px-3 col-span-2">
           <div className="space-y-3">

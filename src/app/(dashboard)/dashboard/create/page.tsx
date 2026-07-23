@@ -6,7 +6,7 @@ export default function Page() {
   const t = useTranslations();
 
   return (
-    <div className="flex flex-col gap-11 items-start ">
+    <div className="flex flex-col gap-11 items-start p-4 pt-6">
       <DashboardHeader
         title={t("createSurvey.pageTitle")}
         subtitle={t("createSurvey.pageDescription")}
