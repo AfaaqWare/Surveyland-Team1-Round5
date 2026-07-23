@@ -108,6 +108,9 @@
     .ds-bg-simple-blue {
     background-color: var(--color-simple-blue);
   }
+  .ds-bg-secondary {
+    background-color: var(--color-secondary);
+  }
   /* Pricing Cards */
   .ds-bg-card {
     background-color: var(--color-card-bg);

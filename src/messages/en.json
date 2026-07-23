@@ -511,7 +511,7 @@
     "new-password": {
       "notMatch": "Password Doesn't Match",
       "success": "Password Is Reset Successfully",
-      "error": "Password Is Failed To Reset", 
+      "error": "Password Is Failed To Reset",
       "title": "Create New Password",
       "subtitle": "Please enter your new password below. Make sure it's strong and secure",
       "text": "Password must be at least 8 characters, include an uppercase letter and a number",
@@ -711,6 +711,16 @@
       "addChoice": "Add Choice",
       "requiredQuestion": "Required Question",
       "saveQuestion": "Save Question"
+    },
+    "ResponsesTable": {
+      "respondent": "Respondent",
+      "email": "Email",
+      "surveyId": "Survey ID",
+      "answers": "Answers",
+      "submittedAt": "Submitted At",
+      "actions": "Actions",
+      "showing": "Showing {from} to {to} of {total} Responses",
+      "loading": "Loading..."
     }
   },
   "createSurvey": {
