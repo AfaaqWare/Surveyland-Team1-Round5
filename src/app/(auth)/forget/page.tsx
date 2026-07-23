@@ -1,10 +1,10 @@
 import React from "react";
-import AuthTemplate from "@/shared/components/template/AuthTemplate";
 import ForgotPasswordForm from "@/modules/auth/components/template/ForgetForm";
+import GuestTemplate from "@/shared/components/template/GuestTemplate";
 export default function Page() {
   return (
-    <AuthTemplate>
+    <GuestTemplate>
       <ForgotPasswordForm />
-    </AuthTemplate>
+    </GuestTemplate>
   );
 }

@@ -1,5 +1,4 @@
 "use client";
-
 import {
   Users,
   ClockCheck,
@@ -12,9 +11,13 @@ import {
   User,
   LogOut,
 } from "@/assets/icons/icons";
-import { useState } from "react";
+import { Menu, X, UserRound } from "lucide-react";
+import { useEffect, useState } from "react";
 import SidebarItem from "../molecules/SidebarItem";
 import { useTranslations } from "next-intl";
+import { useGetProfile } from "@/modules/profile/hooks/useGetProfile";
+import { useProfileContext } from "@/providers/ProfileProvider";
+import Images from "../atoms/Images";
 
 interface AdminSidebarProps {
   isOpen?: boolean;
@@ -23,7 +26,18 @@ interface AdminSidebarProps {
 
 export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const [collapsed, setCollapsed] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const t = useTranslations("dashboard.sidebar");
+  const { data } = useGetProfile();
+  const { avatarUrl } = useProfileContext();
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const displayImage =
+    avatarUrl ??
+    (data?.image && !data.image.includes("empty-user") ? data.image : null);
 
   const menu = [
     {
@@ -63,11 +77,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     },
   ];
 
-  return (
-    <aside
-      className={`ds-bg flex flex-col justify-between transition-all h-full ${
-        collapsed ? "w-20" : "w-64" 
-      }`}>
+  const content = (collapsedState: boolean, showCloseBtn: boolean) => (
+    <>
       {/* Header / Profile */}
       <div className="p-4 flex items-center justify-between border-b border-b-md">
         {!collapsed && (
@@ -75,16 +86,48 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             <p className="font-semibold">{t("username")}</p>
             <p className="text-xs text-gray-500">Admin</p>
           </div>
+        <div className="flex items-center gap-3 min-w-0">
+          {mounted && displayImage ? (
+            <Images
+              src={displayImage}
+              alt="avatar"
+              width={40}
+              height={40}
+              className="rounded-full object-cover shrink-0"
+            />
+          ) : (
+            <div className="w-10 h-10 rounded-full ds-bg-form flex items-center justify-center shrink-0">
+              <UserRound size={20} className="ds-text-secondary" />
+            </div>
+          )}
+
+          {!collapsedState && (
+            <div className="min-w-0">
+              <p className="font-semibold ds-text-primary truncate">
+                {data?.name ?? ""}
+              </p>
+              <p className="text-xs ds-text-alt capitalize truncate">
+                {data?.role ?? ""}
+              </p>
+            </div>
+          )}
+        </div>
+
+        {showCloseBtn ? (
+          <button onClick={onClose} className="ds-text-secondary shrink-0">
+            <X size={20} />
+          </button>
+        ) : (
+          <button
+            onClick={() => setCollapsed(!collapsed)}
+            className="ds-text-secondary shrink-0">
+            <Menu size={20} />
+          </button>
         )}
-        <button
-          onClick={() => setCollapsed(!collapsed)}
-          className="text-gray-500">
-          ☰
-        </button>
       </div>
 
       {/* Menu */}
-      <nav className="p-4 space-y-1 border-b border-b-md flex flex-col gap-3">
+      <nav className="p-4 space-y-1 border-b border-b-md flex flex-col gap-3 overflow-y-auto">
         {menu.map((item) => (
           <div key={item.label} className="flex flex-col gap-2">
             <p className="ds-text-sidebar font-semibold text-xs leading-none">
@@ -96,7 +139,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
                 label={child.label}
                 href={child.route}
                 icon={child.icon}
-                collapsed={collapsed}
+                collapsed={collapsedState}
               />
             ))}
           </div>
@@ -113,16 +156,44 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             label={t("profile")}
             href="/profile"
             icon={<User />}
-            collapsed={collapsed}
+            collapsed={collapsedState}
           />
           <SidebarItem
             label={t("logout")}
             href="/logout"
             icon={<LogOut />}
-            collapsed={collapsed}
+            collapsed={collapsedState}
           />
         </div>
       </div>
-    </aside>
+    </>
+  );
+
+  return (
+    <>
+      {/* Desktop */}
+      <aside
+        className={`hidden md:flex ds-bg flex-col justify-between transition-all h-[calc(100vh-80px)]
+        ${collapsed ? "w-20" : "w-64"}
+        `}>
+        {content(collapsed, false)}
+      </aside>
+
+      {/* Mobile overlay + drawer */}
+      <div
+        className={`fixed inset-0 z-40 bg-black/40 transition-opacity md:hidden ${
+          isOpen
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none"
+        }`}
+        onClick={onClose}
+      />
+      <aside
+        className={`fixed top-0 left-0 z-50 w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
+        ${isOpen ? "translate-x-0" : "-translate-x-full"}
+        `}>
+        {content(false, true)}
+      </aside>
+    </>
   );
 }

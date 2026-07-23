@@ -1,4 +1,3 @@
-// components/molecules/SidebarItem.tsx
 "use client";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
@@ -22,22 +21,36 @@ export default function SidebarItem({
 }: Props) {
   const pathname = usePathname();
   const active = pathname === href;
-  const classes =
-    "flex items-center gap-3 px-3 py-2 mb-3 rounded-lg transition  ";
+
   return (
     <Link
       href={href}
+      title={collapsed ? label : undefined}
       className={cn(
-        classes,
+        "group flex items-center gap-3 px-3 py-2 mb-1 rounded-lg transition-colors duration-150",
+        collapsed && "justify-center",
         active
           ? "ds-bg-primary-300 ds-text-alt"
           : "ds-text-primary hover:bg-(--color-primary)",
       )}
     >
       <span className="text-xl">{icon}</span>
-
+          ? "ds-bg-primary-300 ds-text-alt font-semibold"
+          : "ds-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 hover:ds-text-primary",
+      )}>
+      <span
+        className={cn(
+          "text-xl shrink-0 transition-colors duration-150",
+          active
+            ? "ds-text-alt"
+            : "ds-text-secondary group-hover:ds-text-primary",
+        )}>
+        {icon}
+      </span>
       {!collapsed && (
-        <span className={cn("text-sm font-medium", className)}>{label}</span>
+        <span className={cn("text-sm font-medium truncate", className)}>
+          {label}
+        </span>
       )}
     </Link>
   );

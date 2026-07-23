@@ -34,6 +34,7 @@ export default function EditProfileForm() {
 
  useEffect(() => {
    if (data) {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
      setForm((prev) => ({
        ...prev,
        name: data.name ?? "",
@@ -98,7 +99,7 @@ export default function EditProfileForm() {
 
   return (
     <div className="w-full">
-      <div className="ds-bg rounded-2xl shadow-sm p-8">
+      <div className="ds-bg rounded-2xl shadow-sm p-8 mt-5">
         {/* Header */}
         <div className="mb-8 text-start">
           <Title size="xl" variant="dark" className="font-semibold mb-2">

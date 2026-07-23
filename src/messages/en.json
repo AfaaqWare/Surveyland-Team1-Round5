@@ -466,22 +466,17 @@
       "error": "Error Happened, Try Again"
     },
     "otp": {
-      "title": "Verification Code",
-      "text": "Please enter the verification code sent to your email",
-      "back-button": "Back to Sign In",
-      "verify-title": "Verify Your Identity",
-      "code-sent": "We've sent a 6-digit code to your email, Please enter it below to verify your account",
-      "resend-timer": "Resend code in {time}",
-      "resend": "Resend Code",
-      "sending": "Sending...",
-      "verify-button": "Verify",
-      "verifying": "Verifying...",
-      "invalid-length": "Please enter a valid 6-digit code",
       "success": "Email verified successfully!",
       "error": "Invalid verification code. Please try again.",
-      "resend-success": "A new verification code has been sent to your email",
-      "resend-error": "Failed to resend code. Please try again.",
-      "send-again": "Didn't receive the code? "
+      "newOtpSucceeded": "New OTP Is Sent Successfully",
+      "newOtpFailed": "New OTP Is Failed To Send",
+      "verify-title": "Verify Your Identity",
+      "code-sent": "We've sent a 6-digit code to your email, Please enter it below to verify your account",
+      "codeExpireIn": "This code will expire in",
+      "codeExpired": "This code is expired",
+      "verify-button": "Verify",
+      "resending": "Resending...",
+      "sendAgain": "Send Again"
     },
     "otp-register": {
       "newOtpSucceeded": "New OTP Is Sent Successfully",
@@ -514,6 +509,9 @@
     },
     "otp-verify": {},
     "new-password": {
+      "notMatch": "Password Doesn't Match",
+      "success": "Password Is Reset Successfully",
+      "error": "Password Is Failed To Reset",
       "title": "Create New Password",
       "subtitle": "Please enter your new password below. Make sure it's strong and secure",
       "text": "Password must be at least 8 characters, include an uppercase letter and a number",
@@ -771,7 +769,16 @@
       "editor":  "Editor",
       "admin": "Admin",
       "cancel": "Cancel",
-      "save": "Save"
+      "save": "Save",
+    "ResponsesTable": {
+      "respondent": "Respondent",
+      "email": "Email",
+      "surveyId": "Survey ID",
+      "answers": "Answers",
+      "submittedAt": "Submitted At",
+      "actions": "Actions",
+      "showing": "Showing {from} to {to} of {total} Responses",
+      "loading": "Loading..."
     }
   },
   "createSurvey": {

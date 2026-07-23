@@ -5,7 +5,7 @@ import ImgCard from "@/shared/components/molecules/ImgCard";
 import TextHighlight from "@/shared/components/atoms/TextHighlight";
 import { useTranslations } from "next-intl";
 import TextLink from "@/shared/components/atoms/TextLink";
-import { imgCardDataReem } from "@/shared/utils/imgCardDataReem";
+import { imgCardDataReem } from "@/shared/utils/imgCardData2";
 
 export default function SectionImgCardReem() {
   const t = useTranslations("homePage.sixthSection.header");
