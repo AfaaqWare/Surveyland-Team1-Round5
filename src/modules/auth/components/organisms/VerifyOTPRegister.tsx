@@ -6,13 +6,14 @@ import Title from "@/shared/components/atoms/Title";
 import { useEffect, useRef, useState } from "react";
 import { useVerifyOTP } from "../../hooks/useVerifyOTP";
 import { useResendOTP } from "../../hooks/useResendOTP";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { useAlerts } from "@/shared/hooks/useAlert";
 import { useRouter } from "next/navigation";
 import { TokenService } from "@/services/tokenService";
 import { useTranslations } from "next-intl";
 
 export default function VerifyOTPRegister() {
   const t = useTranslations();
+  const { successAlert, errorAlert } = useAlerts();
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
   const [timeLeft, setTimeLeft] = useState(120);
   const [canResend, setCanResend] = useState(false);

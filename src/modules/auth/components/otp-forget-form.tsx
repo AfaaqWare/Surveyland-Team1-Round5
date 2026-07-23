@@ -6,11 +6,12 @@ import { useRouter } from "next/navigation";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import Button from "@/shared/components/atoms/Button";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { useAlerts } from "@/shared/hooks/useAlert";
 import { useForgotPassword } from "../hooks/useForgotPassword";
 
 export default function OTPForgetForm() {
   const t = useTranslations();
+  const { successAlert, errorAlert } = useAlerts();
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);

@@ -13,7 +13,7 @@ import {
 } from "../../../../../public/assets/icons/icons";
 import { FormEvent, useState } from "react";
 import { useSignup } from "../../hooks/useSignup";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { useAlerts } from "@/shared/hooks/useAlert";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { AxiosError } from "axios";
@@ -22,6 +22,7 @@ export default function SignupForm() {
   const { mutate, isPending } = useSignup();
   const t = useTranslations();
   const router = useRouter();
+  const { successAlert, errorAlert } = useAlerts();
 
   const [terms, setTerms] = useState(false);
   const [form, setForm] = useState({
@@ -60,9 +61,7 @@ export default function SignupForm() {
         interface ApiError {
           message: string;
         }
-        // 1. Try to read from Axios response structure
-        // 2. Fallback to direct error.message
-        // 3. Ultimate fallback to translation file if something breaks completely
+
         const backendMessage =
           (error as AxiosError<ApiError>).response?.data?.message ||
           error?.message;
@@ -157,7 +156,7 @@ export default function SignupForm() {
                 <MdOutlineEmail className="w-6 h-5 mt-3.25 ms-3 ds-text-disabled" />
               </span>
               <InputForm
-                type="email" // Changed to type email for basic native validation
+                type="email" 
                 placeholder={t("auth.sign-up.emailinput")}
                 name="email"
                 value={form.email}
@@ -207,11 +206,11 @@ export default function SignupForm() {
                   id="agree"
                   checked={terms}
                   onChange={(e) => setTerms(e.target.checked)}
-                  className="w-4 h-4 ds-text-disabled cursor-pointer"
+                  className="w-4 h-4 ds-text-disabled cursor-pointer text-center"
                 />
                 <label
                   htmlFor="agree"
-                  className="ds-text-secondary ds-text-sm cursor-pointer select-none"
+                  className="ds-text-secondary ds-text-sm cursor-pointer select-none text-center"
                 >
                   {t("auth.sign-up.agreewith")}
                 </label>
@@ -220,7 +219,7 @@ export default function SignupForm() {
               <Text
                 size="sm"
                 variant="alt"
-                className="p-0 normal-case font-regular ml-1"
+                className="p-0 normal-case font-regular ml-1" center
               >
                 {t("auth.sign-up.terms")}
               </Text>

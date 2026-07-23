@@ -7,13 +7,14 @@ import Button from "@/shared/components/atoms/Button";
 import { FileText, PiTelegramLogo } from "@/assets/icons/icons";
 import { FormEvent, useState } from "react";
 import { useUpdateSurvey } from "../../hooks/useUpdateSurvey";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
 import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
+import { useAlerts } from "@/shared/hooks/useAlert";
 interface Prop {
   surveyId: string;
 }
 export default function EditForm({ surveyId }: Prop) {
+    const { successAlert, errorAlert } = useAlerts();
   const t = useTranslations();
   const { mutate, isPending } = useUpdateSurvey();
   const { data, isPending: isPendingImage } = useGetSurveyById({ surveyId });

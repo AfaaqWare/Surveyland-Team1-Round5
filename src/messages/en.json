@@ -456,7 +456,7 @@
       "passwordinput": "Password",
       "confirmpasswordinput": "Confirm Password",
       "agreewith": "Agree with",
-      "terms": "Terms &Condition",
+      "terms": "Terms & Conditions",
       "signinbutton": "SIGN IN",
       "signupbutton": "SIGN UP",
       "loading": "Loading...",
@@ -805,5 +805,16 @@
     "afterUpdate": "After updating, the response data will be permanently saved.",
     "cancel": "Cancel",
     "updating": "Updating"
+  },
+  "alerts": {
+    "successTitle": "Success!",
+    "successText": "The operation completed successfully",
+    "errorTitle": "Error!",
+    "errorText": "Something went wrong",
+    "warningTitle": "Warning!",
+    "warningText": "Are you sure?",
+    "confirmBtn": "OK",
+    "yesBtn": "Yes",
+    "cancelBtn": "Cancel"
   }
 }
