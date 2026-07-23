@@ -1,13 +1,14 @@
 import ApiClient from "@/services/ApiClient";
 
-interface SurveyProp {
+interface SurveyParams {
   surveyId: string;
 }
-interface LinkResponse {
+
+interface Response {
   link: string;
 }
 export function CreatePublishLink({
   surveyId,
-}: SurveyProp): Promise<LinkResponse> {
-  return ApiClient.patch<LinkResponse>(`/survey/${surveyId}/link`);
+}: SurveyParams): Promise<Response> {
+  return ApiClient.patch<Response>(`survey/${surveyId}/link`);
 }
