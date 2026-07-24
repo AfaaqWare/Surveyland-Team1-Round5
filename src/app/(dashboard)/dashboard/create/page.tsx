@@ -1,5 +1,5 @@
-import DashboardHeader from "@/modules/dashboard/components/molecules/dashboard-header";
-import CreateForm from "@/modules/dashboard/components/organisms/create-form";
+import DashboardHeader from "@/modules/dashboard/components/molecules/DashboardHeader";
+import CreateForm from "@/modules/dashboard/components/organisms/CreateForm";
 import { useTranslations } from "next-intl";
 
 export default function Page() {

@@ -67,10 +67,10 @@ export default function SurveysPageTemplate() {
   const totalPages = Math.ceil(filteredSurveys.length / ITEMS_PER_PAGE);
 
   return (
-    <div className="flex flex-col gap-6 p-6">
+    <div className="flex flex-col gap-6 pt-6">
       {/* header */}
       <SurveysHeader />
-      {/* toolbar — what props does it need? */}
+      
       <SurveysBar
         activeFilter={activeFilter}
         onFilterChange={setActiveFilter}
@@ -105,11 +105,7 @@ export default function SurveysPageTemplate() {
                     navigator.clipboard.writeText(survey.link);
                   }
                 }}
-                onShare={() => {
-                  if (survey.link) {
-                    navigator.clipboard.writeText(survey.link);
-                  }
-                }}
+                
               />
             ))}
       </div>

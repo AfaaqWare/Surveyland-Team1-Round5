@@ -585,6 +585,7 @@
   "createSurvey": {
     "pageTitle": "إنشاء استبيان",
     "pageDescription": "أنشئ استبيانًا جديدًا وابدأ في جمع الردود",
+    "btn": "إنشاء استبيان",
     "form": {
       "input1": {
         "label": "العنوان *",

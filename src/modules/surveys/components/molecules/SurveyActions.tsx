@@ -4,14 +4,12 @@ import { Eye, Pencil, Share2, PanelLeftOpen } from "lucide-react";
 interface Props {
   onPreview: () => void;
   onEdit: () => void;
-  onShare: () => void;
   onDetails: () => void;
 }
 
 export default function SurveyActions({
   onPreview,
   onEdit,
-  onShare,
   onDetails,
 }: Props) {
   return (
@@ -42,15 +40,6 @@ export default function SurveyActions({
         className="flex-1 flex items-center justify-center gap-1 ds-border-sm"
       >
         <PanelLeftOpen size={14} /> Details
-      </Button>
-      <Button
-        variant="primary"
-        size="sm"
-        center={false}
-        onClick={onShare}
-        className="flex-1 flex items-center justify-center gap-1"
-      >
-        <Share2 size={14} /> Share
       </Button>
     </div>
   );
