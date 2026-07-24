@@ -8,9 +8,11 @@ import QuestionCard from "./QuestionCard";
 import Button from "@/shared/components/atoms/Button";
 import { Clock9, Calendar, ClipboardList } from "@/assets/icons/icons";
 import Icon from "@/shared/components/atoms/Icon";
+
 interface Props {
   surveyId: string;
 }
+
 export default function SurveyPreview({ surveyId }: Props) {
   const { survey, isLoading, isError } = useSurveyDetails(surveyId);
   if (isError) {
@@ -20,79 +22,82 @@ export default function SurveyPreview({ surveyId }: Props) {
     return <div>Error Loading Survey</div>;
   }
   const questions = survey?.questions ?? [];
-
   const totalQuestions = questions.length;
-
   const mcqQuestions = questions.filter((q) => q.type === "mcq").length;
-
   const textAreaQuestions = questions.filter(
     (q) => q.type === "textarea",
   ).length;
-
   const lastUpdated = survey?.updatedAt ?? "";
+
   return (
-    <>
+    <div className="p-2 sm:p-4">
       <HeaderDashboard
-        title="Preview Survey"
-        text="This is how your survey will look for respondents."
+        title="dashboard.surveyPreview.title"
+        text="dashboard.surveyPreview.text"
         isBtn={true}
         selectedSurveyId={survey?.id}
       />
 
-      <div className="flex gap-6  ">
+      <div className="flex flex-col lg:flex-row gap-6">
         {/* Questions */}
-        <div className="flex-1 space-y-0 ds-bg p-5 rounded-lg relative z-10  ">
+        <div className="flex-1 min-w-0 space-y-0 ds-bg p-4 sm:p-5 rounded-lg relative z-10">
           <div className="absolute top-0 left-0 h-3 w-full -translate-y-1/2 rounded-full bg-cyan-500" />
-          <div className="relative z-10 flex h-17 w-17 left-[45%] top-[-3%] items-center justify-center rounded-full bg-cyan-100">
-            <div className="">
-              <Icon IconComponent={ClipboardList} size={35} color="alt" />
+          <div className="relative z-10 flex h-14 w-14 sm:h-17 sm:w-17 mx-auto -top-[8%] items-center justify-center rounded-full bg-cyan-100">
+            <div>
+              <Icon IconComponent={ClipboardList} size={30} color="alt" />
             </div>
           </div>
           <div>
-            <Title center={true} className="mb-4">
+            <Title
+              center={true}
+              className="mb-4 font-semibold text-lg sm:text-xl">
               {survey?.title}
             </Title>
             <Text center={true} className="mb-3">
               {survey?.description}
             </Text>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap justify-center gap-3 sm:gap-4 mb-4">
               <Button size="sm" variant="outline2">
                 <Icon
                   IconComponent={Calendar}
-                  className="mx-2 "
+                  className="mx-2"
                   color="disabled"
-                />{" "}
+                />
                 deadline: {survey?.deadline}
               </Button>
               <Button size="sm" variant="outline2">
                 <Icon
                   IconComponent={Clock9}
-                  className="mx-2 "
+                  className="mx-2"
                   color="disabled"
-                />{" "}
+                />
                 Time : {survey?.createdAt}
               </Button>
             </div>
           </div>
-          {questions.map((question, index) => (
-            <QuestionCard
-              key={question.qid}
-              index={index + 1}
-              question={question.questionText}
-              type={question.type}
-              options={question.choices}
-            />
-          ))}
+          <div className="flex flex-col gap-4">
+            {questions.map((question, index) => (
+              <QuestionCard
+                key={question.qid}
+                index={index + 1}
+                question={question.questionText}
+                type={question.type}
+                options={question.choices}
+              />
+            ))}
+          </div>
         </div>
 
-        <SurveyOverview
-          totalQuestions={totalQuestions ?? 0}
-          mcqQuestions={mcqQuestions ?? 0}
-          textAreaQuestions={textAreaQuestions ?? 0}
-          LastUpdated={lastUpdated}
-          requiredQuestions={3}
-        />
+        <div className="w-full lg:w-auto">
+          <SurveyOverview
+            totalQuestions={totalQuestions ?? 0}
+            mcqQuestions={mcqQuestions ?? 0}
+            textAreaQuestions={textAreaQuestions ?? 0}
+            LastUpdated={lastUpdated}
+            requiredQuestions={3}
+          />
+        </div>
       </div>
-    </>
+    </div>
   );
 }

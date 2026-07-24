@@ -456,7 +456,7 @@
       "passwordinput": "Password",
       "confirmpasswordinput": "Confirm Password",
       "agreewith": "Agree with",
-      "terms": "Terms &Condition",
+      "terms": "Terms & Conditions",
       "signinbutton": "SIGN IN",
       "signupbutton": "SIGN UP",
       "loading": "Loading...",
@@ -679,7 +679,7 @@
       "subdeadline": "Choose the last date of receiving responses",
       "status": "Status",
       "substatus": "Set the Currnet status of your survey",
-      "image": "Image",
+      "image": "Deadline",
       "subimage": "This image will be displayed on your survey page",
       "cancel": "Cancel",
       "save": "Save Changes",
@@ -747,6 +747,9 @@
       "requiredQuestion": "Required Question",
       "saveQuestion": "Save Question"
     },
+    "surveyPreview": {
+      "title": "Preview Survey",
+      "text": "This is how your survey will look for respondents.",
     "responses": {
       "title": "Responses",
       "view": "View and manage all survey submissions"
@@ -869,5 +872,16 @@
     "afterUpdate": "After updating, the response data will be permanently saved.",
     "cancel": "Cancel",
     "updating": "Updating"
+  },
+  "alerts": {
+    "successTitle": "Success!",
+    "successText": "The operation completed successfully",
+    "errorTitle": "Error!",
+    "errorText": "Something went wrong",
+    "warningTitle": "Warning!",
+    "warningText": "Are you sure?",
+    "confirmBtn": "OK",
+    "yesBtn": "Yes",
+    "cancelBtn": "Cancel"
   }
 }

@@ -5,7 +5,7 @@ import Text from "@/shared/components/atoms/Text";
 import { useTranslations } from "next-intl";
 import InputForm from "@/shared/components/atoms/Input";
 import { useEffect, useState } from "react";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { useAlerts } from "@/shared/hooks/useAlert";
 import { useRouter } from "next/navigation";
 import { TbLockPassword } from "@/assets/icons/icons";
 import Title from "@/shared/components/atoms/Title";
@@ -13,6 +13,7 @@ import Title from "@/shared/components/atoms/Title";
 export default function NewPasswordForm() {
   const router = useRouter();
   const [email, setEmail] = useState("");
+  const { successAlert, errorAlert } = useAlerts();
   const [otp, setOtp] = useState("");
   const t = useTranslations();
   const { mutate, isPending } = useNewPassword();

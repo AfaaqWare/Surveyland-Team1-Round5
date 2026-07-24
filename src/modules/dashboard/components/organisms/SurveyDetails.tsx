@@ -4,7 +4,7 @@ import { useSurveyDetails } from "../../hooks/useSurveyDetils";
 import Images from "@/shared/components/atoms/Images";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import Button from "@/shared/components/atoms/Button";
 import { usePublishSurvey } from "../../hooks/usePublishSurvey";
 import {
@@ -12,25 +12,32 @@ import {
   User,
   ClipboardList,
   Clock9,
-  Link,
+  Link as LinkIcon,
   Eye,
   Pencil,
   Trash,
 } from "@/assets/icons/icons";
 import Icon from "@/shared/components/atoms/Icon";
 import HeaderDashboard from "../molecules/HeaderDashboard";
+import ActionButton from "../molecules/ActionButton";
+import Loading from "@/app/loading";
+import { useDeleteSurveys } from "@/modules/surveys/hooks/useDeleteSurveys";
+import { useAlerts } from "@/shared/hooks/useAlert";
+
 interface Props {
   surveyId: string;
 }
+
 export default function SurveyDetails({ surveyId }: Props) {
   const { survey, isLoading, isError } = useSurveyDetails(surveyId);
   const { mutate, data, isPending } = usePublishSurvey();
+  const { mutate: deleteSurvey, isPending: isDeleting } = useDeleteSurveys();
+  const router = useRouter();
+  const { successAlert, errorAlert, confirmAlert } = useAlerts();
   const pathname = usePathname();
 
-  console.log("PATHNAME =", pathname);
-  console.log("SURVEY ID =", surveyId);
   if (isLoading) {
-    return <div>Loading...</div>;
+    return <Loading />;
   }
   if (!survey) return null;
   if (isError) {
@@ -38,36 +45,68 @@ export default function SurveyDetails({ surveyId }: Props) {
   }
   const publicLink = data?.link || survey.link;
 
+  const mcqCount = survey.questions.filter((q) => q.type === "mcq").length;
+  const textAreaCount = survey.questions.filter(
+    (q) => q.type === "textarea",
+  ).length;
+  const recentQuestions = survey.questions.slice(0, 3);
+
+  const handleDelete = async () => {
+    console.log("surveyId prop:", surveyId);
+    console.log("survey.id from API:", survey.id);
+
+    const confirmed = await confirmAlert();
+    if (!confirmed) return;
+
+    deleteSurvey(surveyId, {
+      onSuccess: () => {
+        successAlert();
+        router.push("/dashboard/surveys");
+      },
+      onError: () => {
+        errorAlert();
+      },
+    });
+  };
+
   return (
     <div className="ds-container">
       <HeaderDashboard
-        title="My Surveys"
-        text="Manage, Edit and track all your Survey"
+        title="surveys.header.title"
+        text="surveys.header.subtitle"
         isBtn={true}
         selectedSurveyId={survey.id}
       />
-      <div className="grid grid-cols-3 w-full   gap-10 p-5 ds-bg rounded-lg">
+
+      <div className="grid grid-cols-3 w-full gap-10 p-5 ds-bg rounded-lg">
         <div className="col-span-1">
-          <Images
-            src={survey.cover}
-            alt={survey.title}
-            width={500}
-            height={500}
-            className=" object-cover rounded-xl"
-            priority
-          />
+          {survey.cover ? (
+            <Images
+              src={survey.cover}
+              alt={survey.title}
+              width={500}
+              height={500}
+              className="object-cover rounded-xl"
+              priority
+            />
+          ) : (
+            <div className="w-full h-full min-h-[300px] flex items-center justify-center rounded-xl bg-gray-100">
+              <Text size="sm" variant="secondary">
+                No cover image
+              </Text>
+            </div>
+          )}
         </div>
-        <div className="flex flex-col items-start justify-around gap-4  py-12 px-3 col-span-2 ">
+        <div className="flex flex-col items-start justify-around gap-4 py-12 px-3 col-span-2">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
-              <div className={`px-5 py-1 rounded-full bg-gray-100`}>
+              <div className="px-5 py-1 rounded-md bg-gray-100">
                 <Text className="capitalize ds-text-sm">{survey.status}</Text>
               </div>
               <Button
                 loading={isPending}
                 onClick={() => mutate(surveyId)}
-                size="sm"
-              >
+                size="sm">
                 Publish Survey
               </Button>
             </div>
@@ -95,74 +134,120 @@ export default function SurveyDetails({ surveyId }: Props) {
           </div>
         </div>
       </div>
-      <div className="mt-5 rounded-lg p-5 flex gap-4">
+
+      <div className="mt-5 rounded-lg grid grid-cols-1 lg:grid-cols-3 gap-4">
+        {/* Overview */}
         <div className="ds-bg p-5 rounded-lg">
-          <Title size="sm" className="mb-5 font-bold ">
+          <Title size="sm" className="mb-5 font-bold">
             Overview
           </Title>
-          <div className="flex gap-3 w-full mb-3 ">
-            <Icon IconComponent={Clock9} size={20} />
-            <Text size="sm">Survey ID </Text>
+          <div className="flex gap-3 w-full mb-3">
+            <Icon IconComponent={Clock9} size={20} color="secondary" />
+            <Text size="sm">Survey ID</Text>
             <Text size="sm">{survey.id}</Text>
           </div>
-          <div className="flex gap-3 w-full mb-3 ">
-            <Icon IconComponent={Clock9} size={20} />
-            <Text size="sm">Status </Text>
+          <div className="flex gap-3 w-full mb-3">
+            <Icon IconComponent={Clock9} size={20} color="secondary" />
+            <Text size="sm">Status</Text>
             <Text size="sm">{survey.status}</Text>
           </div>
-          <div className="flex gap-3 w-full mb-3 ">
-            <Icon IconComponent={Clock9} size={20} />
-            <Text size="sm">Created At </Text>
+          <div className="flex gap-3 w-full mb-3">
+            <Icon IconComponent={Clock9} size={20} color="secondary" />
+            <Text size="sm">Created At</Text>
             <Text size="sm">{survey.createdAt}</Text>
           </div>
-          <div className="flex gap-3 w-full mb-3 ">
-            <Icon IconComponent={Clock9} size={20} />
-            <Text size="sm">Updated At </Text>
+          <div className="flex gap-3 w-full mb-3">
+            <Icon IconComponent={Clock9} size={20} color="secondary" />
+            <Text size="sm">Updated At</Text>
             <Text size="sm">{survey.updatedAt}</Text>
           </div>
-          <div className="flex gap-3 w-full mb-3 ">
-            <Icon IconComponent={Link} size={20} />
-            <Text>Link : </Text>
+          <div className="flex gap-3 w-full mb-3">
+            <Icon IconComponent={LinkIcon} size={20} color="secondary" />
+            <Text size="sm">Link :</Text>
             <Text size="sm">{publicLink || "No Published yet"}</Text>
           </div>
         </div>
-        <div className="ds-bg p-3 rounded-lg w-70">
-          <div className="flex gap-4  items-center">
-            <Title size="sm" className=" font-bold ">
+
+        {/* Questions */}
+        <div className="ds-bg p-5 rounded-lg">
+          <div className="flex items-center justify-between mb-4">
+            <Title size="sm" className="font-bold">
               Question ({survey.questions.length})
             </Title>
           </div>
-          <Button
-            size="sm"
-            className="h-10 gap-2 w-full mt-3"
-            variant="outline1"
-          >
-            <Icon IconComponent={ClipboardList} size={20} />
-            View All Questions
-          </Button>
-          <Button
-            size="sm"
-            className="h-10 gap-2 w-full mt-3"
-            variant="outline1"
-          >
-            <Icon IconComponent={Pencil} size={20} />
-            Edit
-          </Button>
-          <Button
-            size="sm"
-            className="h-10 gap-2 w-full mt-3"
-            variant="outline1"
-          >
-            <Icon IconComponent={Eye} size={20} />
-            preview
-          </Button>
-          <Button size="sm" className="h-10 gap-2 w-full mt-3" variant="red">
-            <Icon IconComponent={Trash} size={20} color="red" />
-            Delete
-          </Button>
+
+          <div className="flex gap-3 mb-4">
+            <div className="flex-1 flex items-center gap-2 ds-border-gray rounded-md px-3 py-2">
+              <Icon IconComponent={ClipboardList} size={18} color="secondary" />
+              <Text size="sm">Multiple Choice</Text>
+              <Text size="sm" className="ml-auto font-semibold">
+                {mcqCount}
+              </Text>
+            </div>
+            <div className="flex-1 flex items-center gap-2 ds-border-gray rounded-md px-3 py-2">
+              <Icon IconComponent={ClipboardList} size={18} color="secondary" />
+              <Text size="sm">Text Area</Text>
+              <Text size="sm" className="ml-auto font-semibold">
+                {textAreaCount}
+              </Text>
+            </div>
+          </div>
+
+          <Text size="sm" className="font-semibold mb-2">
+            Recent Questions
+          </Text>
+          <div className="flex flex-col gap-2 mb-3">
+            {recentQuestions.map((q, i) => (
+              <div
+                key={q.qid}
+                className="flex items-center justify-between gap-2 px-3 py-2 rounded-md bg-gray-50">
+                <div className="flex items-center gap-2 min-w-0">
+                  <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-cyan-500 text-white text-xs">
+                    {i + 1}
+                  </div>
+                  <Text size="sm" className="truncate">
+                    {q.questionText}
+                  </Text>
+                </div>
+                <Text size="sm" className="shrink-0 ds-text-alt">
+                  {q.type === "mcq" ? "Multiple Choice" : "Text Area"}
+                </Text>
+              </div>
+            ))}
+          </div>
+
+          <ActionButton
+            icon={ClipboardList}
+            label="Add a Question"
+            href={`/dashboard/surveys/${surveyId}/addQuestion`}
+          />
+        </div>
+
+        {/* Quick Actions */}
+        <div className="ds-bg p-5 rounded-lg">
+          <Title size="sm" className="mb-4 font-bold">
+            Quick Actions
+          </Title>
+          <ActionButton
+            icon={Pencil}
+            label="Edit"
+            href={`/dashboard/surveys/${surveyId}/editsurvey`}
+          />
+          <ActionButton
+            icon={Eye}
+            label="Preview"
+            href={`/dashboard/surveys/${surveyId}/preview`}
+          />
+          <ActionButton
+            icon={Trash}
+            label="Delete"
+            variant="red"
+            iconColor="red"
+            onClick={handleDelete}
+            loading={isDeleting}
+          />
         </div>
       </div>
-      {/* Header */}
     </div>
   );
 }

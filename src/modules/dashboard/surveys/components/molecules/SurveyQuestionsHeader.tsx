@@ -28,7 +28,7 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
   return (
     <div className="flex flex-col gap-3 md:gap-0 md:flex-row md:justify-between">
       <div className="flex flex-col gap-2.5">
-        <Text size="lg" variant="dark" className="font-medium">
+        <Text size="lg" variant="dark" className="font-semibold">
           {t("dashboard.addQuestion.mySurveys")}
         </Text>
         <Text size="sm" variant="secondary" className="font-medium normal-case">
@@ -38,34 +38,34 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
       <div className="flex flex-row gap-3.5 items-center">
         <Button
           variant="secondary"
-          className="w-24 h-6 ds-text-secondary text-xs"
+          className="w-31 h-8 ds-text-secondary text-sm"
         >
           <span className="flex flex-row justify-center items-center gap-1.5">
-            <Eye className="ds-text-secondary w-3 h-3 shrink-0" />{" "}
+            <Eye className="ds-text-secondary w-4 h-4 shrink-0" />{" "}
             {t("dashboard.addQuestion.preview")}
           </span>
         </Button>
         <Button
           onClick={handlePublish}
           variant="secondary"
-          className="w-24 h-6 ds-text-secondary text-xs"
+          className="w-31 h-8 ds-text-secondary text-sm"
         >
           {isPending ? (
             t("dashboard.addQuestion.loading")
           ) : (
             <span className="flex flex-row justify-center items-center gap-1.5">
-              <TiPencil className="ds-text-secondary w-3 h-3 shrink-0" />{" "}
+              <TiPencil className="ds-text-secondary w-4 h-4 shrink-0" />
               {t("dashboard.addQuestion.publish")}
             </span>
           )}
         </Button>
         <Button
           variant="primary"
-          size="xs"
-          className="w-28 h-6 whitespace-nowrap"
+          size="sm"
+          className="w-31 h-8 whitespace-nowrap"
         >
           <span className="flex flex-row items-center gap-1.5">
-            <PiTelegramLogo className="w-3 h-3 shrink-0" />{" "}
+            <PiTelegramLogo className="w-5 h-5 shrink-0" />{" "}
             {t("dashboard.addQuestion.openBuilder")}
           </span>
         </Button>

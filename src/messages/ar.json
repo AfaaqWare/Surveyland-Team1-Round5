@@ -440,7 +440,7 @@
       "passwordinput": "كلمة المرور",
       "confirmpasswordinput": "تأكيد كلمة المرور",
       "agreewith": "الموافقة على",
-      "terms": "الشروط والأحكام",
+      "terms": "الشروط و الأحكام",
       "signinbutton": "تسجيل الدخول",
       "signupbutton": "إنشاء حساب",
       "loading": "جاري التحميل...",
@@ -582,6 +582,9 @@
       "DeletingSucceeded": "تم حذف السؤال بنجاح",
       "DeletingFailed": "فشل حذف السؤال"
     },
+    "surveyPreview": {
+      "title": "معاينة الاستبيان",
+      "text": "هكذا سيظهر استبيانك للمستجيبين.",
     "responses": {
       "title": "الردود",
       "view": "عرض وإدارة جميع الردود على الاستبيانات"
@@ -763,5 +766,16 @@
     "afterUpdate": "بعد التحديث، سيتم حفظ بيانات الرد بشكل دائم.",
     "cancel": "إلغاء",
     "updating": "جارٍ التحديث..."
+  },
+  "alerts": {
+    "successTitle": "تم بنجاح!",
+    "successText": "تمت العملية بنجاح",
+    "errorTitle": "خطأ!",
+    "errorText": "حدث خطأ ما",
+    "warningTitle": "تنبيه!",
+    "warningText": "هل أنت متأكد؟",
+    "confirmBtn": "اوك",
+    "yesBtn": "نعم",
+    "cancelBtn": "إلغاء"
   }
 }

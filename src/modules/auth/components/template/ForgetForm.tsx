@@ -8,12 +8,13 @@ import Text from "@/shared/components/atoms/Text";
 import Button from "@/shared/components/atoms/Button";
 import Input from "@/shared/components/atoms/Input";
 import { useForgotPassword } from "../../hooks/useForgotPassword";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { AxiosError } from "axios";
+import { useAlerts } from "@/shared/hooks/useAlert";
 import { MdOutlineEmail, ArrowLeft } from "@/assets/icons/icons";
 
 export default function ForgotPasswordForm() {
   const t = useTranslations();
+  const { successAlert, errorAlert } = useAlerts();
   const router = useRouter();
   const [email, setEmail] = useState("");
 
@@ -77,8 +78,7 @@ export default function ForgotPasswordForm() {
             size="xxl"
             variant="primary"
             center={true}
-            className="p-0 normal-case font-bold mt-4 md:mt-0"
-          >
+            className="p-0 normal-case font-bold mt-4 md:mt-0">
             {t("auth.forget.title")}
           </Title>
 
@@ -88,8 +88,7 @@ export default function ForgotPasswordForm() {
                 size="md"
                 variant="secondary"
                 center={true}
-                className="p-0 normal-case font-bold"
-              >
+                className="p-0 normal-case font-bold">
                 {t("auth.forget.description")}
               </Text>
 
@@ -119,8 +118,7 @@ export default function ForgotPasswordForm() {
                 size="md"
                 isRounded={true}
                 className="w-100 h-10 ds-text-white cursor-pointer rounded-md"
-                disabled={isPending || !email}
-              >
+                disabled={isPending || !email}>
                 {isPending
                   ? t("auth.forget.sending")
                   : t("auth.forget.send-button")}
@@ -132,8 +130,7 @@ export default function ForgotPasswordForm() {
                 size="md"
                 isRounded={true}
                 className="w-fit ds-text-primary border-none h-10 cursor-pointer p-0"
-                disabled={isPending}
-              >
+                disabled={isPending}>
                 <ArrowLeft />
                 {t("auth.forget.back-to-login")}
               </Button>
