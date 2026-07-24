@@ -39,6 +39,9 @@ import {
   Check,
   ChevronLeft,
   ArrowLeft,
+  BadgeCheck,
+  Trash2,
+  CircleX,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail, MdPersonOutline } from "react-icons/md";
@@ -114,4 +117,7 @@ export {
   ChevronLeft,
   HiOutlineInformationCircle,
   ArrowLeft,
+  BadgeCheck,
+  Trash2,
+  CircleX,
 };

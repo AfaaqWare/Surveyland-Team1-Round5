@@ -86,7 +86,7 @@ export default function AdminSurveyStatusChart({
       <Title size="sm" variant="dark" className="font-semibold capitalize">
         {t("overviewTitle")}
       </Title>
-      <div className="flex items-center gap-6 justify-center pt-5">
+      <div className="max-w-full flex flex-col lg:flex-row items-center gap-6 justify-center pt-5">
         <div className="relative shrink-0 w-44 h-44">
           <DonutChart segments={chartData} />
           <div className="absolute inset-0 flex flex-col items-center justify-center">

@@ -1,4 +1,5 @@
 import Text from "@/shared/components/atoms/Text";
+import { useTranslations } from "next-intl";
 import Link from "next/link";
 
 interface ActionCardProps {
@@ -7,6 +8,7 @@ interface ActionCardProps {
   bgClass: string;
   iconClass: string;
   href: string;
+  description: string;
 }
 export default function ActionCard({
   label,
@@ -14,19 +16,33 @@ export default function ActionCard({
   bgClass,
   iconClass,
   href,
+  description,
 }: ActionCardProps) {
+  const t = useTranslations();
   return (
     <Link
       href={href}
-      className={`flex items-center gap-4 px-5 py-5 rounded-2xl transition-shadow ${bgClass}`}>
+      className={`flex items-center gap-4 px-5 py-5 rounded-2xl transition-shadow ${bgClass}`}
+    >
       <Icon size={28} className={`shrink-0 ${iconClass}`} />
-      <Text
-        size="sm"
-        variant="dark"
-        center={false}
-        className="font-semibold whitespace-nowrap">
-        {label}
-      </Text>
+      <div className="flex flex-col justify-center items-center">
+        <Text
+          size="sm"
+          variant="dark"
+          center={false}
+          className="font-semibold whitespace-nowrap"
+        >
+          {t(label)}
+        </Text>
+        <Text
+          size="xs"
+          variant="secondary"
+          center={true}
+          className="font-normal"
+        >
+          {t(description)}
+        </Text>
+      </div>
     </Link>
   );
 }

@@ -20,8 +20,8 @@ import { useProfileContext } from "@/providers/ProfileProvider";
 import Images from "../atoms/Images";
 
 interface AdminSidebarProps {
-  isOpen: boolean;
-  onClose: () => void;
+  isOpen?: boolean;
+  onClose?: () => void;
 }
 
 export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
@@ -44,7 +44,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       label: t("userMagagement"),
       children: [
         { icon: <Users />, label: t("dashboard"), route: "/admin/dashboard" },
-        { icon: <ClockCheck />, label: t("rolesPermission"), route: "/roles" },
+        { icon: <ClockCheck />, label: t("rolesPermission"), route: "/admin/dashboard/manageUsers" },
       ],
     },
     {
@@ -53,7 +53,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         {
           icon: <ClipboardList />,
           label: t("allSurveys"),
-          route: "/all-surveys",
+          route: "/surveys",
         },
         {
           icon: <SquarePen />,
@@ -71,7 +71,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     {
       label: t("ResponoseManagement"),
       children: [
-        { icon: <ChartPie />, label: t("responses"), route: "/responses" },
+        { icon: <ChartPie />, label: t("responses"), route: "/dashboard/responses" },
         { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
       ],
     },
@@ -81,6 +81,11 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     <>
       {/* Header / Profile */}
       <div className="p-4 flex items-center justify-between border-b border-b-md">
+        {!collapsed && (
+          <div>
+            <p className="font-semibold">{t("username")}</p>
+            <p className="text-xs text-gray-500">Admin</p>
+          </div>
         <div className="flex items-center gap-3 min-w-0">
           {mounted && displayImage ? (
             <Images
@@ -145,7 +150,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       <div className="p-4 space-y-1">
         <div className="flex flex-col gap-2">
           <p className="ds-text-sidebar font-semibold text-xs leading-none">
-            Others
+            {t("others")}
           </p>
           <SidebarItem
             label={t("profile")}

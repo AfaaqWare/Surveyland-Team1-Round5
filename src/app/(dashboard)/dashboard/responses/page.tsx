@@ -3,13 +3,14 @@ import HeaderDashboard from "@/modules/dashboard/components/molecules/HeaderDash
 import AdminStatsRow from "@/modules/admin/components/organisms/AdminStatsRow";
 import { useAdminDashboardStats } from "@/modules/admin/hooks/useAdminDashboardStats";
 
-export default function page() {
+export default function Page() {
   const { adminDashboardStats, isLoading, isError } = useAdminDashboardStats();
   return (
     <div>
       <HeaderDashboard
-        text="View and mange all survey submissions"
-        title="Responses"
+        text="dashboard.responses.view"
+        title="dashboard.responses.title"
+        isBtn={false}
       />
       <AdminStatsRow
         adminDashboardStats={adminDashboardStats}
