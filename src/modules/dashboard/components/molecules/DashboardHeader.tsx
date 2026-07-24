@@ -18,7 +18,7 @@ export default function DashboardHeader({
   return (
     <div className="flex justify-between items-center w-full!">
       <div className="flex flex-col gap-2">
-        <Title size="md">{title}</Title>
+        <Title size="lg">{title}</Title>
         <Text size="md">{subtitle}</Text>
       </div>
       {hasBtn ? (
