@@ -15,7 +15,7 @@ export default function InputBlock({
   label: string;
   description: string;
   placeholder: string;
-  type: "text" | "textaria" | "date";
+  type: "text" | "textarea" | "date";
   name: string;
   value?: string;
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
@@ -30,10 +30,10 @@ export default function InputBlock({
       width="w-full"
     />
   );
-  if (type == "textaria") {
+  if (type == "textarea") {
     input = (
       <Input
-        type="textaria"
+        type="textarea"
         placeholder={placeholder}
         name={name}
         value={value}
@@ -54,9 +54,11 @@ export default function InputBlock({
     );
   }
   return (
-    <div className="flex flex-col gap-1">
+    <div className="flex flex-col gap-2">
       <Title size="sm">{label}</Title>
-      <Text>{description}</Text>
+      <Text size="xs" className="pb-1">
+        {description}
+      </Text>
       {input}
     </div>
   );

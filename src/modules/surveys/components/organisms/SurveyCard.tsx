@@ -10,7 +10,6 @@ interface Props {
   onPublish: () => void;
   onCopyLink: () => void;
   onDelete: () => void;
-  onShare: () => void;
   onDetails: () => void;
 }
 
@@ -21,7 +20,6 @@ export default function SurveyCard({
   onPublish,
   onCopyLink,
   onDelete,
-  onShare,
   onDetails,
 }: Props) {
   return (
@@ -39,7 +37,6 @@ export default function SurveyCard({
         onPreview={onPreview}
         onEdit={onEdit}
         onDetails={onDetails}
-        onShare={onShare}
       />
     </div>
   );

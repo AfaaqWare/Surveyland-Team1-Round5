@@ -44,7 +44,11 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       label: t("userMagagement"),
       children: [
         { icon: <Users />, label: t("dashboard"), route: "/admin/dashboard" },
-        { icon: <ClockCheck />, label: t("rolesPermission"), route: "/admin/dashboard/manageUsers" },
+        {
+          icon: <ClockCheck />,
+          label: t("rolesPermission"),
+          route: "/admin/dashboard/manageUsers",
+        },
       ],
     },
     {
@@ -71,21 +75,19 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     {
       label: t("ResponoseManagement"),
       children: [
-        { icon: <ChartPie />, label: t("responses"), route: "/dashboard/responses" },
+        {
+          icon: <ChartPie />,
+          label: t("responses"),
+          route: "/dashboard/responses",
+        },
         { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
       ],
     },
   ];
-
   const content = (collapsedState: boolean, showCloseBtn: boolean) => (
     <>
       {/* Header / Profile */}
       <div className="p-4 flex items-center justify-between border-b border-b-md">
-        {!collapsed && (
-          <div>
-            <p className="font-semibold">{t("username")}</p>
-            <p className="text-xs text-gray-500">Admin</p>
-          </div>
         <div className="flex items-center gap-3 min-w-0">
           {mounted && displayImage ? (
             <Images
