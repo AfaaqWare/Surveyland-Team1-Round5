@@ -30,11 +30,6 @@ export default function SidebarItem({
         "group flex items-center gap-3 px-3 py-2 mb-1 rounded-lg transition-colors duration-150",
         collapsed && "justify-center",
         active
-          ? "ds-bg-primary-300 ds-text-alt"
-          : "ds-text-primary hover:bg-(--color-primary)",
-      )}
-    >
-      <span className="text-xl">{icon}</span>
           ? "ds-bg-primary-300 ds-text-alt font-semibold"
           : "ds-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 hover:ds-text-primary",
       )}>
