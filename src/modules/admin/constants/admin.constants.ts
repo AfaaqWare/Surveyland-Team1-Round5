@@ -99,13 +99,13 @@ export const ADMIN_QUICK_ACTIONS = [
     href: "/dashboard/responses",
     description: "dashboard.stats.viewDesc",
   },
-  {
-    id: 4,
-    label: "dashboard.stats.export",
-    icon: Download,
-    bgClass: "ds-action-purple-bg",
-    iconClass: "ds-action-purple-icon",
-    href: "/admin/dashboard/export",
-    description: "dashboard.stats.exportDesc",
-  },
+  // {
+  //   id: 4,
+  //   label: "dashboard.stats.export",
+  //   icon: Download,
+  //   bgClass: "ds-action-purple-bg",
+  //   iconClass: "ds-action-purple-icon",
+  //   href: "/admin/dashboard/export",
+  //   description: "dashboard.stats.exportDesc",
+  // },
 ];

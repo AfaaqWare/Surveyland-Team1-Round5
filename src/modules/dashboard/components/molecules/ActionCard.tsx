@@ -8,7 +8,7 @@ interface ActionCardProps {
   bgClass: string;
   iconClass: string;
   href: string;
-  description: string;
+  description?: string;
 }
 export default function ActionCard({
   label,
@@ -34,14 +34,16 @@ export default function ActionCard({
         >
           {t(label)}
         </Text>
-        <Text
-          size="xs"
-          variant="secondary"
-          center={true}
-          className="font-normal"
-        >
-          {t(description)}
-        </Text>
+        {description && (
+          <Text
+            size="xs"
+            variant="secondary"
+            center={true}
+            className="font-normal"
+          >
+            {t(description)}
+          </Text>
+        )}
       </div>
     </Link>
   );

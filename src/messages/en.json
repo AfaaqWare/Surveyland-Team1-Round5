@@ -429,7 +429,11 @@
       "submitBtn": "Send message"
     }
   },
-
+  "notFound": {
+    "title": "404 - Page Not Found",
+    "text": "It appears you have entered a path that does not exist.",
+    "button": "Return To Homepage"
+  },
   "auth": {
     "sign-in": {
       "signintitle": "SIGN IN",
@@ -558,7 +562,10 @@
       "analytics": "Analytics",
       "profile": "Profile",
       "username": "User Name",
-      "others": "Others"
+      "others": "Others",
+      "mySurveys": "My Surveys",
+      "createSurvey": "Create Survey",
+      "loggedOutSuccessfully": "Logged Out Successfully"
     },
     "profile": {
       "title": "Account Information",
@@ -578,7 +585,9 @@
     },
     "navbar": {
       "editProfile": "Edit Profile",
-      "logout": "Log out"
+      "logout": "Logout",
+      "dashboard": "Dashboard",
+      "profile": "Profile"
     },
     "CommentBoxFirstQuestion": {
       "AddQuestion": "Add question type Text Area (Comment Box)",
@@ -626,7 +635,9 @@
       "createDesc": "Build A New Survey",
       "manageDesc": "View And Manage Users",
       "viewDesc": "Browse All Responses",
-      "exportDesc": "Download Survey Reports"
+      "exportDesc": "Download Survey Reports",
+      "createSurvey": "Create Survey",
+      "mySurveys": "My Surveys"
     },
     "recentSurveys": {
       "title": "Recent Surveys",
@@ -679,7 +690,7 @@
       "subdeadline": "Choose the last date of receiving responses",
       "status": "Status",
       "substatus": "Set the Currnet status of your survey",
-      "image": "Deadline",
+      "image": "Image",
       "subimage": "This image will be displayed on your survey page",
       "cancel": "Cancel",
       "save": "Save Changes",
@@ -749,28 +760,37 @@
     },
     "surveyPreview": {
       "title": "Preview Survey",
-      "text": "This is how your survey will look for respondents."
+      "text": "This is how your survey will look for respondents.",
+      "deadline": "Deadline:",
+      "createdAt": "Created At:",
+      "writeAnswer": "Write Your Answer Here...",
+      "surveyOverview": "Survey Overview",
+      "total": "Total Questions",
+      "requiredQuestions": "Required Questions",
+      "textArea": "Text Area",
+      "mcq": "MCQ",
+      "lastUpdated": "Last Updated"
     },
     "responses": {
       "title": "Responses",
       "view": "View and manage all survey submissions"
     },
-    "editRole":{
-      "title":"Edit User Role",
-      "description":"Update the role and permissions for this user.",
-      "loading":"Loading...",
-      "noUser":"No User",
-      "userInfo":"User Information",
-      "name":"Full Name",
-      "email":"Email",
-      "emailStatus":"Email Status",
+    "editRole": {
+      "title": "Edit User Role",
+      "description": "Update the role and permissions for this user.",
+      "loading": "Loading...",
+      "noUser": "No User",
+      "userInfo": "User Information",
+      "name": "Full Name",
+      "email": "Email",
+      "emailStatus": "Email Status",
       "joinDate": "Joining Date",
       "verified": "Verified",
-      "notVerified":"Not Verified",
+      "notVerified": "Not Verified",
       "roleManagement": "Role Management",
       "currentRole": "Current Role",
       "user": "User",
-      "editor":  "Editor",
+      "editor": "Editor",
       "admin": "Admin",
       "cancel": "Cancel",
       "save": "Save"
@@ -784,6 +804,59 @@
       "actions": "Actions",
       "showing": "Showing {from} to {to} of {total} Responses",
       "loading": "Loading..."
+    },
+    "noSurveys": {
+      "loading": "Loading...",
+      "title": "Welcome,{name}",
+      "description": "Welcome back {name}, Here what's happening with your surverys",
+      "createSurvey": "Create Survey",
+      "noSurveys": "No surveys have been created. To create surveys, Click Create Survey",
+      "noSurveysImg": "No Surveys"
+    },
+    "getSurvey": {
+      "publish": "Publish Survey",
+      "createdAt": "Created At:",
+      "questions": "Questions:",
+      "deadline": "Deadline:",
+      "overview": "Overview",
+      "surveyId": "Survey ID",
+      "status": "Status",
+      "updatedAt": "Updated At",
+      "link": "Link",
+      "mcq": "Multiple Choice",
+      "textarea": "Text Area",
+      "recent": "Recent Questions",
+      "addAQuestion": "Add A Question",
+      "quick": "Quick Actions",
+      "edit": "Edit",
+      "preview": "Preview",
+      "delete": "Delete"
+    },
+    "export": {
+      "title": "Export Responses",
+      "description": "Export all survey responses to Excel file.",
+      "responsesPreview": "Responses Preview",
+      "responses": "Responses:",
+      "questions": "Questions:",
+      "showingRows": "Showing Rows:",
+      "info": "A Preview of the data that will be exported to Excel.",
+      "respondentName": "Respondent Name",
+      "respondentEmail": "Respondent Email",
+      "q1": "Q1",
+      "q2": "Q2",
+      "q3": "Q3",
+      "submittedAt": "Submitted At",
+      "exportSettings": "Export Settings",
+      "exportDesc": "Select data to include in the Excel file",
+      "includeName": "Include Name",
+      "includeEmail": "Include Email",
+      "includeSubmission": "Include Submission Date",
+      "includeAnswers": "Include Answers",
+      "fileName": "File Name",
+      "exportExcel": "Export Excel",
+      "fileExported": "The file be exported in Excel format (.Xlsx)",
+      "question": "Question",
+      "response": "Response"
     }
   },
   "createSurvey": {
@@ -817,9 +890,19 @@
     "header": {
       "title": "My Surveys",
       "subtitle": "Manage, Edit and track all your Survey",
-      "createSurvey": "Create Survey"
+      "createSurvey": "Create Survey",
+      "preview": "Preview",
+      "edit": "Edit",
+      "details": "Details",
+      "deadline": "Deadline:",
+      "questions": "Questions",
+      "search": "Search Surveys",
+      "newest": "Newest First",
+      "oldest": "Oldest First",
+      "publish": "Publish",
+      "copyLink": "Copy Link",
+      "delete": "Delete"
     }
-    
   },
   "createResponse": {
     "responseSucceeded": "Response Is Created Successfully",

@@ -30,31 +30,44 @@ export default function HeaderDashboard({
 
         {isBtn && (
           <div className="flex gap-5">
-            <Button
-              size="sm"
-              className="h-12 gap-2 ds-text-secondary"
-              variant="white">
-              <Icon IconComponent={Eye} size={20} color="secondary" />
-              {t("dashboard.addQuestion.preview")}
-            </Button>
-
             <Link
-              href={`/dashboard/surveys/${selectedSurveyId}/editsurvey`}
-              className="block">
+              href={`/dashboard/surveys/${selectedSurveyId}/preview`}
+              className="block"
+            >
               <Button
                 size="sm"
                 className="h-12 gap-2 ds-text-secondary"
                 variant="white"
-                color="secondary">
+              >
+                <Icon IconComponent={Eye} size={20} color="secondary" />
+                {t("dashboard.addQuestion.preview")}
+              </Button>
+            </Link>
+
+            <Link
+              href={`/dashboard/surveys/${selectedSurveyId}/editSurvey`}
+              className="block"
+            >
+              <Button
+                size="sm"
+                className="h-12 gap-2 ds-text-secondary"
+                variant="white"
+                color="secondary"
+              >
                 <Icon IconComponent={Pencil} size={20} color="secondary" />
                 {t("dashboard.addQuestion.edit")}
               </Button>
             </Link>
 
-            <Button size="sm" className="h-12 gap-2">
-              <Icon IconComponent={ExternalLink} size={20} color="white"/>
-              {t("dashboard.addQuestion.openBuilder")}
-            </Button>
+            <Link
+              href={`/dashboard/surveys/${selectedSurveyId}/addQuestion`}
+              className="block"
+            >
+              <Button size="sm" className="h-12 gap-2">
+                <Icon IconComponent={ExternalLink} size={20} color="white" />
+                {t("dashboard.addQuestion.openBuilder")}
+              </Button>
+            </Link>
           </div>
         )}
       </div>

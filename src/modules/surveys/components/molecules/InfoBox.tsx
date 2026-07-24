@@ -1,16 +1,18 @@
 import Icon from "@/shared/components/atoms/Icon";
 import Text from "@/shared/components/atoms/Text";
 import { Info } from "@/assets/icons/icons";
+import { useTranslations } from "next-intl";
 interface Props {
   value?: string;
 }
 export default function InfoBox({
-  value = "A Preview of the data that will be exported to Excel.",
+  value = "info",
 }: Props) {
+  const t=useTranslations("dashboard.export");
   return (
     <div className="ds-bg-primary-250 py-5 px-5 rounded-md flex gap-3">
       <Icon IconComponent={Info} color="alt" />
-      <Text>{value}</Text>
+      <Text>{t(`${value}`)}</Text>
     </div>
   );
 }

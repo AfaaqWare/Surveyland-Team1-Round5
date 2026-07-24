@@ -23,6 +23,12 @@ export default function SurveysPageTemplate() {
 
   const router = useRouter();
 
+  useEffect(() => {
+    if (!isLoading && surveys.length === 0) {
+      router.replace("/dashboard/surveys/noSurveys");
+    }
+  }, [isLoading, surveys, router]);
+
   const ITEMS_PER_PAGE = 6;
   const [currentPage, setCurrentPage] = useState(1);
 
@@ -70,7 +76,7 @@ export default function SurveysPageTemplate() {
     <div className="flex flex-col gap-6 p-4">
       {/* header */}
       <SurveysHeader />
-      
+
       <SurveysBar
         activeFilter={activeFilter}
         onFilterChange={setActiveFilter}
@@ -80,7 +86,7 @@ export default function SurveysPageTemplate() {
         onSortChange={setSortOrder}
       />
       {/* survey cards grid */}
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {isLoading
           ? Array.from({ length: 6 }).map((_, i) => (
               <SurveyCardSkeleton key={i} />
@@ -91,7 +97,7 @@ export default function SurveysPageTemplate() {
                 survey={survey}
                 onDelete={() => deleteSurvey(survey.id)}
                 onEdit={() => {
-                  router.push(`/dashboard/surveys/${survey.id}/editsurvey`);
+                  router.push(`/dashboard/surveys/${survey.id}/editSurvey`);
                 }}
                 onDetails={() => {
                   router.push(`/dashboard/surveys/${survey.id}`);
@@ -105,7 +111,6 @@ export default function SurveysPageTemplate() {
                     navigator.clipboard.writeText(survey.link);
                   }
                 }}
-                
               />
             ))}
       </div>

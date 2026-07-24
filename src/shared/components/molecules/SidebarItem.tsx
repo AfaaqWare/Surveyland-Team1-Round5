@@ -10,6 +10,7 @@ type Props = {
   icon: ReactNode;
   collapsed?: boolean;
   className?: string;
+  onClick?: React.MouseEventHandler<HTMLAnchorElement>
 };
 
 export default function SidebarItem({
@@ -18,12 +19,14 @@ export default function SidebarItem({
   icon,
   collapsed,
   className,
+  onClick,
 }: Props) {
   const pathname = usePathname();
   const active = pathname === href;
 
   return (
     <Link
+      onClick={onClick}
       href={href}
       title={collapsed ? label : undefined}
       className={cn(
@@ -32,14 +35,16 @@ export default function SidebarItem({
         active
           ? "ds-bg-primary-300 ds-text-alt font-semibold"
           : "ds-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 hover:ds-text-primary",
-      )}>
+      )}
+    >
       <span
         className={cn(
           "text-xl shrink-0 transition-colors duration-150",
           active
             ? "ds-text-alt"
             : "ds-text-secondary group-hover:ds-text-primary",
-        )}>
+        )}
+      >
         {icon}
       </span>
       {!collapsed && (

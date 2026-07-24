@@ -15,10 +15,10 @@ export default function ExportStat({ label, value, variant }: Props) {
 
   return (
     <div
-      className={cn(" flex p-2 rounded-md text-gray-200", variants[variant])}
+      className={cn(" flex p-2 rounded-md gap-1", variants[variant])}
     >
-      <Text>{label}</Text>
-      <Text>{value}</Text>
+      <Text variant="black">{label}</Text>
+      <Text variant="black">{value}</Text>
     </div>
   );
 }

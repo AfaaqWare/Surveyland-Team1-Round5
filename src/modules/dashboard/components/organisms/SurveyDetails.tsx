@@ -9,7 +9,6 @@ import Button from "@/shared/components/atoms/Button";
 import { usePublishSurvey } from "../../hooks/usePublishSurvey";
 import {
   Calendar,
-  User,
   ClipboardList,
   Clock9,
   Link as LinkIcon,
@@ -23,6 +22,7 @@ import ActionButton from "../molecules/ActionButton";
 import Loading from "@/app/loading";
 import { useDeleteSurveys } from "@/modules/surveys/hooks/useDeleteSurveys";
 import { useAlerts } from "@/shared/hooks/useAlert";
+import { useTranslations } from "next-intl";
 
 interface Props {
   surveyId: string;
@@ -35,6 +35,7 @@ export default function SurveyDetails({ surveyId }: Props) {
   const router = useRouter();
   const { successAlert, errorAlert, confirmAlert } = useAlerts();
   const pathname = usePathname();
+  const t= useTranslations("dashboard.getSurvey");
 
   if (isLoading) {
     return <Loading />;
@@ -68,6 +69,32 @@ export default function SurveyDetails({ surveyId }: Props) {
       },
     });
   };
+  const formattedCreatedDate = survey.createdAt
+    ? new Intl.DateTimeFormat("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Africa/Cairo",
+      })
+        .format(new Date(survey.createdAt))
+        .replace(",", " -")
+    : "";
+    const formattedDeadlineDate = survey.deadline
+    ? new Intl.DateTimeFormat("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Africa/Cairo",
+      })
+        .format(new Date(survey.deadline))
+        .replace(",", " -")
+    : "";
 
   return (
     <div className="ds-container">
@@ -78,7 +105,7 @@ export default function SurveyDetails({ surveyId }: Props) {
         selectedSurveyId={survey.id}
       />
 
-      <div className="grid grid-cols-3 w-full gap-10 p-5 ds-bg rounded-lg">
+      <div className="grid grid-cols-1 lg:grid-cols-3 w-full gap-10 p-5 ds-bg rounded-lg">
         <div className="col-span-1">
           {survey.cover ? (
             <Images
@@ -107,7 +134,7 @@ export default function SurveyDetails({ surveyId }: Props) {
                 loading={isPending}
                 onClick={() => mutate(surveyId)}
                 size="sm">
-                Publish Survey
+                {t("publish")}
               </Button>
             </div>
 
@@ -120,15 +147,15 @@ export default function SurveyDetails({ surveyId }: Props) {
             <div className="flex justify-around items-center gap-10 mt-6">
               <div className="flex gap-2">
                 <Icon IconComponent={Calendar} />
-                <Text size="sm">{survey.createdAt}</Text>
+                <Text size="sm">{t("createdAt")} {" "} {formattedCreatedDate}</Text>
               </div>
               <div className="flex gap-2">
                 <Icon IconComponent={ClipboardList} />
-                <Text size="sm">Question: {survey.questions.length}</Text>
+                <Text size="sm" className="whitespace-nowrap">{t("questions")} {" "} {survey.questions.length}</Text>
               </div>
               <div className="flex gap-2">
-                <Icon IconComponent={User} />
-                <Text size="sm">{survey.updatedAt}</Text>
+                <Icon IconComponent={Calendar} />
+                <Text size="sm">{t("deadline")} {" "} {formattedDeadlineDate}</Text>
               </div>
             </div>
           </div>
@@ -139,31 +166,31 @@ export default function SurveyDetails({ surveyId }: Props) {
         {/* Overview */}
         <div className="ds-bg p-5 rounded-lg">
           <Title size="sm" className="mb-5 font-bold">
-            Overview
+            {t("overview")}
           </Title>
           <div className="flex gap-3 w-full mb-3">
             <Icon IconComponent={Clock9} size={20} color="secondary" />
-            <Text size="sm">Survey ID</Text>
+            <Text size="sm">{t("surveyId")}</Text>
             <Text size="sm">{survey.id}</Text>
           </div>
           <div className="flex gap-3 w-full mb-3">
             <Icon IconComponent={Clock9} size={20} color="secondary" />
-            <Text size="sm">Status</Text>
+            <Text size="sm">{t("status")}</Text>
             <Text size="sm">{survey.status}</Text>
           </div>
           <div className="flex gap-3 w-full mb-3">
             <Icon IconComponent={Clock9} size={20} color="secondary" />
-            <Text size="sm">Created At</Text>
+            <Text size="sm">{t("createdAt")}</Text>
             <Text size="sm">{survey.createdAt}</Text>
           </div>
           <div className="flex gap-3 w-full mb-3">
             <Icon IconComponent={Clock9} size={20} color="secondary" />
-            <Text size="sm">Updated At</Text>
+            <Text size="sm">{t("updatedAt")}</Text>
             <Text size="sm">{survey.updatedAt}</Text>
           </div>
           <div className="flex gap-3 w-full mb-3">
             <Icon IconComponent={LinkIcon} size={20} color="secondary" />
-            <Text size="sm">Link :</Text>
+            <Text size="sm">{t("link")}</Text>
             <Text size="sm">{publicLink || "No Published yet"}</Text>
           </div>
         </div>
@@ -172,21 +199,21 @@ export default function SurveyDetails({ surveyId }: Props) {
         <div className="ds-bg p-5 rounded-lg">
           <div className="flex items-center justify-between mb-4">
             <Title size="sm" className="font-bold">
-              Question ({survey.questions.length})
+              {t("questions")} {" "} ({survey.questions.length})
             </Title>
           </div>
 
           <div className="flex gap-3 mb-4">
             <div className="flex-1 flex items-center gap-2 ds-border-gray rounded-md px-3 py-2">
               <Icon IconComponent={ClipboardList} size={18} color="secondary" />
-              <Text size="sm">Multiple Choice</Text>
+              <Text size="xs">{t("mcq")}</Text>
               <Text size="sm" className="ml-auto font-semibold">
                 {mcqCount}
               </Text>
             </div>
             <div className="flex-1 flex items-center gap-2 ds-border-gray rounded-md px-3 py-2">
               <Icon IconComponent={ClipboardList} size={18} color="secondary" />
-              <Text size="sm">Text Area</Text>
+              <Text size="sm">{t("textarea")}</Text>
               <Text size="sm" className="ml-auto font-semibold">
                 {textAreaCount}
               </Text>
@@ -194,7 +221,7 @@ export default function SurveyDetails({ surveyId }: Props) {
           </div>
 
           <Text size="sm" className="font-semibold mb-2">
-            Recent Questions
+            {t("recent")}
           </Text>
           <div className="flex flex-col gap-2 mb-3">
             {recentQuestions.map((q, i) => (
@@ -218,7 +245,7 @@ export default function SurveyDetails({ surveyId }: Props) {
 
           <ActionButton
             icon={ClipboardList}
-            label="Add a Question"
+            label={t("addAQuestion")}
             href={`/dashboard/surveys/${surveyId}/addQuestion`}
           />
         </div>
@@ -226,21 +253,21 @@ export default function SurveyDetails({ surveyId }: Props) {
         {/* Quick Actions */}
         <div className="ds-bg p-5 rounded-lg">
           <Title size="sm" className="mb-4 font-bold">
-            Quick Actions
+            {t("quick")}
           </Title>
           <ActionButton
             icon={Pencil}
-            label="Edit"
-            href={`/dashboard/surveys/${surveyId}/editsurvey`}
+            label={t("edit")}
+            href={`/dashboard/surveys/${surveyId}/editSurvey`}
           />
           <ActionButton
             icon={Eye}
-            label="Preview"
+            label={t("preview")}
             href={`/dashboard/surveys/${surveyId}/preview`}
           />
           <ActionButton
             icon={Trash}
-            label="Delete"
+            label={t("delete")}
             variant="red"
             iconColor="red"
             onClick={handleDelete}

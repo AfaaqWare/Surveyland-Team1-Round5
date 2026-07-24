@@ -28,7 +28,7 @@ if (isLoading)
       </div>
     </div>
   );
-  const recent = data?.data.slice(0, 3) ?? [];
+  const recent = [...(data?.data ?? [])].reverse().slice(0, 3) ?? [];
 
   return (
     <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">

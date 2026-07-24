@@ -34,6 +34,10 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   useEffect(() => {
     setMounted(true);
   }, []);
+  const handleLogout = () => {
+    TokenService.removeToken();
+    successAlert(t("loggedOutSuccessfully"));
+  };
 
   const displayImage =
     avatarUrl ??
@@ -122,7 +126,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         ) : (
           <button
             onClick={() => setCollapsed(!collapsed)}
-            className="ds-text-secondary shrink-0">
+            className="ds-text-secondary shrink-0"
+          >
             <Menu size={20} />
           </button>
         )}
@@ -161,8 +166,9 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             collapsed={collapsedState}
           />
           <SidebarItem
+            onClick={handleLogout}
             label={t("logout")}
-            href="/logout"
+            href="/"
             icon={<LogOut />}
             collapsed={collapsedState}
           />
@@ -177,7 +183,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       <aside
         className={`hidden md:flex ds-bg flex-col justify-between transition-all h-[calc(100vh-80px)]
         ${collapsed ? "w-20" : "w-64"}
-        `}>
+        `}
+      >
         {content(collapsed, false)}
       </aside>
 
@@ -193,7 +200,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       <aside
         className={`fixed top-0 left-0 z-50 w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
         ${isOpen ? "translate-x-0" : "-translate-x-full"}
-        `}>
+        `}
+      >
         {content(false, true)}
       </aside>
     </>

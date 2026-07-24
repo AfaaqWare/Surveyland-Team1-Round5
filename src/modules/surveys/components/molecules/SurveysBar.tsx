@@ -1,6 +1,7 @@
 import SearchInput from "../atoms/SearchInput";
 import FilterTabGroup from "./FilterTabGroup";
 import SortDropdown from "../atoms/SortDropdown";
+import { useTranslations } from "next-intl";
 
 interface SurveysBarProps {
   activeFilter: string;
@@ -18,8 +19,9 @@ export default function SurveysBar({
   sortOrder,
   onSortChange,
 }: SurveysBarProps) {
+  const t= useTranslations("surveys.header");
   return (
-    <div className="flex items-center justify-between">
+    <div className="flex flex-col lg:flex-row items-center justify-between gap-2">
       <FilterTabGroup
         activeFilter={activeFilter}
         onFilterChange={onFilterChange}
@@ -28,7 +30,7 @@ export default function SurveysBar({
         <SearchInput
           value={searchQuery}
           onChange={onSearchChange}
-          placeholder="Search Surveys"
+          placeholder={t("search")}
         />
         <SortDropdown value={sortOrder} onChange={onSortChange} />
       </div>

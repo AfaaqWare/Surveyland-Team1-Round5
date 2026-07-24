@@ -42,8 +42,7 @@ export default function AdminRecentResponsesList() {
       </div>
     );
 
-  const recent = responsesData?.data.slice(0, 4) ?? [];
-
+  const recent = [...(responsesData?.data ?? [])].reverse().slice(0, 4);
   const getSurveyTitle = (surveyId: string) => {
     return (
       surveysData?.data.find((s) => s.id === surveyId)?.title ??

@@ -2,6 +2,7 @@ import { Calendar, Clock, HelpCircle } from "lucide-react";
 import Text from "@/shared/components/atoms/Text";
 import Icon from "@/shared/components/atoms/Icon";
 import { timeAgo } from "@/shared/utils/TimeAgo";
+import { useTranslations } from "next-intl";
 
 interface Props {
   questionsCount: number;
@@ -14,6 +15,7 @@ export default function SurveyCardStats({
   deadline,
   updatedAt,
 }: Props) {
+  const t=useTranslations("surveys.header");
   const formattedDeadline = new Date(deadline).toLocaleDateString("en-GB", {
     day: "numeric",
     month: "short",
@@ -29,7 +31,7 @@ export default function SurveyCardStats({
           variant="secondary"
           center={false}
           className="font-medium">
-          {questionsCount} Questions
+          {questionsCount} {t("questions")}
         </Text>
       </div>
       <div className="flex items-center gap-1">
@@ -49,7 +51,7 @@ export default function SurveyCardStats({
           variant="secondary"
           center={false}
           className="font-medium">
-          deadline: {formattedDeadline}
+          {t("deadline")} {" "} {formattedDeadline}
         </Text>
       </div>
     </div>

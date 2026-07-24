@@ -75,7 +75,7 @@ export default function CreateForm() {
 
   return (
     <form onSubmit={createHandler} className="flex flex-col gap-4 w-full items-start!">
-      <div className="w-full flex flex-col lg:flex-row lg:items-start gap-4">
+      <div className="w-full flex flex-col lg:flex-row lg:items-center gap-4">
         {/* Left: Form fields */}
         <div className="w-full lg:w-3/5 ds-bg flex flex-col gap-6 p-4.5 rounded-md">
           <InputBlock

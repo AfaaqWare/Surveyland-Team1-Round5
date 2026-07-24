@@ -123,21 +123,21 @@ export default function DashboardNavbar({
                       onClick={() => setDropdownOpen(false)}
                       className="flex items-center gap-3 px-4 py-3 ds-text-sm ds-text-secondary hover:ds-bg-form transition-colors">
                       <LayoutDashboard size={16} />
-                      Dashboard
+                      {t("dashboard.navbar.dashboard")}
                     </Link>
                     <Link
                       href="/profile"
                       onClick={() => setDropdownOpen(false)}
                       className="flex items-center gap-3 px-4 py-3 ds-text-sm ds-text-secondary hover:ds-bg-form transition-colors">
                       <UserCircle size={16} />
-                      Profile
+                      {t("dashboard.navbar.profile")}
                     </Link>
                     <div className="h-px ds-bg-form mx-3" />
                     <button
                       onClick={handleLogout}
                       className="flex items-center gap-3 w-full px-4 py-3 ds-text-sm text-red-500 hover:bg-red-50 transition-colors">
                       <LogOut size={16} />
-                      Logout
+                      {t("dashboard.navbar.logout")}
                     </button>
                   </div>
                 </>

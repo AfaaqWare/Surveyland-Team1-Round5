@@ -5,6 +5,7 @@ import { Eye, PiTelegramLogo, TiPencil } from "@/assets/icons/icons";
 import { useTranslations } from "next-intl";
 import { useCreatePublishLink } from "../../hooks/useCreatePublishLink";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import Link from "next/link";
 
 interface Prop {
   surveyId: string;
@@ -16,8 +17,10 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
     mutate(
       { surveyId },
       {
-        onSuccess: () => {
-          successAlert(t("dashboard.addQuestion.publishedSuccessfully"));
+        onSuccess: (res) => {
+          successAlert(
+            `${t("dashboard.addQuestion.publishedSuccessfully")}  ${res.link}`,
+          );
         },
         onError: () => {
           errorAlert(t("dashboard.addQuestion.publishedFailed"));
@@ -35,16 +38,18 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
           {t("dashboard.addQuestion.manageSurvey")}
         </Text>
       </div>
-      <div className="flex flex-row gap-3.5 items-center">
-        <Button
-          variant="secondary"
-          className="w-31 h-8 ds-text-secondary text-sm"
-        >
-          <span className="flex flex-row justify-center items-center gap-1.5">
-            <Eye className="ds-text-secondary w-4 h-4 shrink-0" />{" "}
-            {t("dashboard.addQuestion.preview")}
-          </span>
-        </Button>
+      <div className="flex flex-col lg:flex-row gap-3.5 items-start lg:items-center">
+        <Link href={`/dashboard/surveys/${surveyId}/preview`}>
+          <Button
+            variant="secondary"
+            className="w-31 h-8 ds-text-secondary text-sm"
+          >
+            <span className="flex flex-row justify-center items-center gap-1.5">
+              <Eye className="ds-text-secondary w-4 h-4 shrink-0" />{" "}
+              {t("dashboard.addQuestion.preview")}
+            </span>
+          </Button>
+        </Link>
         <Button
           onClick={handlePublish}
           variant="secondary"
@@ -59,16 +64,18 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
             </span>
           )}
         </Button>
-        <Button
-          variant="primary"
-          size="sm"
-          className="w-31 h-8 whitespace-nowrap"
-        >
-          <span className="flex flex-row items-center gap-1.5">
-            <PiTelegramLogo className="w-5 h-5 shrink-0" />{" "}
-            {t("dashboard.addQuestion.openBuilder")}
-          </span>
-        </Button>
+        <Link href={`/dashboard/surveys/${surveyId}/addQuestion`}>
+          <Button
+            variant="primary"
+            size="sm"
+            className="w-31 h-8 whitespace-nowrap px-1"
+          >
+            <span className="flex flex-row items-center gap-1.5">
+              <PiTelegramLogo className="w-5 h-5 shrink-0" />{" "}
+              {t("dashboard.addQuestion.openBuilder")}
+            </span>
+          </Button>
+        </Link>
       </div>
     </div>
   );
