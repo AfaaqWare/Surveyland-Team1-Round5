@@ -218,8 +218,8 @@ export default function SurveyDetails({ surveyId }: Props) {
 
           <ActionButton
             icon={ClipboardList}
-            label="View all questions"
-            href={`/dashboard/surveys/${surveyId}/questions`}
+            label="Add a Question"
+            href={`/dashboard/surveys/${surveyId}/addQuestion`}
           />
         </div>
 

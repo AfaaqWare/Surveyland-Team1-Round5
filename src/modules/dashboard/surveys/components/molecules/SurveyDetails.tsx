@@ -26,7 +26,7 @@ export default function SurveyDetails({ surveyId }: Prop) {
       ) : (
         <div className="w-full lg:w-6/7 ds-bg p-4 ds-border-gray rounded-md flex flex-row items-center gap-3">
           <div className="flex flex-row gap-0.5 lg:gap-2 items-center">
-            <div className="flex flex-row gap-1 lg:gap-2 items-center">
+            <div className="flex flex-row gap-2 lg:gap-3 items-center">
               <Image
                 src={DeadlineIcon}
                 alt="Deadline Icon"
