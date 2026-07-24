@@ -749,7 +749,8 @@
     },
     "surveyPreview": {
       "title": "Preview Survey",
-      "text": "This is how your survey will look for respondents.",
+      "text": "This is how your survey will look for respondents."
+    },
     "responses": {
       "title": "Responses",
       "view": "View and manage all survey submissions"
@@ -772,7 +773,8 @@
       "editor":  "Editor",
       "admin": "Admin",
       "cancel": "Cancel",
-      "save": "Save",
+      "save": "Save"
+    },
     "ResponsesTable": {
       "respondent": "Respondent",
       "email": "Email",
@@ -817,6 +819,7 @@
       "subtitle": "Manage, Edit and track all your Survey",
       "createSurvey": "Create Survey"
     }
+    
   },
   "createResponse": {
     "responseSucceeded": "Response Is Created Successfully",
