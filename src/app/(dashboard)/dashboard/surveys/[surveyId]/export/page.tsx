@@ -1,5 +1,4 @@
 import React from "react";
-import HeaderDashboard from "@/modules/dashboard/components/molecules/HeaderDashboard";
 import ExportOverview from "@/modules/surveys/components/organisms/ExportOverview";
 
 interface PageProps {

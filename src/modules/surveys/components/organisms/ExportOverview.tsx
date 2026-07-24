@@ -9,12 +9,14 @@ import Title from "@/shared/components/atoms/Title";
 import InfoBox from "../molecules/InfoBox";
 import { useState } from "react";
 import ExportResponsesCards from "./ExportResponsesCards";
+import { useTranslations } from "next-intl";
 interface Props {
   surveyId: string;
 }
 export default function ExportOverview({ surveyId }: Props) {
   const { data, isPending } = useExportSurvey(surveyId);
   const [fileName, setFileName] = useState(data?.data.surveyTitle ?? "Survey");
+  const t=useTranslations("dashboard.export");
 
   if (isPending) {
     return <div>Loading...</div>;
@@ -26,16 +28,16 @@ export default function ExportOverview({ surveyId }: Props) {
   return (
     <div>
       <HeaderDashboard
-        title="Export Responses"
-        text="Export all survey responses to Excel file."
+        title="dashboard.export.title"
+        text="dashboard.export.description"
         isBtn={true}
         selectedSurveyId={surveyId}
       />
       <div className="grid lg:grid-cols-[1fr_260px] gap-3 ">
-        <div className="space-y-6 ds-bg p-5 rounded-lg">
+        <div className="min-w-0 space-y-6 ds-bg p-5 rounded-lg">
           <div className="flex flex-col md:flex-row gap-1 p">
             <Title size="md" className="mx-3 font-semibold">
-              Responses Preview
+              {t("responsesPreview")}
             </Title>
             <ExportSummaryCard
               totalResponses={data?.data.count ?? 0}

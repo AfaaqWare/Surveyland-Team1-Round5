@@ -1,5 +1,6 @@
 import Button from "@/shared/components/atoms/Button";
 import { Eye, Pencil, Share2, PanelLeftOpen } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 interface Props {
   onPreview: () => void;
@@ -12,6 +13,7 @@ export default function SurveyActions({
   onEdit,
   onDetails,
 }: Props) {
+  const t=useTranslations("surveys.header")
   return (
     <div className="flex items-center gap-2 px-4 pb-4 pt-2 mt-1">
       <Button
@@ -21,7 +23,7 @@ export default function SurveyActions({
         onClick={onPreview}
         className="flex-1 flex items-center justify-center gap-1"
       >
-        <Eye size={14} /> Preview
+        <Eye size={14} />  {t("preview")}
       </Button>
       <Button
         variant="outline1"
@@ -30,8 +32,7 @@ export default function SurveyActions({
         onClick={onEdit}
         className="flex-1 flex items-center justify-center gap-1 ds-border-sm"
       >
-        <Pencil size={14} /> Edit
-      </Button>
+        <Pencil size={14} />  {t("edit")}    </Button>
       <Button
         variant="outline1"
         size="sm"
@@ -39,7 +40,7 @@ export default function SurveyActions({
         onClick={onDetails}
         className="flex-1 flex items-center justify-center gap-1 ds-border-sm"
       >
-        <PanelLeftOpen size={14} /> Details
+        <PanelLeftOpen size={14} />  {t("details")}
       </Button>
     </div>
   );

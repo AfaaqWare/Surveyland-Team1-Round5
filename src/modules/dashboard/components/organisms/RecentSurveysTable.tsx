@@ -34,7 +34,7 @@ export default function RecentSurveysTable({
         </div>
       </div>
     );
-  const recent = data?.data.slice(0, 4) ?? [];
+  const recent = [...(data?.data ?? [])].reverse().slice(0, 4);
 
   return (
     <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">

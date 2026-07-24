@@ -8,6 +8,7 @@ import QuestionCard from "./QuestionCard";
 import Button from "@/shared/components/atoms/Button";
 import { Clock9, Calendar, ClipboardList } from "@/assets/icons/icons";
 import Icon from "@/shared/components/atoms/Icon";
+import { useTranslations } from "next-intl";
 
 interface Props {
   surveyId: string;
@@ -15,6 +16,7 @@ interface Props {
 
 export default function SurveyPreview({ surveyId }: Props) {
   const { survey, isLoading, isError } = useSurveyDetails(surveyId);
+  const t= useTranslations("dashboard.surveyPreview");
   if (isError) {
     return <div>Loading...</div>;
   }
@@ -28,6 +30,47 @@ export default function SurveyPreview({ surveyId }: Props) {
     (q) => q.type === "textarea",
   ).length;
   const lastUpdated = survey?.updatedAt ?? "";
+  
+
+  const formattedDeadline = survey?.deadline
+    ? new Intl.DateTimeFormat("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Africa/Cairo",
+      })
+        .format(new Date(survey?.deadline))
+    : "";
+    const formattedUpdate = lastUpdated
+    ? new Intl.DateTimeFormat("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Africa/Cairo",
+      })
+        .format(new Date(lastUpdated))
+    : "";
+    const formattedCreate = survey?.createdAt
+    ? new Intl.DateTimeFormat("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Africa/Cairo",
+      })
+        .format(new Date(survey?.createdAt))
+    : "";
+    const requiredCount = survey?.questions
+    ?.filter((question) => question.isRequired === true)
+        .length;
 
   return (
     <div className="p-2 sm:p-4">
@@ -63,7 +106,7 @@ export default function SurveyPreview({ surveyId }: Props) {
                   className="mx-2"
                   color="disabled"
                 />
-                deadline: {survey?.deadline}
+                {t("deadline")} {" "} {formattedDeadline}
               </Button>
               <Button size="sm" variant="outline2">
                 <Icon
@@ -71,7 +114,7 @@ export default function SurveyPreview({ surveyId }: Props) {
                   className="mx-2"
                   color="disabled"
                 />
-                Time : {survey?.createdAt}
+               {t("createdAt")} : {formattedCreate}
               </Button>
             </div>
           </div>
@@ -93,8 +136,8 @@ export default function SurveyPreview({ surveyId }: Props) {
             totalQuestions={totalQuestions ?? 0}
             mcqQuestions={mcqQuestions ?? 0}
             textAreaQuestions={textAreaQuestions ?? 0}
-            LastUpdated={lastUpdated}
-            requiredQuestions={3}
+            LastUpdated={formattedUpdate}
+            requiredQuestions={requiredCount ?? 0}
           />
         </div>
       </div>

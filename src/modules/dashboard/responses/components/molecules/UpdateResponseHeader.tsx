@@ -19,7 +19,7 @@ export default function UpdateResponseHeader({ responseId }: Prop) {
         </Text>
       </div>
       {/* Right Side */}
-      <Link href={`/admin/dashboard/responses/${responseId}`}>
+      <Link href={`/dashboard/responses/${responseId}/responseDetails`}>
         <div className="ds-border-secondary flex flex-row gap-1.5 justify-center items-center px-5 py-2.5 rounded-md">
           <ChevronLeft />
           <Text size="xs" variant="secondary" className="font-medium">

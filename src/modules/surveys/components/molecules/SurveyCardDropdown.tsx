@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import { Eye, Pencil, Send, Link, Trash2 } from "lucide-react";
 import DotsMenu from "@/shared/DotsMenu";
+import { useTranslations } from "next-intl";
 
 interface Props {
   onPreview: () => void;
@@ -21,6 +22,7 @@ export default function SurveyCardDropdown({
 }: Props) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const t=useTranslations("surveys.header");
 
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
@@ -33,11 +35,11 @@ export default function SurveyCardDropdown({
   }, []);
 
   const items = [
-    { label: "Preview", icon: Eye, action: onPreview, danger: false },
-    { label: "Edit", icon: Pencil, action: onEdit, danger: false },
-    { label: "Publish", icon: Send, action: onPublish, danger: false },
-    { label: "Copy Link", icon: Link, action: onCopyLink, danger: false },
-    { label: "Delete", icon: Trash2, action: onDelete, danger: true },
+    { label: t("preview"), icon: Eye, action: onPreview, danger: false },
+    { label: t("edit"), icon: Pencil, action: onEdit, danger: false },
+    { label: t("publish"), icon: Send, action: onPublish, danger: false },
+    { label: t("copyLink"), icon: Link, action: onCopyLink, danger: false },
+    { label: t("delete"), icon: Trash2, action: onDelete, danger: true },
   ];
 
   return (

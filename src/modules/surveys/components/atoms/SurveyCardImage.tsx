@@ -29,7 +29,7 @@ export default function SurveyCardImage({
             className="h-40 rounded-t-2xl rounded-b-none"
           />
         ) : (
-          <div className="h-40 w-full rounded-t-2xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center">
+          <div className="h-52 w-full rounded-t-2xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center">
             <FileText size={40} className="text-gray-300 dark:text-gray-600" />
           </div>
         )}

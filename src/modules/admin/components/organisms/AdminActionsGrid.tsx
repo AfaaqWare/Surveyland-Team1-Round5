@@ -10,7 +10,7 @@ export default function AdminActionsGrid() {
       <Title size="sm" variant="dark" className="font-semibold capitalize">
         {t("quickActions")}
       </Title>
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 w-full">
         {ADMIN_QUICK_ACTIONS.map((action) => (
           <ActionCard
             key={action.id}

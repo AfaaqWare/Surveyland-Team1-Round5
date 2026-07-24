@@ -1,6 +1,7 @@
 import Card from "../../atoms/SurveyPreview/Card";
 import Text from "@/shared/components/atoms/Text";
 import QuestionOption from "../../molecules/SurveyPreview/QuestionOption";
+import { useTranslations } from "next-intl";
 
 interface Option {
   id: string;
@@ -20,6 +21,7 @@ export default function QuestionCard({
   options,
   type,
 }: Props) {
+  const t=useTranslations("dashboard.surveyPreview");
   return (
     <Card className="p-5">
       <div className="flex gap-4">
@@ -43,7 +45,7 @@ export default function QuestionCard({
             </div>
           ) : (
             <textarea
-              placeholder="Write your answer here..."
+              placeholder={t("writeAnswer")}
               className="min-h-25 w-full rounded-xl border border-gray-200 p-4 outline-none"
             />
           )}

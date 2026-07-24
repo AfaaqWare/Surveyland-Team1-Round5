@@ -414,6 +414,11 @@
       "submitBtn": "إرسال الرسالة"
     }
   },
+  "notFound": {
+    "title": "404 - الصفحة غير موجودة",
+    "text": "يبدو أنك دخلت على مسار غير موجود",
+    "button": "العودة للصفحة الرئيسية"
+  },
   "auth": {
     "sign-in": {
       "signintitle": "تسجيل الدخول",
@@ -522,7 +527,7 @@
   },
   "dashboard": {
     "sidebar": {
-      "dashboard": "الرئيسية",
+      "dashboard": "لوحة التحكم",
       "editProfile": "تعديل الملف الشخصي",
       "surveyHistory": "سجل الاستبيانات",
       "savedSurveys": "الاستبيانات المحفوظة",
@@ -542,7 +547,10 @@
       "analytics": "التحليلات",
       "profile": "الملف الشخصي",
       "username": "اسم المستخدم",
-      "others": "خيارات أخري"
+      "others": "خيارات أخري",
+      "mySurveys": "استبياناتي",
+      "createSurvey": "إنشاء استبيان",
+      "loggedOutSuccessfully": "تم تسجيل الخروج بنجاح"
     },
     "profile": {
       "title": "معلومات الحساب",
@@ -562,7 +570,9 @@
     },
     "navbar": {
       "editProfile": "تعديل الملف الشخصي",
-      "logout": "تسجيل الخروج"
+      "logout": "تسجيل الخروج",
+      "dashboard": "لوحة التحكم",
+      "profile": "الحساب"
     },
     "CommentBoxFirstQuestion": {
       "AddQuestion": "إضافة سؤال من نوع مربع تعليق (منطقة نصية)",
@@ -584,8 +594,17 @@
     },
     "surveyPreview": {
       "title": "معاينة الاستبيان",
-      "text": "هكذا سيظهر استبيانك للمستجيبين."
-    },  
+      "text": "هكذا سيظهر استبيانك للمستجيبين.",
+      "deadline": "الموعد النهائي:",
+      "createdAt": "تاريخ الإنشاء:",
+      "writeAnswer": "اكتب إجابتك هنا...",
+      "surveyOverview": "نظرة عامة على الاستبيان",
+      "total": "إجمالي الأسئلة",
+      "requiredQuestions": "الأسئلة الإلزامية",
+      "textArea": "إجابة نصية",
+      "mcq": "اختيار من متعدد",
+      "lastUpdated": "آخر تحديث"
+    },
     "responses": {
       "title": "الردود",
       "view": "عرض وإدارة جميع الردود على الاستبيانات"
@@ -618,7 +637,9 @@
       "createDesc": "إنشاء استبيان جديد",
       "manageDesc": "عرض وإدارة المستخدمين",
       "viewDesc": "عرض جميع الردود",
-      "exportDesc": "تنزيل تقارير الاستبيانات"
+      "exportDesc": "تنزيل تقارير الاستبيانات",
+      "createSurvey": "إنشاء استبيان",
+      "mySurveys": "استبياناتي"
     },
     "recentSurveys": {
       "title": "أحدث الاستبينات",
@@ -678,40 +699,170 @@
       "actions": "الإجراءات",
       "showing": "عرض {from} إلى {to} من أصل {total} استجابة",
       "loading": "جار التحميل..."
-    }
-  },
-  "createSurvey": {
-    "pageTitle": "إنشاء استبيان",
-    "pageDescription": "أنشئ استبيانًا جديدًا وابدأ في جمع الردود",
-    "btn": "إنشاء استبيان",
-    "form": {
-      "input1": {
-        "label": "العنوان *",
-        "description": "امنح استبيانك عنوانًا واضحًا ووصفًا مناسبًا.",
-        "placeholder": "مثال: استبيان رضا العملاء"
-      },
-      "input2": {
-        "label": "الوصف *",
-        "description": "قدّم وصفًا واضحًا يوضح هدف الاستبيان.",
-        "placeholder": "مثال: ساعدنا على التحسين من خلال مشاركة تجربتك"
-      },
-      "input3": {
-        "label": "الموعد النهائي *",
-        "description": "اختر آخر موعد لاستقبال الردود",
-        "placeholder": "اختر الموعد النهائي"
-      },
-      "uploadTitle": "اسحب وأفلت صورة هنا",
-      "or": "أو",
-      "uploadDescription": "PNG أو JPG أو WEBP (بحد أقصى 1 ميجابايت)",
-      "choose": "اختر ملفًا",
-      "btn": "إنشاء استبيان"
-    }
-  },
-  "surveys": {
-    "header": {
-      "title": "استطلاعاتي",
-      "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
-      "createSurvey": "إنشاء استطلاع"
+    },
+    "noSurveys": {
+      "loading": "جارٍ التحميل...",
+      "title": "مرحبًا، {name}",
+      "description": "مرحبًا بعودتك {name}، إليك آخر المستجدات حول استبياناتك.",
+      "createSurvey": "إنشاء استبيان",
+      "noSurveys": "لم يتم إنشاء أي استبيانات بعد. لإنشاء استبيان، اضغط على إنشاء استبيان.",
+      "noSurveysImg": "لا توجد استبيانات"
+    },
+    "editSurvey": {
+      "edit": "تعديل الاستبيان",
+      "canEdit": "يمكنك تعديل الاستبيان الخاص بك",
+      "title": "العنوان",
+      "subtitle": "أضف عنوانًا واضحًا ووصفًا مناسبًا للاستبيان.",
+      "titlePlaceholder": "اكتب العنوان الجديد",
+      "description": "الوصف",
+      "subdescription": "أضف وصفًا واضحًا يوضح هدف الاستبيان.",
+      "descriptionPlaceholder": "اكتب الوصف الجديد",
+      "deadline": "الموعد النهائي",
+      "subdeadline": "اختر آخر موعد لاستقبال الردود",
+      "status": "الحالة",
+      "substatus": "حدد الحالة الحالية للاستبيان",
+      "image": "الصورة",
+      "subimage": "سيتم عرض هذه الصورة في صفحة الاستبيان",
+      "cancel": "إلغاء",
+      "save": "حفظ التغييرات",
+      "loading": "جارٍ التحميل",
+      "succeeded": "تم تحديث الاستبيان بنجاح",
+      "failed": "فشل تحديث الاستبيان، حاول مرة أخرى",
+      "surveynotfound": "لم يتم العثور على الاستبيان",
+      "surveyimage": "صورة الاستبيان"
+    },
+    "addQuestion": {
+      "publishedSuccessfully": "تم نشر الرابط بنجاح",
+      "publishedFailed": "فشل نشر الرابط، حاول مرة أخرى",
+      "mySurveys": "استبياناتي",
+      "manageSurvey": "إدارة وتعديل ومتابعة جميع استبياناتك",
+      "preview": "معاينة",
+      "loading": "جارٍ التحميل...",
+      "publish": "نشر",
+      "openBuilder": "فتح المُنشئ",
+      "loadingDetails": "جارٍ تحميل تفاصيل الاستبيان...",
+      "couldNotLoadDetails": "تعذر تحميل تفاصيل الاستبيان",
+      "deadline": "الموعد النهائي",
+      "questions": "الأسئلة",
+      "lastUpdated": "آخر تحديث",
+      "deletedsuccessfully": "تم حذف السؤال بنجاح",
+      "failedToDelete": "فشل حذف السؤال، حاول مرة أخرى",
+      "addQuestion": "إضافة سؤال جديد",
+      "loadingQuestions": "جارٍ تحميل الأسئلة...",
+      "couldNotLoadQuestions": "تعذر تحميل الأسئلة",
+      "noQuestions": "لا توجد أسئلة في هذا الاستبيان",
+      "writeAnswer": "اكتب إجابتك هنا...",
+      "required": "إجباري",
+      "notRequired": "غير إجباري",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "mcqAdded": "تمت إضافة سؤال الاختيار من متعدد بنجاح",
+      "mcqFailedToAdd": "فشل إضافة سؤال الاختيار من متعدد، حاول مرة أخرى",
+      "textareaAdded": "تمت إضافة سؤال الإجابة النصية بنجاح",
+      "textareaFailedToAdd": "فشل إضافة سؤال الإجابة النصية، حاول مرة أخرى",
+      "selectType": "1. اختر نوع السؤال",
+      "multipleChoice": "اختيار من متعدد",
+      "mcq": "اختيار من متعدد",
+      "textarea": "إجابة نصية",
+      "longAnswer": "إجابة طويلة",
+      "configureQuestion": "2. قم بإعداد السؤال",
+      "questionText": "نص السؤال",
+      "choices": "الخيارات",
+      "enterQuestion": "اكتب السؤال هنا...",
+      "choice": "خيار",
+      "addChoice": "إضافة خيار",
+      "requiredQuestion": "سؤال إجباري",
+      "saveQuestion": "حفظ السؤال"
+    },
+    "getSurvey": {
+      "publish": "نشر الاستبيان",
+      "createdAt": "تاريخ الإنشاء:",
+      "questions": "الأسئلة:",
+      "deadline": "الموعد النهائي:",
+      "overview": "نظرة عامة",
+      "surveyId": "معرّف الاستبيان",
+      "status": "الحالة",
+      "updatedAt": "آخر تحديث",
+      "link": "الرابط",
+      "mcq": "اختيار من متعدد",
+      "textarea": "إجابة نصية",
+      "recent": "أحدث الأسئلة",
+      "addAQuestion": "إضافة سؤال",
+      "quick": "إجراءات سريعة",
+      "edit": "تعديل",
+      "preview": "معاينة",
+      "delete": "حذف"
+    },
+    "export": {
+      "title": "تصدير الردود",
+      "description": "تصدير جميع ردود الاستبيان إلى ملف Excel.",
+      "responsesPreview": "معاينة الردود",
+      "responses": "الردود:",
+      "questions": "الأسئلة:",
+      "showingRows": "الصفوف المعروضة:",
+      "info": "معاينة للبيانات التي سيتم تصديرها إلى ملف Excel.",
+      "respondentName": "اسم المشارك",
+      "respondentEmail": "البريد الإلكتروني للمشارك",
+      "q1": "س١",
+      "q2": "س٢",
+      "q3": "س٣",
+      "submittedAt": "تاريخ الإرسال",
+      "exportSettings": "إعدادات التصدير",
+      "exportDesc": "حدد البيانات التي تريد تضمينها في ملف Excel",
+      "includeName": "تضمين الاسم",
+      "includeEmail": "تضمين البريد الإلكتروني",
+      "includeSubmission": "تضمين تاريخ الإرسال",
+      "includeAnswers": "تضمين الإجابات",
+      "fileName": "اسم الملف",
+      "exportExcel": "تصدير إلى Excel",
+      "fileExported": "سيتم تصدير الملف بصيغة Excel (.Xlsx)",
+      "question": "السؤال",
+      "response": "الإجاية"
+    },
+    "createSurvey": {
+      "pageTitle": "إنشاء استبيان",
+      "pageDescription": "أنشئ استبيانًا جديدًا وابدأ في جمع الردود",
+      "btn": "إنشاء استبيان",
+      "form": {
+        "input1": {
+          "label": "العنوان *",
+          "description": "امنح استبيانك عنوانًا واضحًا ووصفًا مناسبًا.",
+          "placeholder": "مثال: استبيان رضا العملاء"
+        },
+        "input2": {
+          "label": "الوصف *",
+          "description": "قدّم وصفًا واضحًا يوضح هدف الاستبيان.",
+          "placeholder": "مثال: ساعدنا على التحسين من خلال مشاركة تجربتك"
+        },
+        "input3": {
+          "label": "الموعد النهائي *",
+          "description": "اختر آخر موعد لاستقبال الردود",
+          "placeholder": "اختر الموعد النهائي"
+        },
+        "uploadTitle": "اسحب وأفلت صورة هنا",
+        "or": "أو",
+        "uploadDescription": "PNG أو JPG أو WEBP (بحد أقصى 1 ميجابايت)",
+        "choose": "اختر ملفًا",
+        "btn": "إنشاء استبيان"
+      }
+    },
+    "surveys": {
+      "header": {
+        "title": "استطلاعاتي",
+        "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
+        "createSurvey": "إنشاء استطلاع",
+        "preview": "معاينة",
+        "edit": "تعديل",
+        "details": "تفاصيل",
+        "deadline": "الموعد النهائي:",
+        "questions": "أسئلة",
+        "search": "بحث عن استبيان",
+        "newest": "الأحدث أولا",
+        "oldest": "الأقدم أولا",
+        "publish": "نشر",
+        "copyLink": "نسخ الرابط",
+        "delete": "حذف"
+      }
     }
   },
   "createResponse": {

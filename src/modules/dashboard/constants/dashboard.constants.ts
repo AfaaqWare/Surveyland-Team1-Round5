@@ -10,7 +10,7 @@ import { ClipboardList, FileText, Send, ChartPie } from "lucide-react";
 export const QUICK_ACTIONS = [
   {
     id: 1,
-    label: "Create Survey",
+    label: "dashboard.stats.createSurvey",
     icon: PlusCircle,
     bgClass: "ds-action-teal-bg",
     iconClass: "ds-action-teal-icon",
@@ -18,7 +18,7 @@ export const QUICK_ACTIONS = [
   },
   {
     id: 2,
-    label: "My Surveys",
+    label: "dashboard.stats.mySurveys",
     icon: NotebookText,
     bgClass: "ds-action-blue-bg",
     iconClass: "ds-action-blue-icon",

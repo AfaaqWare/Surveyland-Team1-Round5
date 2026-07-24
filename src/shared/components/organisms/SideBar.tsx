@@ -16,6 +16,9 @@ import { useGetProfile } from "@/modules/profile/hooks/useGetProfile";
 import { useProfileContext } from "@/providers/ProfileProvider";
 import Images from "../atoms/Images";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
+import { TokenService } from "@/services/tokenService";
+import { successAlert } from "@/shared/utils/sweetAlert";
 
 interface SidebarProps {
   isOpen?: boolean;
@@ -23,6 +26,7 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
+  const t=useTranslations("dashboard.sidebar");
   const [collapsed, setCollapsed] = useState(false);
   const [mounted, setMounted] = useState(false);
   const { data } = useGetProfile();
@@ -31,17 +35,21 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
   useEffect(() => {
     setMounted(true);
   }, []);
+  const handleLogout =() =>{
+    TokenService.removeToken();
+    successAlert(t("loggedOutSuccessfully"));
+  }
 
   const displayImage =
     avatarUrl ??
     (data?.image && !data.image.includes("empty-user") ? data.image : null);
 
   const menu = [
-    { label: "Dashboard", href: "/dashboard", icon: <LayoutDashboard /> },
-    { label: "My Surveys", href: "/surveys", icon: <ClipboardList /> },
-    { label: "Create Survey", href: "/dashboard/create", icon: <PlusSquare /> },
+    { label: t("dashboard"), href: "/dashboard", icon: <LayoutDashboard /> },
+    { label: t("mySurveys"), href: "/surveys", icon: <ClipboardList /> },
+    { label: t("createSurvey"), href: "/dashboard/create", icon: <PlusSquare /> },
     {
-      label: "Responses",
+      label: t("responses"),
       href: "/dashboard/responses",
       icon: <ClipboardList />,
     },
@@ -122,14 +130,15 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
 
       <div className="p-3 border-t ds-bg-form/40 space-y-2 shrink-0">
         <SidebarItem
-          label="profile"
+          label={t("profile")}
           href="/profile"
           icon={<User />}
           collapsed={collapsedState}
         />
         <SidebarItem
-          label="Logout"
-          href="/logout"
+          onClick={handleLogout}
+          label={t("logout")}
+          href="/"
           icon={<LogOut color="red" />}
           collapsed={collapsedState}
           className="text-red-500"
