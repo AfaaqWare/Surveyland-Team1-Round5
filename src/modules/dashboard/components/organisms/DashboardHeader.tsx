@@ -19,6 +19,7 @@ export default function DashboardHeader() {
           variant="primary"
           size="md"
           center={false}
+          className="w-15 h-20 lg:w-50 lg:h-12"
           onClick={() => Router.push("/dashboard/create")}>
           + {t("createSurvey")}
         </Button>

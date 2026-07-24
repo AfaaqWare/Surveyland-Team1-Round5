@@ -8,9 +8,9 @@ export default function AdminActionsGrid() {
   return (
     <div className="ds-bg p-6 rounded-2xl ds-shadow-sm flex flex-col gap-4">
       <Title size="sm" variant="dark" className="font-semibold capitalize">
-        Quick Actions
+        {t("quickActions")}
       </Title>
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 w-full">
         {ADMIN_QUICK_ACTIONS.map((action) => (
           <ActionCard
             key={action.id}
@@ -19,6 +19,7 @@ export default function AdminActionsGrid() {
             bgClass={action.bgClass}
             iconClass={action.iconClass}
             href={action.href}
+            description={action.description}
           />
         ))}
       </div>

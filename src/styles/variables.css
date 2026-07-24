@@ -14,6 +14,7 @@
     --color-primary-250: #f6fbfe;
     --color-light-blue: #e5f7f9;
     --color-simple-blue: #d6ebf4;
+    --color-secondary: #d5d5da;
 
     /* UI Backgrounds */
     --color-bg: #ffffff;
@@ -78,6 +79,7 @@
     --color-light-blue-dark: #c0e9ed;
     --color-primary-200-dark: #a0e4ef;
     --color-simple-blue-dark: #31424c;
+    --color-secondary-dark: #1f2122;
 
     /* Typography */
     --font-sans: "Inter", sans-serif;
@@ -177,6 +179,7 @@
     --color-primary-200: var(--color-primary-200-dark);
     --color-bg-teal-sheer: #0d3d40;
     --color-simple-blue: var(--color-simple-blue-dark);
+    --color-secondary: var(--color-secondary-dark);
 
     /* Borders */
     --color-border-gray: #3a3b3d;
