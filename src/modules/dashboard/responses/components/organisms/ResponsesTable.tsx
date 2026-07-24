@@ -5,6 +5,7 @@ import Text from "@/shared/components/atoms/Text";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export default function ResponsesTable() {
   const t = useTranslations("dashboard.ResponsesTable");
@@ -12,12 +13,14 @@ export default function ResponsesTable() {
     useRecentSurveys();
   const { data: AllResponses, isPending: PendingResponses } =
     useGetAllResponses();
+
   const AllSurveysId = AllSurveysOfUser?.data.map((survey) => survey.id) ?? [];
   const AllResponsesOfUserSurveys =
     AllResponses?.data.filter((response) =>
       AllSurveysId.includes(response.surveyId),
     ) ?? [];
   AllResponsesOfUserSurveys.reverse();
+
   const [currentPage, setCurrentPage] = useState(1);
   const responsesPerPage = 5;
   const startIndex = (currentPage - 1) * responsesPerPage;
@@ -31,11 +34,24 @@ export default function ResponsesTable() {
   );
 
   if (PendingResponses || PendingSurveys) {
-    return <div>{t("loading")}</div>;
+    return (
+      <div className="flex items-center justify-center py-16 ds-text-secondary text-sm">
+        {t("loading")}
+      </div>
+    );
   }
+
+  if (AllResponsesOfUserSurveys.length === 0) {
+    return (
+      <div className="flex flex-col items-center justify-center gap-2 py-16 rounded-xl border ds-bg">
+        <Text className="ds-text-secondary text-sm">{t("noResponses")}</Text>
+      </div>
+    );
+  }
+
   return (
-    <div>
-      {/* Columns Name */}
+    <div className="flex flex-col gap-4">
+      {/* Table */}
       <div className="overflow-x-auto rounded-xl border ds-bg">
         <table className="w-full min-w-250 border-separate border-spacing-y-2">
           <thead className="ds-bg-secondary">
@@ -61,7 +77,6 @@ export default function ResponsesTable() {
               </th>
             </tr>
           </thead>
-          {/* Table Content */}
           <tbody>
             {paginatedResponses.map((response, index) => (
               <ResponsesRow
@@ -73,9 +88,10 @@ export default function ResponsesTable() {
           </tbody>
         </table>
       </div>
-      {/* Page Information */}
-      <div className="flex justify-between items-center mt-6">
-        <Text className="text-sm text-gray-500">
+
+      {/* Pagination */}
+      <div className="flex flex-col sm:flex-row justify-between items-center gap-3">
+        <Text className="text-xs ds-text-secondary px-2">
           {t("showing", {
             from: startIndex + 1,
             to: Math.min(endIndex, AllResponsesOfUserSurveys.length),
@@ -83,27 +99,36 @@ export default function ResponsesTable() {
           })}
         </Text>
 
-        <div className="flex gap-2">
-          <button
-            disabled={currentPage === 1}
-            onClick={() => setCurrentPage((prev) => prev - 1)}
-            className="border rounded px-3 py-1"
-          >
-            {"<"}
-          </button>
+          <div className="flex items-center gap-1.5 px-4">
+            <button
+              disabled={currentPage === 1}
+              onClick={() => setCurrentPage((prev) => prev - 1)}
+              aria-label="Previous page"
+              className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
+              <ChevronLeft size={16} />
+            </button>
 
-          <button className="border rounded-md px-4 py-1 ds-text-white ds-bg-primary">
-            {currentPage}
-          </button>
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
+              <button
+                key={page}
+                onClick={() => setCurrentPage(page)}
+                className={`w-8 h-8 rounded-md text-sm font-medium transition-colors ${
+                  page === currentPage
+                    ? "ds-bg-primary ds-text-white"
+                    : "border ds-text-secondary hover:ds-bg-secondary"
+                }`}>
+                {page}
+              </button>
+            ))}
 
-          <button
-            disabled={currentPage === totalPages}
-            onClick={() => setCurrentPage((prev) => prev + 1)}
-            className="border rounded px-3 py-1"
-          >
-            {">"}
-          </button>
-        </div>
+            <button
+              disabled={currentPage === totalPages}
+              onClick={() => setCurrentPage((prev) => prev + 1)}
+              aria-label="Next page"
+              className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
+              <ChevronRight size={16} />
+            </button>
+          </div>
       </div>
     </div>
   );

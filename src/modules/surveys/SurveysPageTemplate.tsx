@@ -67,7 +67,7 @@ export default function SurveysPageTemplate() {
   const totalPages = Math.ceil(filteredSurveys.length / ITEMS_PER_PAGE);
 
   return (
-    <div className="flex flex-col gap-6 pt-6">
+    <div className="flex flex-col gap-6 p-4">
       {/* header */}
       <SurveysHeader />
       

@@ -21,10 +21,10 @@ export default function HeaderDashboard({
 }: Props) {
   const t = useTranslations();
   return (
-    <div className="my-10">
+    <div className="my-5">
       <div className="flex flex-col md:flex-row justify-between">
         <div className="mb-4">
-          <Title size="md">{t(title)}</Title>
+          <Title size="lg">{t(title)}</Title>
           <Text className="mt-2">{t(text)}</Text>
         </div>
 

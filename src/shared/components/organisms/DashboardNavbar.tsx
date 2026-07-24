@@ -81,16 +81,6 @@ export default function DashboardNavbar({
           <div className="hidden md:block">
             <ThemeToggle />
           </div>
-
-          <Button
-            variant="ghost"
-            center={false}
-            size="sm"
-            className="relative p-2 rounded-full hover:ds-bg-form">
-            <Bell size={20} className="ds-text-secondary" />
-            <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full" />
-          </Button>
-
           {!showSidebar && (
             <div className="relative">
               <Button

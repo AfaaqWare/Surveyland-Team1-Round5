@@ -24,30 +24,6 @@ export const QUICK_ACTIONS = [
     iconClass: "ds-action-blue-icon",
     href: "/dashboard/surveys",
   },
-  {
-    id: 3,
-    label: "View Analytics",
-    icon: Share2,
-    bgClass: "ds-action-green-bg",
-    iconClass: "ds-action-green-icon",
-    href: "/dashboard/analytics",
-  },
-  {
-    id: 4,
-    label: "Share Survey",
-    icon: CirclePlus,
-    bgClass: "ds-action-purple-bg",
-    iconClass: "ds-action-purple-icon",
-    href: "/dashboard/share",
-  },
-  {
-    id: 5,
-    label: "All Users",
-    icon: CirclePlus,
-    bgClass: "ds-action-purple-bg",
-    iconClass: "ds-action-purple-icon",
-    href: "/dashboard/users",
-  },
 ];
 
 export const STATS_OVERVIEW_COLORS: Record<string, string> = {
