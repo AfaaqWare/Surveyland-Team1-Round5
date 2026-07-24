@@ -7,7 +7,7 @@ interface Prop{
 
 export default function EditSurveyForm({surveyId}:Prop){
     return(
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col ">
             <EditHeader/>
             <EditForm surveyId={surveyId}/>
         </div>

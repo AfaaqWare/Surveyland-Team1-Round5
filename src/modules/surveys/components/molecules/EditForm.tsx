@@ -14,7 +14,7 @@ interface Prop {
   surveyId: string;
 }
 export default function EditForm({ surveyId }: Prop) {
-    const { successAlert, errorAlert } = useAlerts();
+  const { successAlert, errorAlert } = useAlerts();
   const t = useTranslations();
   const { mutate, isPending } = useUpdateSurvey();
   const { data, isPending: isPendingImage } = useGetSurveyById({ surveyId });
@@ -62,10 +62,9 @@ export default function EditForm({ surveyId }: Prop) {
   return (
     <form
       onSubmit={handleSubmit}
-      className="ds-p-lg w-full flex flex-col gap-8"
-    >
+      className="ds-p-lg w-full flex flex-col gap-4">
       {/* Form */}
-      <div className="w-full flex flex-col lg:flex-row lg:items-center lg:justify-between">
+      <div className="w-full flex flex-col lg:flex-row lg:items-start gap-4">
         {/* Form Content */}
         <div className="w-full lg:w-3/5 ds-bg flex flex-col gap-6 p-4.5 rounded-md">
           {/* Title */}
@@ -131,8 +130,7 @@ export default function EditForm({ surveyId }: Prop) {
               className="ds-border-gray p-2 rounded-md"
               name="status"
               value={formInputs.status}
-              onChange={handleChange}
-            >
+              onChange={handleChange}>
               <option value="draft">🟡 Draft</option>
               <option value="published">🟢 Published</option>
               <option value="closed">🔴 Closed</option>
@@ -178,8 +176,7 @@ export default function EditForm({ surveyId }: Prop) {
           }
           size="sm"
           variant="outline1"
-          className="ds-border-sm w-25 lg:w-34 h-9"
-        >
+          className="ds-border-sm w-25 lg:w-34 h-9">
           {t("dashboard.editSurvey.cancel")}
         </Button>
         <Button
@@ -191,8 +188,7 @@ export default function EditForm({ surveyId }: Prop) {
           }
           size="sm"
           variant="primary"
-          className="w-35 lg:w-45 h-9"
-        >
+          className="w-35 lg:w-45 h-9">
           {isPending ? (
             t("dashboard.editSurvey.loading")
           ) : (

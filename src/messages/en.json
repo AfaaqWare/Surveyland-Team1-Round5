@@ -655,7 +655,7 @@
       "subdeadline": "Choose the last date of receiving responses",
       "status": "Status",
       "substatus": "Set the Currnet status of your survey",
-      "image": "Image",
+      "image": "Deadline",
       "subimage": "This image will be displayed on your survey page",
       "cancel": "Cancel",
       "save": "Save Changes",
