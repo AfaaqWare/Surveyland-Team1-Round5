@@ -18,13 +18,14 @@ export default function ActivityItem({ survey }: ActivityItemProps) {
           bgClass={"ds-bg-icon-activity"}
           iconClass={"ds-text-white"}
         />
-        <SurveyTitle survey={survey} />
+        <SurveyTitle title={survey.title} updatedAt={survey.updatedAt} />
       </div>
       <Text
         size="xs"
         variant="secondary"
         center={false}
-        className="shrink-0 font-medium mr-3 mb-3">
+        className="shrink-0 font-medium mr-3 mb-3"
+      >
         {timeAgoShort(survey.updatedAt)}
       </Text>
     </div>

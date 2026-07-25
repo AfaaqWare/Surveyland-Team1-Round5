@@ -1,23 +1,25 @@
-import { Survey } from "@/modules/surveys/api/survey.api";
 import StatusBadge from "@/modules/surveys/components/atoms/StatusBadge";
 import CountLabel from "@/modules/dashboard/components/atoms/CountLabel";
 import SurveyTitle from "@/modules/dashboard/components/molecules/SurveyTitle";
 import Text from "@/shared/components/atoms/Text";
 
 interface AdminSurveyRowProps {
-  survey: Survey;
+  title: string;
+  status: "open" | "draft" | "published" | "closed";
+  updatedAt: string;
+  responsesCount: number;
   bgClass: string;
   iconClass: string;
   icon: React.ElementType;
-  totalResponses: number;
 }
 
 export default function AdminSurveyRow({
-
-  survey,
-  totalResponses,
+  title,
+  status,
+  updatedAt,
+  responsesCount,
 }: AdminSurveyRowProps) {
-  const formattedDate = new Date(survey.updatedAt).toLocaleDateString("en-US", {
+  const formattedDate = new Date(updatedAt).toLocaleDateString("en-US", {
     month: "short",
     day: "numeric",
     year: "numeric",
@@ -26,13 +28,13 @@ export default function AdminSurveyRow({
   return (
     <div className="flex items-center w-full py-3 border-b border-gray-100 dark:border-gray-800 last:border-0">
       <div className="flex items-center gap-3 w-[30%]">
-        <SurveyTitle survey={survey} />
+        <SurveyTitle title={title} updatedAt={updatedAt} />
       </div>
       <div className="w-[25%] flex justify-center">
-        <StatusBadge status={survey.status} />
+        <StatusBadge status={status} />
       </div>
       <div className="w-[20%] flex justify-center">
-        <CountLabel count={totalResponses} label="Responses" />
+        <CountLabel count={responsesCount} label="Responses" />
       </div>
       <div className="w-[25%] flex justify-end mr-2">
         <Text size="xs" variant="dark" center={false}>

@@ -9,16 +9,12 @@ import SurveyRow from "../molecules/SurveyRow";
 import { SURVEY_STATUS_ICON_STYLES } from "../../constants/dashboard.constants";
 import Skeleton from "@/shared/components/atoms/Skeleton";
 import ListRowSkeleton from "../molecules/ListRowSkeleton";
+import useGetAllResponses from "../../hooks/useGetAllResponses";
 
-interface RecentSurveysTableProps {
-  totalResponses: number;
-}
-
-export default function RecentSurveysTable({
-  totalResponses,
-}: RecentSurveysTableProps) {
+export default function RecentSurveysTable() {
   const { data, isLoading } = useRecentSurveys();
   const t = useTranslations("dashboard.recentSurveys");
+  const { data: AllResponses } = useGetAllResponses();
 
   if (isLoading)
     return (
@@ -35,6 +31,15 @@ export default function RecentSurveysTable({
       </div>
     );
   const recent = [...(data?.data ?? [])].reverse().slice(0, 4);
+  const RecentSurveysًWithResponsesCount = recent.map((survey) => ({
+    surveyId: survey.id,
+    title: survey.title,
+    status: survey.status,
+    updatedAt: survey.updatedAt,
+    responsesCount: AllResponses?.data.filter(
+      (response) => response.surveyId === survey.id,
+    ).length,
+  }));
 
   return (
     <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
@@ -43,7 +48,8 @@ export default function RecentSurveysTable({
           size="sm"
           variant="dark"
           center={false}
-          className="font-semibold capitalize">
+          className="font-semibold capitalize"
+        >
           {t("title")}
         </Title>
         <Button
@@ -51,7 +57,8 @@ export default function RecentSurveysTable({
           size="sm"
           center={false}
           tag="link"
-          href="/dashboard/surveys">
+          href="/dashboard/surveys"
+        >
           {t("viewAll")}
         </Button>
       </div>
@@ -61,16 +68,18 @@ export default function RecentSurveysTable({
             No surveys yet
           </Text>
         ) : (
-          recent.map((survey) => {
+          RecentSurveysًWithResponsesCount.map((survey) => {
             const iconProps = SURVEY_STATUS_ICON_STYLES[survey.status];
             return (
               <SurveyRow
-                key={survey.id}
-                survey={survey}
+                key={survey.surveyId}
+                title={survey.title}
+                status={survey.status}
+                updatedAt={survey.updatedAt}
                 icon={iconProps.icon}
                 bgClass={iconProps.bgClass}
                 iconClass={iconProps.iconClass}
-                totalResponses={totalResponses}
+                responsesCount={survey.responsesCount ?? 0}
               />
             );
           })

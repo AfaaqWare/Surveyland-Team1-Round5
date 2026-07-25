@@ -14,20 +14,20 @@ export default function RecentActivityList() {
   const { data, isLoading } = useRecentSurveys();
   const t = useTranslations("dashboard.recentSurveys");
 
-if (isLoading)
-  return (
-    <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
-      <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-3">
-        <Skeleton className="h-5 w-32" />
-        <Skeleton className="h-8 w-16 rounded-lg" />
+  if (isLoading)
+    return (
+      <div className="ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
+        <div className="flex justify-between items-center border-b border-gray-100 dark:border-gray-800 pb-3">
+          <Skeleton className="h-5 w-32" />
+          <Skeleton className="h-8 w-16 rounded-lg" />
+        </div>
+        <div className="flex flex-col">
+          {Array.from({ length: 3 }).map((_, i) => (
+            <ListRowSkeleton key={i} rightSlot="timestamp" />
+          ))}
+        </div>
       </div>
-      <div className="flex flex-col">
-        {Array.from({ length: 3 }).map((_, i) => (
-          <ListRowSkeleton key={i} rightSlot="timestamp" />
-        ))}
-      </div>
-    </div>
-  );
+    );
   const recent = [...(data?.data ?? [])].reverse().slice(0, 3) ?? [];
 
   return (
@@ -37,7 +37,8 @@ if (isLoading)
           size="sm"
           variant="dark"
           center={false}
-          className="font-semibold capitalize">
+          className="font-semibold capitalize"
+        >
           {t("title")}
         </Title>
         <Button
@@ -45,7 +46,8 @@ if (isLoading)
           size="sm"
           center={false}
           tag="link"
-          href="/dashboard/surveys">
+          href="/dashboard/surveys"
+        >
           {t("viewAll")}
         </Button>
       </div>
@@ -56,12 +58,7 @@ if (isLoading)
           </Text>
         ) : (
           recent.map((survey) => {
-            return (
-              <ActivityItem
-                key={survey.id}
-                survey={survey}
-              />
-            );
+            return <ActivityItem key={survey.id} survey={survey} />;
           })
         )}
       </div>

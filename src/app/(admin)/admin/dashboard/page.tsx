@@ -28,9 +28,7 @@ export default function AdminDashboardPage() {
           />
         </div>
         <div className="lg:col-span-3">
-          <AdminRecentSurveysTable
-            totalResponses={adminDashboardStats.totalResponses}
-          />
+          <AdminRecentSurveysTable />
         </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">

@@ -11,6 +11,7 @@ import { getAllResponses } from "@/modules/dashboard/api/getResponses";
 import { getAllSurveys } from "@/modules/surveys/api/survey.api";
 import AdminResponseRow from "../molecules/AdminResponseRow";
 import AdminColumnsTitle from "../molecules/AdminColumnsTitle";
+import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
 
 export default function AdminRecentResponsesList() {
   const t = useTranslations("dashboard.recentSurveys");
@@ -43,6 +44,7 @@ export default function AdminRecentResponsesList() {
     );
 
   const recent = [...(responsesData?.data ?? [])].reverse().slice(0, 4);
+
   const getSurveyTitle = (surveyId: string) => {
     return (
       surveysData?.data.find((s) => s.id === surveyId)?.title ??
@@ -89,6 +91,7 @@ export default function AdminRecentResponsesList() {
               <AdminResponseRow
                 key={response.id}
                 response={response}
+                // surveyId={response.surveyId}
                 surveyTitle={getSurveyTitle(response.surveyId)}
               />
             ))}

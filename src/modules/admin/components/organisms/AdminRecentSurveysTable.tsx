@@ -10,16 +10,12 @@ import Skeleton from "@/shared/components/atoms/Skeleton";
 import ListRowSkeleton from "@/modules/dashboard/components/molecules/ListRowSkeleton";
 import AdminSurveyRow from "../molecules/AdminSurveyRow";
 import AdminColumnsTitle from "../molecules/AdminColumnsTitle";
+import useGetAllResponses from "@/modules/dashboard/hooks/useGetAllResponses";
 
-interface AdminRecentSurveysTableProps {
-  totalResponses: number;
-}
-
-export default function AdminRecentSurveysTable({
-  totalResponses,
-}: AdminRecentSurveysTableProps) {
+export default function AdminRecentSurveysTable() {
   const { data, isLoading } = useRecentSurveys();
   const t = useTranslations("dashboard.recentSurveys");
+  const { data: AllResponses } = useGetAllResponses();
 
   if (isLoading)
     return (
@@ -35,8 +31,17 @@ export default function AdminRecentSurveysTable({
         </div>
       </div>
     );
-
-  const recent = data?.data.slice(0, 4) ?? [];
+  console.log(data?.data);
+  const recent = [...(data?.data ?? [])].reverse().slice(0, 4);
+  const RecentSurveysًWithResponsesCount = recent.map((survey) => ({
+    surveyId: survey.id,
+    title: survey.title,
+    status: survey.status,
+    updatedAt: survey.updatedAt,
+    responsesCount: AllResponses?.data.filter(
+      (response) => response.surveyId === survey.id,
+    ).length,
+  }));
 
   return (
     <div className="overflow-x-auto ds-bg rounded-2xl ds-shadow-sm p-6 flex flex-col gap-4">
@@ -73,16 +78,18 @@ export default function AdminRecentSurveysTable({
               fourthCol="dashboard.recentSurveys.updatedAt"
               widths={{ w1: "30%", w2: "25%", w3: "20%", w4: "25%" }}
             />
-            {recent.map((survey) => {
+            {RecentSurveysًWithResponsesCount.map((survey) => {
               const iconProps = SURVEY_STATUS_ICON_STYLES[survey.status];
               return (
                 <AdminSurveyRow
-                  key={survey.id}
-                  survey={survey}
+                  key={survey.surveyId}
+                  title={survey.title}
+                  status={survey.status}
+                  updatedAt={survey.updatedAt}
                   icon={iconProps.icon}
                   bgClass={iconProps.bgClass}
                   iconClass={iconProps.iconClass}
-                  totalResponses={totalResponses}
+                  responsesCount={survey.responsesCount ?? 0}
                 />
               );
             })}
