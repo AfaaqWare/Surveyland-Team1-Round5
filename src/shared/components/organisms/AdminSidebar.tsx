@@ -18,6 +18,8 @@ import { useTranslations } from "next-intl";
 import { useGetProfile } from "@/modules/profile/hooks/useGetProfile";
 import { useProfileContext } from "@/providers/ProfileProvider";
 import Images from "../atoms/Images";
+import { TokenService } from "@/services/tokenService";
+import { successAlert } from "@/shared/utils/sweetAlert";
 
 interface AdminSidebarProps {
   isOpen?: boolean;
@@ -32,6 +34,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const { avatarUrl } = useProfileContext();
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
   }, []);
   const handleLogout = () => {
@@ -66,14 +69,14 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         {
           icon: <SquarePen />,
           label: t("draftSurveys"),
-          route: "/draft-surveys",
+          route: "/surveys?filter=Draft"
         },
         {
           icon: <Send />,
           label: t("publishedSurveys"),
-          route: "/published-surveys",
+          route: "/surveys?filter=Published",
         },
-        { icon: <Lock />, label: t("closedSurveys"), route: "/closed-surveys" },
+        { icon: <Lock />, label: t("closedSurveys"), route: "/surveys?filter=Closed" },
       ],
     },
     {
@@ -84,7 +87,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
           label: t("responses"),
           route: "/dashboard/responses",
         },
-        { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
+        // { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
       ],
     },
   ];

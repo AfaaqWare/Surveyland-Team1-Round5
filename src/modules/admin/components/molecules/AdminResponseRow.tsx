@@ -1,15 +1,19 @@
 import Text from "@/shared/components/atoms/Text";
 import { SurveyResponse } from "@/modules/dashboard/types/dashboard.types";
+// import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
 
 interface AdminResponseRowProps {
   response: SurveyResponse;
+  // surveyId: string;
   surveyTitle: string;
 }
 
 export default function AdminResponseRow({
   response,
-  surveyTitle,
+  surveyTitle
+  // surveyId,
 }: AdminResponseRowProps) {
+  // const { data: SurveyDetails } = useGetSurveyById({ surveyId });
   const initials = response.respondentName
     .split(" ")
     .map((n) => n[0])
@@ -31,8 +35,10 @@ export default function AdminResponseRow({
           size="sm"
           variant="dark"
           center={false}
-          className="font-medium truncate">
+          className="font-medium truncate"
+        >
           {surveyTitle}
+          {/* {SurveyDetails?.title} */}
         </Text>
       </div>
       <div className="w-[25%] flex items-center gap-2">
@@ -41,7 +47,8 @@ export default function AdminResponseRow({
             size="xs"
             variant="dark"
             center={true}
-            className="font-semibold">
+            className="font-semibold"
+          >
             {initials}
           </Text>
         </div>
@@ -49,7 +56,8 @@ export default function AdminResponseRow({
           size="sm"
           variant="dark"
           center={false}
-          className="font-medium truncate">
+          className="font-medium truncate"
+        >
           {response.respondentName}
         </Text>
       </div>
@@ -57,8 +65,9 @@ export default function AdminResponseRow({
         <Text
           size="sm"
           variant="secondary"
-          center={false}
-          className="truncate font-medium">
+          center={true}
+          className="truncate font-medium"
+        >
           {preview}
         </Text>
       </div>

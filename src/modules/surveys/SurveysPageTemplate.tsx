@@ -15,6 +15,7 @@ export default function SurveysPageTemplate() {
   const { surveys, isLoading, isError } = useSurveys();
 
   const [activeFilter, setActiveFilter] = useState("All");
+ 
   const [searchQuery, setSearchQuery] = useState("");
   const [sortOrder, setSortOrder] = useState("newest");
 
@@ -63,6 +64,7 @@ export default function SurveysPageTemplate() {
   }, [surveys, activeFilter, searchQuery, sortOrder]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setCurrentPage(1);
   }, [activeFilter, searchQuery, sortOrder]);
 
