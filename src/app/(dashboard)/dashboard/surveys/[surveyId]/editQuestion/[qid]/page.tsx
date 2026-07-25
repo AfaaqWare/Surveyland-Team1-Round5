@@ -13,7 +13,7 @@ export default async function Page({ params }: PageProps) {
   const { surveyId, qid } = await params;
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 p-5">
       <SurveyQuestionsHeader surveyId={surveyId} />
       <div className="flex gap-8">
         <QuestionForm />
