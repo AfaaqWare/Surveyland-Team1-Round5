@@ -54,7 +54,7 @@ export default function ResponsesTable() {
       {/* Table */}
       <div className="overflow-x-auto rounded-xl border ds-bg">
         <table className="w-full min-w-250 border-separate border-spacing-y-2">
-          <thead className="ds-bg-secondary">
+          <thead className="border-b border-ds-border">
             <tr className="text-left ds-text-secondary ds-text-sm">
               <th className="px-3 md:px-6 py-4 font-medium text-center">ID</th>
               <th className="px-3 md:px-6 py-4 font-medium text-start">

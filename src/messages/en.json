@@ -771,6 +771,24 @@
       "mcq": "MCQ",
       "lastUpdated": "Last Updated"
     },
+    "editQuestion": {
+      "title": "Edit Question",
+      "editingQuestion": "Edit Question #{number}",
+      "questionType": "Question Type",
+      "mcq": "Multiple Choice (MCQ)",
+      "textQuestion": "Text Question",
+      "questionText": "Question Text",
+      "questionTextPlaceholder": "What's your favourite language?",
+      "choices": "Choices",
+      "choicePlaceholder": "Choice {number}",
+      "removeChoice": "Remove choice {number}",
+      "addChoice": "Add Choice",
+      "required": "Required",
+      "updateQuestion": "Update Question",
+      "updating": "Updating...",
+      "updatedSuccessfully": "Question updated successfully",
+      "failedToUpdate": "Something went wrong"
+    },
     "responses": {
       "title": "Responses",
       "view": "View and manage all survey submissions"

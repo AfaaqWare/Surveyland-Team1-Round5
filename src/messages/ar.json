@@ -670,6 +670,24 @@
       "showing": "عرض {from} إلى {to} من أصل {total} مستخدم",
       "loading": "جار التحميل..."
     },
+    "editQuestion": {
+      "title": "تعديل السؤال",
+      "editingQuestion": "تعديل السؤال #{number}",
+      "questionType": "نوع السؤال",
+      "mcq": "اختيار من متعدد",
+      "textQuestion": "سؤال نصي",
+      "questionText": "نص السؤال",
+      "questionTextPlaceholder": "ما هي لغتك المفضلة؟",
+      "choices": "الخيارات",
+      "choicePlaceholder": "خيار {number}",
+      "removeChoice": "حذف الخيار {number}",
+      "addChoice": "إضافة خيار",
+      "required": "مطلوب",
+      "updateQuestion": "تحديث السؤال",
+      "updating": "جارٍ التحديث...",
+      "updatedSuccessfully": "تم تحديث السؤال بنجاح",
+      "failedToUpdate": "حدث خطأ ما"
+    },
     "editRole": {
       "title": "تعديل دور المستخدم",
       "description": "حدّث دور المستخدم والصلاحيات الخاصة به.",
