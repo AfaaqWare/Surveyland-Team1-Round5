@@ -10,6 +10,7 @@ export function useDeleteQuestion() {
     options: {
       onSuccess: () => {
         queryClient.invalidateQueries({ queryKey: ["questions"] });
+        queryClient.invalidateQueries({ queryKey: ["survey"] });
       },
     },
   });

@@ -686,7 +686,12 @@
       "updateQuestion": "تحديث السؤال",
       "updating": "جارٍ التحديث...",
       "updatedSuccessfully": "تم تحديث السؤال بنجاح",
-      "failedToUpdate": "حدث خطأ ما"
+      "failedToUpdate": "حدث خطأ ما",
+      "editQuestion": "تعديل السؤال",
+      "updateSucceeded": "تم تحديث السؤال بنجاح",
+      "updateFailed": "فشل تحديث السؤال",
+      "questionId": "معرّف السؤال",
+      "cancel": "إلغاء"
     },
     "editRole": {
       "title": "تعديل دور المستخدم",

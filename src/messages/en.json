@@ -787,7 +787,12 @@
       "updateQuestion": "Update Question",
       "updating": "Updating...",
       "updatedSuccessfully": "Question updated successfully",
-      "failedToUpdate": "Something went wrong"
+      "failedToUpdate": "Something went wrong",
+      "editQuestion": "Edit Question",
+      "updateSucceeded": "Question Is Updated Successfully",
+      "updateFailed": "Question Is Failed To Update",
+      "questionId": "Question ID",
+      "cancel": "Cancel"
     },
     "responses": {
       "title": "Responses",
