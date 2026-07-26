@@ -3,12 +3,11 @@
 import {
   Users,
   ClipboardList,
-  SquarePen,
-  Send,
-  Lock,
+  ClockCheck,
   ChartPie,
   User,
   LogOut,
+  PlusSquare,
 } from "@/assets/icons/icons";
 import { Menu, X, UserRound } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -34,6 +33,7 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const { avatarUrl } = useProfileContext();
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
   }, []);
 
@@ -51,6 +51,12 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       label: t("userMagagement"),
       children: [
         { icon: <Users />, label: t("dashboard"), route: "/admin/dashboard" },
+        ,
+        {
+          icon: <ClockCheck />,
+          label: t("rolesPermission"),
+          route: "/admin/dashboard/manageUsers",
+        },
       ],
     },
     {
@@ -58,20 +64,25 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       children: [
         { icon: <ClipboardList />, label: t("allSurveys"), route: "/surveys" },
         {
-          icon: <SquarePen />,
-          label: t("draftSurveys"),
-          route: "/surveys?filter=draft",
+          icon: <PlusSquare />,
+          label: t("createSurvey"),
+          route: "/dashboard/create",
         },
-        {
-          icon: <Send />,
-          label: t("publishedSurveys"),
-          route: "/surveys?filter=published",
-        },
-        {
-          icon: <Lock />,
-          label: t("closedSurveys"),
-          route: "/surveys?filter=closed",
-        },
+        // {
+        //   icon: <SquarePen />,
+        //   label: t("draftSurveys"),
+        //   route: "/surveys?filter=draft",
+        // },
+        // {
+        //   icon: <Send />,
+        //   label: t("publishedSurveys"),
+        //   route: "/surveys?filter=published",
+        // },
+        // {
+        //   icon: <Lock />,
+        //   label: t("closedSurveys"),
+        //   route: "/surveys?filter=closed",
+        // },
       ],
     },
     {
@@ -95,12 +106,14 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             collapsedState
               ? "flex-col items-center gap-3"
               : "items-center justify-between",
-          )}>
+          )}
+        >
           <div
             className={cn(
               "flex items-center gap-3 min-w-0",
               collapsedState && "flex-col",
-            )}>
+            )}
+          >
             {mounted && displayImage ? (
               <Images
                 src={displayImage}
@@ -131,7 +144,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             <button
               onClick={onClose}
               className="ds-text-secondary shrink-0 hover:ds-text-primary transition-colors"
-              aria-label="Close sidebar">
+              aria-label="Close sidebar"
+            >
               <X size={20} />
             </button>
           ) : (
@@ -140,7 +154,8 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
               className="ds-text-secondary shrink-0 hover:ds-text-primary transition-colors"
               aria-label={
                 collapsedState ? "Expand sidebar" : "Collapse sidebar"
-              }>
+              }
+            >
               <Menu size={20} />
             </button>
           )}
@@ -156,10 +171,10 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
               )}
               {item.children.map((child) => (
                 <SidebarItem
-                  key={child.route}
-                  label={child.label}
-                  href={child.route}
-                  icon={child.icon}
+                  key={child?.route}
+                  label={child?.label ?? ""}
+                  href={child?.route ?? ""}
+                  icon={child?.icon}
                   collapsed={collapsedState}
                 />
               ))}
@@ -194,13 +209,14 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         className={cn(
           "hidden md:flex sticky top-20 ds-bg flex-col justify-between transition-all duration-200 h-[calc(100vh-5rem)]",
           collapsed ? "w-20" : "w-60",
-        )}>
+        )}
+      >
         {content(collapsed, false)}
       </aside>
 
       {/* Mobile overlay + drawer */}
       <div
-        className={`fixed inset-0 z-[60] bg-black/40 transition-opacity md:hidden ${
+        className={`fixed inset-0 z-60 bg-black/40 transition-opacity md:hidden ${
           isOpen
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none"
@@ -208,9 +224,10 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         onClick={onClose}
       />
       <aside
-        className={`fixed top-0 left-0 z-[70] w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
+        className={`fixed top-0 left-0 z-70 w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
         ${isOpen ? "translate-x-0" : "-translate-x-full"}
-        `}>
+        `}
+      >
         {content(false, true)}
       </aside>
     </>

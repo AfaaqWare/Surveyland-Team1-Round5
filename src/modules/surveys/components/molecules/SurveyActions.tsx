@@ -1,5 +1,5 @@
 import Button from "@/shared/components/atoms/Button";
-import { Eye, Pencil, Share2, PanelLeftOpen } from "lucide-react";
+import { Eye, Pencil, PanelLeftOpen } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 interface Props {

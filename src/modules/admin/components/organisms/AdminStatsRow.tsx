@@ -7,6 +7,9 @@ import { AdminDashboardStats } from "../../types/admin.types";
 import { useMemo } from "react";
 import Skeleton from "@/shared/components/atoms/Skeleton";
 import { ADMIN_STAT_CARDS } from "../../constants/admin.constants";
+import { useRecentSurveys } from "@/modules/dashboard/hooks/useRecentSurveys";
+import useGetAllResponses from "@/modules/dashboard/hooks/useGetAllResponses";
+import { Survey } from "@/modules/surveys/api/survey.api";
 
 interface AdminStatsRowProps {
   adminDashboardStats: AdminDashboardStats;
@@ -20,6 +23,17 @@ export default function AdminStatsRow({
   isError,
 }: AdminStatsRowProps) {
   const t = useTranslations();
+  const { data: surveys } = useRecentSurveys();
+  const { data: responses } = useGetAllResponses();
+  const AllResponsesOfAdminSurveys = useMemo(() => {
+    const SurveysId = surveys?.data.map((survey: Survey) => survey.id) ?? [];
+
+    const responsesOfAdminSurveys =
+      responses?.data.filter((response) =>
+        SurveysId.includes(response.surveyId),
+      ) ?? [];
+    return [...responsesOfAdminSurveys].reverse();
+  }, [surveys, responses]);
 
   const cards = useMemo(
     () => [
@@ -45,10 +59,10 @@ export default function AdminStatsRow({
         ...ADMIN_STAT_CARDS.find((card) => card.id === "totalResponses")!,
         label: t("dashboard.stats.totalResponses"),
         subtitle: t("dashboard.stats.totalResponsesSubtitle"),
-        value: adminDashboardStats.totalResponses,
+        value: AllResponsesOfAdminSurveys.length,
       },
     ],
-    [adminDashboardStats, t],
+    [adminDashboardStats, t, AllResponsesOfAdminSurveys],
   );
 
   if (isLoading)

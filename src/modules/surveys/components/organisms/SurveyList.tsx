@@ -36,7 +36,6 @@ export default function SurveyList() {
           survey={survey}
           onPreview={() => console.log("preview", survey.id)}
           onEdit={() => console.log("edit", survey.id)}
-          onShare={() => console.log("share", survey.id)}
           onPublish={() => console.log("publish", survey.id)}
           onCopyLink={() => console.log("copy link", survey.id)}
           onDelete={() => console.log("delete", survey.id)}

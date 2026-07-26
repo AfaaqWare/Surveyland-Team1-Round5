@@ -106,6 +106,7 @@ export default function QuestionsList({
                   {question.type === "textarea" ? (
                     <textarea
                       placeholder={t("dashboard.addQuestion.writeAnswer")}
+                      readOnly
                       className="w-full h-29 ds-border-gray p-2 rounded-md text-xs outline-none"
                     />
                   ) : (

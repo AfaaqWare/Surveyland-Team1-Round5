@@ -949,7 +949,10 @@
     "respondentNamePlaceholder": "أدخل اسم المجيب",
     "reset": "إعادة تعيين",
     "saveChanges": "حفظ التغييرات",
-    "saving": "جارٍ الحفظ..."
+    "saving": "جارٍ الحفظ...",
+    "title": "تفاصيل الرد",
+    "description": "اعرض التفاصيل الكاملة لهذا الرد",
+    "edit": "عرض و تعديل"
   },
   "alerts": {
     "successTitle": "تم بنجاح!",

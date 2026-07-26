@@ -38,6 +38,7 @@ export default function SurveysPageTemplate() {
 
    useEffect(() => {
      const urlFilter = searchParams.get("filter") ?? "all";
+     // eslint-disable-next-line react-hooks/set-state-in-effect
      setActiveFilter(urlFilter);
    }, [searchParams]);
 

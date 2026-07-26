@@ -8,7 +8,7 @@ import { useTranslations } from "next-intl";
 
 export default function AddCoverBtn() {
   const fileInputRef = useRef<HTMLInputElement>(null);
-  const [file, setFile] = useState();
+  const [file, setFile] = useState<File | undefined>(undefined);
   const t = useTranslations();
 
   const handleButtonClick = () => {
@@ -16,15 +16,13 @@ export default function AddCoverBtn() {
   };
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-    setFile(event.target.files?.[0]);
+    const selectedFile = event.target.files?.[0];
 
-    if (file) {
-      console.log(file);
-      // TODO: upload logic here
+    if (!selectedFile) return;
 
-      // reset file
-      setFile({});
-    }
+    setFile(selectedFile);
+
+    console.log(selectedFile);
   };
   return (
     <>

@@ -988,7 +988,10 @@
     "respondentNamePlaceholder": "Enter respondent name",
     "reset": "Reset",
     "saveChanges": "Save Changes",
-    "saving": "Saving..."
+    "saving": "Saving...",
+    "title": "Response Details",
+    "description": "View the complete details of this response",
+    "edit": "View And Edit"
   },
   "alerts": {
     "successTitle": "Success!",

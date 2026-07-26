@@ -48,12 +48,11 @@ export default function SignupForm() {
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (!isFormValid) return;
-
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     const { confirmPassword, ...signupData } = form;
-
     mutate(signupData, {
       onSuccess: () => {
-        sessionStorage.setItem("email-verify",form.email);
+        sessionStorage.setItem("email-verify", form.email);
         successAlert(t("auth.sign-up.success"));
         router.push("/otp-register");
       },
@@ -156,7 +155,7 @@ export default function SignupForm() {
                 <MdOutlineEmail className="w-6 h-5 mt-3.25 ms-3 ds-text-disabled" />
               </span>
               <InputForm
-                type="email" 
+                type="email"
                 placeholder={t("auth.sign-up.emailinput")}
                 name="email"
                 value={form.email}
@@ -219,7 +218,8 @@ export default function SignupForm() {
               <Text
                 size="sm"
                 variant="alt"
-                className="p-0 normal-case font-regular ml-1" center
+                className="p-0 normal-case font-regular ml-1"
+                center
               >
                 {t("auth.sign-up.terms")}
               </Text>

@@ -3,16 +3,16 @@ import { useState } from "react";
 import Button from "@/shared/components/atoms/Button";
 import Input from "@/shared/components/atoms/Input";
 import { useTranslations } from "next-intl";
-
+import { ChangeEvent } from "react";
 export default function TitleEditor() {
   const [isEditMode, setIsEditMode] = useState(false);
   const t = useTranslations();
   const [title, setTitle] = useState(t("dashboard.titleEditor.untitled"));
 
-  function inputHandler(e) {
+  function inputHandler(e: ChangeEvent<HTMLInputElement>) {
     setTitle(e.target.value);
   }
-  function btnHandler(e) {
+  function btnHandler() {
     setIsEditMode((prev) => !prev);
   }
 

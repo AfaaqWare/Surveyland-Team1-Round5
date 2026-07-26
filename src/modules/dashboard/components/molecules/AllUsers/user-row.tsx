@@ -1,10 +1,8 @@
 import Text from "@/shared/components/atoms/Text";
-import Button from "@/shared/components/atoms/Button";
 import { User } from "@/modules/dashboard/types/dashboard.types";
-import { BadgeCheck, Trash2, CircleX, Pencil } from "@/assets/icons/icons";
+import { BadgeCheck, CircleX } from "@/assets/icons/icons";
 import { avatar } from "@/assets/images/images";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 
 interface UserRowProps {
@@ -12,12 +10,12 @@ interface UserRowProps {
   user: User;
 }
 export default function UserRow({ user, index }: UserRowProps) {
-  const t=useTranslations("dashboard.GetAllUsers")
-  const router=useRouter();
-  const handleEdit =(userId:string)=>{
-    sessionStorage.setItem("editUserId",userId);
-    router.push("/admin/dashboard/editRole");
-  }
+  const t = useTranslations("dashboard.GetAllUsers");
+  // const router = useRouter();
+  // const handleEdit = (userId: string) => {
+  //   sessionStorage.setItem("editUserId", userId);
+  //   router.push("/admin/dashboard/editRole");
+  // };
   return (
     <tr className="ds-bg shadow-sm align-middle">
       <td className="px-2 md:px-4 py-3 md:py-4 text-center">{index}</td>
@@ -25,7 +23,7 @@ export default function UserRow({ user, index }: UserRowProps) {
       <td className="px-4 py-5 rounded-l-xl">
         <div className="flex items-center gap-3">
           <Image
-            src={user.image || avatar }
+            src={user.image || avatar}
             alt={user.name}
             width={48}
             height={48}
@@ -65,9 +63,10 @@ export default function UserRow({ user, index }: UserRowProps) {
       </td>
 
       <td className="px-4 py-4 text-center">
-        <select className="min-w-27.5 ds-text-sm rounded-lg border px-3 py-2">
+        {/* <select className="min-w-27.5 ds-text-sm rounded-lg border px-3 py-2">
           <option>{user.role}</option>
-        </select>
+        </select> */}
+        <Text className="font-semibold ds-text-primary">{user.role}</Text>
       </td>
 
       <td className="px-4 py-4 text-center">
@@ -78,7 +77,7 @@ export default function UserRow({ user, index }: UserRowProps) {
         })}
       </td>
 
-      <td className="px-4 py-4 rounded-r-xl text-center flex flex-col gap-2">
+      {/* <td className="px-4 py-4 rounded-r-xl text-center flex flex-col gap-2">
         <Button
           variant="secondary"
           size="sm"
@@ -88,7 +87,7 @@ export default function UserRow({ user, index }: UserRowProps) {
           <span className="hidden md:inline">{t("delete")}</span>
         </Button>
         <Button
-          onClick={()=>handleEdit(user.id)}
+          onClick={() => handleEdit(user.id)}
           variant="secondary"
           size="sm"
           className="w-full inline-flex justify-center items-center gap-2 border-blue-600 text-blue-600 hover:bg-blue-50"
@@ -96,7 +95,7 @@ export default function UserRow({ user, index }: UserRowProps) {
           <Pencil size={16} fill="currentColor" />
           <span className="hidden md:inline">{t("edit")}</span>
         </Button>
-      </td>
+      </td> */}
     </tr>
   );
 }
