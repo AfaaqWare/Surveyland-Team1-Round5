@@ -19,7 +19,7 @@ export default function SectionImgCardReem() {
         </Title>
 
         <TextLink
-          href="/"
+          href="/templates"
           variant="black"
           className="relative font-medium after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full">
           {t("text")}
@@ -33,7 +33,6 @@ export default function SectionImgCardReem() {
             alt={card.alt}
             titleKey={card.titleKey}
             textKey={card.textKey}
-            onUseTemplate={() => console.log(`clicked ${card.id}`)}
           />
         ))}
       </div>

@@ -1,3 +1,6 @@
+"use client";
+
+import { useTranslations } from "next-intl";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import { Info, Calendar } from "lucide-react";
@@ -16,20 +19,22 @@ export default function ResponseInformation({
   respondentName,
   onRespondentNameChange,
 }: Props) {
+  const t = useTranslations("updateResponse");
+
   return (
     <div className="flex flex-col gap-5 ds-bg p-4 rounded-xl border ds-border-gray ">
       {/* Header */}
       <div className="flex items-center gap-2">
         <Info size={18} className="ds-text-alt" />
         <Title size="sm" variant="primary">
-          Response Information
+          {t("responseInformation")}
         </Title>
       </div>
 
       {/* Response ID */}
       <div className="flex flex-col gap-1">
         <Text size="sm" variant="secondary" className="font-medium">
-          Response ID
+          {t("responseId")}
         </Text>
         <div className="flex items-center justify-between border ds-border-gray rounded-md px-3 py-2">
           <Text size="sm" variant="secondary">
@@ -42,7 +47,7 @@ export default function ResponseInformation({
       {/* Survey */}
       <div className="flex flex-col gap-1">
         <Text size="sm" variant="secondary" className="font-medium">
-          Survey
+          {t("survey")}
         </Text>
         <div className="border ds-border-gray rounded-md px-3 py-2">
           <Text size="sm" variant="secondary">
@@ -54,7 +59,7 @@ export default function ResponseInformation({
       {/* Submitted At */}
       <div className="flex flex-col gap-1">
         <Text size="sm" variant="secondary" className="font-medium">
-          Submitted At
+          {t("submittedAt")}
         </Text>
         <div className="flex items-center gap-2 border ds-border-gray rounded-md px-3 py-2">
           <Calendar size={16} className="ds-text-secondary" />
@@ -67,12 +72,12 @@ export default function ResponseInformation({
       {/* Respondent Name */}
       <div className="flex flex-col gap-1">
         <Text size="sm" variant="secondary" className="font-medium">
-          Respondent Name <span className="text-red-500">*</span>
+          {t("respondentName")} <span className="text-red-500">*</span>
         </Text>
         <input
           value={respondentName}
           onChange={(e) => onRespondentNameChange(e.target.value)}
-          placeholder="Respondent Name"
+          placeholder={t("respondentNamePlaceholder")}
           className="border ds-border-gray rounded-md px-3 py-2 outline-none ds-text-primary text-sm ds-bg"
         />
       </div>

@@ -20,7 +20,7 @@ export default function CardTitle({ namespace }: CardTitleProps) {
         })}
       </Title>
       <TextLink
-        href="/"
+        href="/templates"
         variant="black"
         className="relative font-medium after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full">
         {t("text")}

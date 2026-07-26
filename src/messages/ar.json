@@ -836,51 +836,55 @@
       "fileExported": "سيتم تصدير الملف بصيغة Excel (.Xlsx)",
       "question": "السؤال",
       "response": "الإجاية"
-    },
-    "createSurvey": {
-      "pageTitle": "إنشاء استبيان",
-      "pageDescription": "أنشئ استبيانًا جديدًا وابدأ في جمع الردود",
-      "btn": "إنشاء استبيان",
-      "form": {
-        "input1": {
-          "label": "العنوان *",
-          "description": "امنح استبيانك عنوانًا واضحًا ووصفًا مناسبًا.",
-          "placeholder": "مثال: استبيان رضا العملاء"
-        },
-        "input2": {
-          "label": "الوصف *",
-          "description": "قدّم وصفًا واضحًا يوضح هدف الاستبيان.",
-          "placeholder": "مثال: ساعدنا على التحسين من خلال مشاركة تجربتك"
-        },
-        "input3": {
-          "label": "الموعد النهائي *",
-          "description": "اختر آخر موعد لاستقبال الردود",
-          "placeholder": "اختر الموعد النهائي"
-        },
-        "uploadTitle": "اسحب وأفلت صورة هنا",
-        "or": "أو",
-        "uploadDescription": "PNG أو JPG أو WEBP (بحد أقصى 1 ميجابايت)",
-        "choose": "اختر ملفًا",
-        "btn": "إنشاء استبيان"
-      }
-    },
-    "surveys": {
-      "header": {
-        "title": "استطلاعاتي",
-        "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
-        "createSurvey": "إنشاء استطلاع",
-        "preview": "معاينة",
-        "edit": "تعديل",
-        "details": "تفاصيل",
-        "deadline": "الموعد النهائي:",
-        "questions": "أسئلة",
-        "search": "بحث عن استبيان",
-        "newest": "الأحدث أولا",
-        "oldest": "الأقدم أولا",
-        "publish": "نشر",
-        "copyLink": "نسخ الرابط",
-        "delete": "حذف"
-      }
+    }
+  },
+  "createSurvey": {
+    "pageTitle": "إنشاء استبيان",
+    "pageDescription": "أنشئ استبيانًا جديدًا وابدأ في جمع الردود",
+    "btn": "إنشاء استبيان",
+    "form": {
+      "input1": {
+        "label": "العنوان *",
+        "description": "امنح استبيانك عنوانًا واضحًا ووصفًا مناسبًا.",
+        "placeholder": "مثال: استبيان رضا العملاء"
+      },
+      "input2": {
+        "label": "الوصف *",
+        "description": "قدّم وصفًا واضحًا يوضح هدف الاستبيان.",
+        "placeholder": "مثال: ساعدنا على التحسين من خلال مشاركة تجربتك"
+      },
+      "input3": {
+        "label": "الموعد النهائي *",
+        "description": "اختر آخر موعد لاستقبال الردود",
+        "placeholder": "اختر الموعد النهائي"
+      },
+      "uploadTitle": "اسحب وأفلت صورة هنا",
+      "or": "أو",
+      "uploadDescription": "PNG أو JPG أو WEBP (بحد أقصى 1 ميجابايت)",
+      "choose": "اختر ملفًا",
+      "btn": "إنشاء استبيان"
+    }
+  },
+  "surveys": {
+    "header": {
+      "title": "استطلاعاتي",
+      "subtitle": "إدارة وتعديل وتتبع جميع استطلاعاتك",
+      "createSurvey": "إنشاء استطلاع",
+      "preview": "معاينة",
+      "edit": "تعديل",
+      "details": "تفاصيل",
+      "deadline": "الموعد النهائي:",
+      "questions": "أسئلة",
+      "search": "بحث عن استبيان",
+      "newest": "الأحدث أولا",
+      "oldest": "الأقدم أولا",
+      "publish": "نشر",
+      "copyLink": "نسخ الرابط",
+      "delete": "حذف",
+      "all": "الكل",
+      "draft": "مسودة",
+      "published": "منشور",
+      "closed": "مغلق"
     }
   },
   "createResponse": {
@@ -937,7 +941,13 @@
     "note": "ملاحظة",
     "afterUpdate": "بعد التحديث، سيتم حفظ بيانات الرد بشكل دائم.",
     "cancel": "إلغاء",
-    "updating": "جارٍ التحديث..."
+    "updating": "جارٍ التحديث...",
+    "responseInformation": "معلومات الرد",
+    "survey": "الاستبيان",
+    "respondentNamePlaceholder": "أدخل اسم المجيب",
+    "reset": "إعادة تعيين",
+    "saveChanges": "حفظ التغييرات",
+    "saving": "جارٍ الحفظ..."
   },
   "alerts": {
     "successTitle": "تم بنجاح!",
@@ -949,5 +959,23 @@
     "confirmBtn": "اوك",
     "yesBtn": "نعم",
     "cancelBtn": "إلغاء"
+  },
+  "common": {
+    "timeAgo": {
+      "today": "تم التحديث اليوم",
+      "yesterday": "تم التحديث أمس",
+      "daysAgo": "تم التحديث منذ {days} {days, plural, zero {يوم} one {يوم} two {يومين} few {أيام} many {يومًا} other {يوم}}",
+      "justNow": "الآن",
+      "minutesAgo": "منذ {minutes} {minutes, plural, zero {دقيقة} one {دقيقة} two {دقيقتين} few {دقائق} many {دقيقة} other {دقيقة}}",
+      "hoursAgo": "منذ {hours} {hours, plural, zero {ساعة} one {ساعة} two {ساعتين} few {ساعات} many {ساعة} other {ساعة}}",
+      "yesterdayShort": "أمس",
+      "daysAgoShort": "منذ {days} {days, plural, zero {يوم} one {يوم} two {يومين} few {أيام} many {يومًا} other {يوم}}"
+    }
+  },
+  "templatesPage": {
+    "header": {
+      "title": "تصفح جميع <highlight>القوالب</highlight>",
+      "subtitle": "اعثر على القالب المثالي لاستبيانك وابدأ بسرعة"
+    }
   }
 }

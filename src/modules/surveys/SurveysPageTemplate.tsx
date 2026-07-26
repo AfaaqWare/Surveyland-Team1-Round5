@@ -12,10 +12,10 @@ import Pagination from "./components/molecules/Pagination";
 import SurveyCardSkeleton from "./components/molecules/SurveyCardSkeleton";
 
 export default function SurveysPageTemplate() {
-  const { surveys, isLoading, isError } = useSurveys();
+  const { surveys, isLoading } = useSurveys();
 
-  const [activeFilter, setActiveFilter] = useState("All");
- 
+  const [activeFilter, setActiveFilter] = useState("all");
+
   const [searchQuery, setSearchQuery] = useState("");
   const [sortOrder, setSortOrder] = useState("newest");
 
@@ -37,10 +37,8 @@ export default function SurveysPageTemplate() {
     let result = surveys;
 
     // 1. filter by status
-    if (activeFilter !== "All") {
-      result = result.filter(
-        (survey) => survey.status === activeFilter.toLowerCase(),
-      );
+    if (activeFilter !== "all") {
+      result = result.filter((survey) => survey.status === activeFilter);
     }
     // 2. filter by search
     result = result.filter((survey) =>

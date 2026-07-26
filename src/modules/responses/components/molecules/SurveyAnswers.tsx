@@ -1,3 +1,6 @@
+"use client";
+
+import { useTranslations } from "next-intl";
 import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import { Info } from "lucide-react";
@@ -18,13 +21,15 @@ interface Props {
 }
 
 export default function SurveyAnswers({ questions, answers, onChange }: Props) {
+  const t = useTranslations("updateResponse");
+
   return (
     <div className="flex flex-col gap-5 ds-bg p-4 rounded-xl border ds-border-gray">
       {/* Header */}
       <div className="flex items-center gap-2">
         <Info size={18} className="ds-text-alt" />
         <Title size="sm" variant="primary">
-          Survey Answers
+          {t("surveyAnswers")}
         </Title>
       </div>
 

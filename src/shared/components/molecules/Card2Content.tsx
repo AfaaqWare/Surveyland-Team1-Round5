@@ -11,7 +11,6 @@ const Card2Content = () => {
           alt={item.alt}
           titleKey={item.titleKey}
           textKey={item.textKey}
-          onUseTemplate={() => console.log(`clicked ${item.id}`)}
         />
       ))}
     </div>
