@@ -835,6 +835,7 @@
       "publish": "Publish Survey",
       "createdAt": "Created At:",
       "questions": "Questions:",
+      "Export": "Export",
       "deadline": "Deadline:",
       "overview": "Overview",
       "surveyId": "Survey ID",
@@ -848,7 +849,8 @@
       "quick": "Quick Actions",
       "edit": "Edit",
       "preview": "Preview",
-      "delete": "Delete"
+      "delete": "Delete",
+      "notPublishedYet": "Not Published Yet"
     },
     "export": {
       "title": "Export Responses",

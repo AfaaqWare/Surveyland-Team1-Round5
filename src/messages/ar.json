@@ -809,7 +809,9 @@
       "quick": "إجراءات سريعة",
       "edit": "تعديل",
       "preview": "معاينة",
-      "delete": "حذف"
+      "delete": "حذف",
+      "Export": "تصدير",
+      "notPublishedYet": "لم يُنشر بعد"
     },
     "export": {
       "title": "تصدير الردود",
