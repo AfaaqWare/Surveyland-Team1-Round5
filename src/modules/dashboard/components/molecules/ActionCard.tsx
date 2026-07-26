@@ -25,7 +25,7 @@ export default function ActionCard({
       className={`flex items-center gap-4 px-5 py-5 rounded-2xl transition-shadow ${bgClass}`}
     >
       <Icon size={28} className={`shrink-0 ${iconClass}`} />
-      <div className="flex flex-col justify-center items-center">
+      <div className="flex flex-col justify-center items-start">
         <Text
           size="sm"
           variant="dark"

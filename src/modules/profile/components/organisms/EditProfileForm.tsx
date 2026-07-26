@@ -19,7 +19,7 @@ export default function EditProfileForm() {
 
   const t = useTranslations("dashboard.profile");
   const { mutate, isPending } = useUpdateProfile();
-  const { data, isLoading } = useGetProfile();
+  const { data } = useGetProfile();
   const queryClient = useQueryClient();
 
   const [form, setForm] = useState({

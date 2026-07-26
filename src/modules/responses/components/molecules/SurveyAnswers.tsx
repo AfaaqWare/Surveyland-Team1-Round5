@@ -17,10 +17,9 @@ interface Question {
 interface Props {
   questions: Question[];
   answers: Record<string, string>;
-  onChange: (qid: string, value: string) => void;
 }
 
-export default function SurveyAnswers({ questions, answers, onChange }: Props) {
+export default function SurveyAnswers({ questions, answers }: Props) {
   const t = useTranslations("updateResponse");
 
   return (
@@ -55,7 +54,7 @@ export default function SurveyAnswers({ questions, answers, onChange }: Props) {
           <AnswerField
             question={question}
             value={answers[question.qid] ?? ""}
-            onChange={(value) => onChange(question.qid, value)}
+            // onChange={(value) => onChange(question.qid, value)}
           />
         </div>
       ))}

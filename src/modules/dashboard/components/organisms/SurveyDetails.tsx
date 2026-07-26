@@ -108,7 +108,7 @@ export default function SurveyDetails({ surveyId }: Props) {
               priority
             />
           ) : (
-            <div className="w-full h-full min-h-[240px] flex items-center justify-center rounded-xl ds-bg-form">
+            <div className="w-full h-full min-h-60 flex items-center justify-center rounded-xl ds-bg-form">
               <Text size="sm" variant="secondary">
                 No cover image
               </Text>

@@ -33,6 +33,7 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
   const { avatarUrl } = useProfileContext();
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
   }, []);
   
@@ -161,7 +162,7 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
 
       {/* Mobile overlay + drawer */}
       <div
-        className={`fixed inset-0 z-[60] bg-black/40 transition-opacity md:hidden ${
+        className={`fixed inset-0 z-60 bg-black/40 transition-opacity md:hidden ${
           isOpen
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none"
@@ -169,7 +170,7 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
         onClick={onClose}
       />
       <aside
-        className={`fixed top-0 left-0 z-[70] w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
+        className={`fixed top-0 left-0 z-70 w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
         ${isOpen ? "translate-x-0" : "-translate-x-full"}
         `}>
         {content(false, true)}

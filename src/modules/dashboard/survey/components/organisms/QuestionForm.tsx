@@ -1,15 +1,5 @@
 "use client";
-import Text from "@/shared/components/atoms/Text";
-import { useAddFirstQuestion } from "../../hooks/useAddFirstQuestion";
-import { useDeleteQuestion } from "../../hooks/useDeleteQuestion";
-import Button from "@/shared/components/atoms/Button";
-import { AddLogoImage, arrowdown, PlusIcon } from "@/assets/images/images";
-import Image from "next/image";
-import Input from "@/shared/components/atoms/Input";
-import { useState } from "react";
-import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
-import { useRouter } from "next/navigation";
-import { useTranslations } from "next-intl";
+
 import FirstQuestionHeader from "../molecules/FirstQuestionHeader";
 import AddCommentQuestion from "../molecules/AddCommentQuestion";
 

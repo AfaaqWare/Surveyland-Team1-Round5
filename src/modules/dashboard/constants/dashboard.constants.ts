@@ -1,10 +1,4 @@
-import {
-  PlusCircle,
-  NotebookText,
-  Share2,
-  CirclePlus,
-  FileX,
-} from "lucide-react";
+import { PlusCircle, NotebookText, FileX } from "lucide-react";
 import { ClipboardList, FileText, Send, ChartPie } from "lucide-react";
 
 export const QUICK_ACTIONS = [

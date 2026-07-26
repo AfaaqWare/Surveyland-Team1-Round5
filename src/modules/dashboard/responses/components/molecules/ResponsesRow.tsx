@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { avatar } from "@/assets/images/images";
 import { Eye } from "@/assets/icons/icons";
-import Text from "@/shared/components/atoms/Text";
 import { useTranslations } from "next-intl";
 import Button from "@/shared/components/atoms/Button";
 import Link from "next/link";
+import { AuthService } from "@/services/authService";
 
 interface ResponseRowProps {
   index: number;
@@ -51,7 +51,8 @@ export default function ResponsesRow({ response, index }: ResponseRowProps) {
           />
           <span
             className="font-semibold ds-text-primary truncate max-w-40 block"
-            title={response.respondentName}>
+            title={response.respondentName}
+          >
             {response.respondentName || "—"}
           </span>
         </div>
@@ -59,7 +60,8 @@ export default function ResponsesRow({ response, index }: ResponseRowProps) {
 
       <td
         className="px-4 py-4 text-center truncate max-w-48"
-        title={response.respondentEmail}>
+        title={response.respondentEmail}
+      >
         <span className="ds-text-secondary text-sm">
           {response.respondentEmail}
         </span>
@@ -68,7 +70,8 @@ export default function ResponsesRow({ response, index }: ResponseRowProps) {
       <td className="px-4 py-4 text-center">
         <span
           className="ds-text-alt bg-sky-200 ds-border-sm rounded-md px-2 py-1 text-xs font-medium truncate inline-block max-w-28"
-          title={response.surveyId}>
+          title={response.surveyId}
+        >
           {response.surveyId}
         </span>
       </td>
@@ -84,14 +87,22 @@ export default function ResponsesRow({ response, index }: ResponseRowProps) {
       </td>
 
       <td className="px-4 py-4 text-center rounded-r-xl">
-        <Link href={`/dashboard/responses/${response.id}/responseDetails`}>
+        <Link
+          href={
+            AuthService.getRole() === "ADMIN"
+              ? `/admin/dashboard/responses/${response.id}/updateResponse`
+              : `/dashboard/responses/${response.id}/responseDetails`
+          }
+        >
           <Button
             variant="white"
             size="sm"
-            className="ds-text-secondary hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+            className="ds-text-secondary hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+          >
             <span
               className="flex items-center justify-center"
-              title={t("actions")}>
+              title={t("actions")}
+            >
               <Eye className="w-5 h-5" />
             </span>
           </Button>

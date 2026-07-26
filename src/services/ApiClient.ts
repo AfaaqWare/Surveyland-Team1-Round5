@@ -25,4 +25,6 @@ class ApiClient {
     return res.data;
   }
 }
-export default new ApiClient();
+const apiClient = new ApiClient();
+
+export default apiClient;

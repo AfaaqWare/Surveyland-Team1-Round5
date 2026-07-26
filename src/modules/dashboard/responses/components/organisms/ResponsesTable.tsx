@@ -3,9 +3,10 @@ import useGetAllResponses from "@/modules/dashboard/hooks/useGetAllResponses";
 import { useRecentSurveys } from "@/modules/dashboard/hooks/useRecentSurveys";
 import Text from "@/shared/components/atoms/Text";
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { AuthService } from "@/services/authService";
 
 export default function ResponsesTable() {
   const t = useTranslations("dashboard.ResponsesTable");
@@ -14,12 +15,19 @@ export default function ResponsesTable() {
   const { data: AllResponses, isPending: PendingResponses } =
     useGetAllResponses();
 
-  const AllSurveysId = AllSurveysOfUser?.data.map((survey) => survey.id) ?? [];
-  const AllResponsesOfUserSurveys =
-    AllResponses?.data.filter((response) =>
-      AllSurveysId.includes(response.surveyId),
-    ) ?? [];
-  AllResponsesOfUserSurveys.reverse();
+  const AllResponsesOfUserSurveys = useMemo(() => {
+    const AllSurveysId =
+      AllSurveysOfUser?.data.map((survey) => survey.id) ?? [];
+
+    const responses =
+      AuthService.getRole() === "ADMIN"
+        ? (AllResponses?.data ?? [])
+        : (AllResponses?.data.filter((response) =>
+            AllSurveysId.includes(response.surveyId),
+          ) ?? []);
+
+    return [...responses].reverse();
+  }, [AllResponses, AllSurveysOfUser]);
 
   const [currentPage, setCurrentPage] = useState(1);
   const responsesPerPage = 5;
@@ -99,36 +107,39 @@ export default function ResponsesTable() {
           })}
         </Text>
 
-          <div className="flex items-center gap-1.5 px-4">
-            <button
-              disabled={currentPage === 1}
-              onClick={() => setCurrentPage((prev) => prev - 1)}
-              aria-label="Previous page"
-              className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
-              <ChevronLeft size={16} />
-            </button>
+        <div className="flex items-center gap-1.5 px-4">
+          <button
+            disabled={currentPage === 1}
+            onClick={() => setCurrentPage((prev) => prev - 1)}
+            aria-label="Previous page"
+            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
+          >
+            <ChevronLeft size={16} />
+          </button>
 
-            {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-              <button
-                key={page}
-                onClick={() => setCurrentPage(page)}
-                className={`w-8 h-8 rounded-md text-sm font-medium transition-colors ${
-                  page === currentPage
-                    ? "ds-bg-primary ds-text-white"
-                    : "border ds-text-secondary hover:ds-bg-secondary"
-                }`}>
-                {page}
-              </button>
-            ))}
-
+          {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
             <button
-              disabled={currentPage === totalPages}
-              onClick={() => setCurrentPage((prev) => prev + 1)}
-              aria-label="Next page"
-              className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
-              <ChevronRight size={16} />
+              key={page}
+              onClick={() => setCurrentPage(page)}
+              className={`w-8 h-8 rounded-md text-sm font-medium transition-colors ${
+                page === currentPage
+                  ? "ds-bg-primary ds-text-white"
+                  : "border ds-text-secondary hover:ds-bg-secondary"
+              }`}
+            >
+              {page}
             </button>
-          </div>
+          ))}
+
+          <button
+            disabled={currentPage === totalPages}
+            onClick={() => setCurrentPage((prev) => prev + 1)}
+            aria-label="Next page"
+            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
+          >
+            <ChevronRight size={16} />
+          </button>
+        </div>
       </div>
     </div>
   );

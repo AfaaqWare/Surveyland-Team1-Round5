@@ -8,22 +8,28 @@ interface UsersTableProps {
 }
 
 export default function UsersTable({ users, startIndex }: UsersTableProps) {
-  const t=useTranslations("dashboard.GetAllUsers")
+  const t = useTranslations("dashboard.GetAllUsers");
   return (
     <div className="overflow-x-auto rounded-xl border ds-bg">
       <table className="w-full min-w-250 border-separate border-spacing-y-2">
         <thead className="ds-bg-primary-300">
           <tr className="text-left ds-text-alt ds-text-sm">
             <th className="px-3 md:px-6 py-4 font-medium text-center">ID</th>
-            <th className="px-3 md:px-6 py-4 font-medium text-start">{t("user")}</th>
+            <th className="px-3 md:px-6 py-4 font-medium text-start">
+              {t("user")}
+            </th>
             <th className="px-3 md:px-6 py-4 font-medium text-center">
               {t("emailverify")}
             </th>
-            <th className="px-3 md:px-6 py-4 font-medium text-center">{t("role")}</th>
-            <th className="px-3 md:px-6 py-4 font-medium text-center">{t("createdAt")}</th>
-            <th className="px-3 md:px-6 py-4 text-center font-medium">
-              {t("actions")}
+            <th className="px-3 md:px-6 py-4 font-medium text-center">
+              {t("role")}
             </th>
+            <th className="px-3 md:px-6 py-4 font-medium text-center">
+              {t("createdAt")}
+            </th>
+            {/* <th className="px-3 md:px-6 py-4 text-center font-medium">
+              {t("actions")}
+            </th> */}
           </tr>
         </thead>
 

@@ -10,14 +10,12 @@ interface Props {
   response: Response;
   surveyTitle: string;
   respondentName: string;
-  onRespondentNameChange: (value: string) => void;
 }
 
 export default function ResponseInformation({
   response,
   surveyTitle,
   respondentName,
-  onRespondentNameChange,
 }: Props) {
   const t = useTranslations("updateResponse");
 
@@ -72,14 +70,13 @@ export default function ResponseInformation({
       {/* Respondent Name */}
       <div className="flex flex-col gap-1">
         <Text size="sm" variant="secondary" className="font-medium">
-          {t("respondentName")} <span className="text-red-500">*</span>
+          {t("respondentName")}
         </Text>
-        <input
-          value={respondentName}
-          onChange={(e) => onRespondentNameChange(e.target.value)}
-          placeholder={t("respondentNamePlaceholder")}
-          className="border ds-border-gray rounded-md px-3 py-2 outline-none ds-text-primary text-sm ds-bg"
-        />
+         <div className="border ds-border-gray rounded-md px-3 py-2">
+          <Text size="sm" variant="secondary">
+            {respondentName}
+          </Text>
+        </div>
       </div>
     </div>
   );

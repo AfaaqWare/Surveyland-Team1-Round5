@@ -1,8 +1,11 @@
 import Icon from "@/shared/components/atoms/Icon";
 import Text from "@/shared/components/atoms/Text";
-
+import { ComponentType } from "react";
 interface Props {
-  icon: any;
+  icon: ComponentType<{
+    size?: number;
+    className?: string;
+  }>;
   text: string;
 }
 
