@@ -6,29 +6,40 @@ import SurveysHeader from "./components/molecules/SurveysHeader";
 import SurveysBar from "./components/molecules/SurveysBar";
 import SurveyCard from "./components/organisms/SurveyCard";
 import { useDeleteSurveys } from "./hooks/useDeleteSurveys";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { usePublishSurvey } from "./hooks/usePublishSurvey";
 import Pagination from "./components/molecules/Pagination";
 import SurveyCardSkeleton from "./components/molecules/SurveyCardSkeleton";
 
 export default function SurveysPageTemplate() {
-  const { surveys, isLoading, isError } = useSurveys();
+  const { surveys, isLoading } = useSurveys();
 
-  const [activeFilter, setActiveFilter] = useState("All");
- 
+
+    const searchParams = useSearchParams();
+    const router = useRouter();
+
+    const [activeFilter, setActiveFilter] = useState(
+      searchParams.get("filter") ?? "all",
+    );
+
+
   const [searchQuery, setSearchQuery] = useState("");
   const [sortOrder, setSortOrder] = useState("newest");
 
   const { mutate: deleteSurvey } = useDeleteSurveys();
   const { mutate: publishSurvey } = usePublishSurvey();
 
-  const router = useRouter();
 
   useEffect(() => {
     if (!isLoading && surveys.length === 0) {
       router.replace("/dashboard/surveys/noSurveys");
     }
   }, [isLoading, surveys, router]);
+
+   useEffect(() => {
+     const urlFilter = searchParams.get("filter") ?? "all";
+     setActiveFilter(urlFilter);
+   }, [searchParams]);
 
   const ITEMS_PER_PAGE = 6;
   const [currentPage, setCurrentPage] = useState(1);
@@ -37,10 +48,8 @@ export default function SurveysPageTemplate() {
     let result = surveys;
 
     // 1. filter by status
-    if (activeFilter !== "All") {
-      result = result.filter(
-        (survey) => survey.status === activeFilter.toLowerCase(),
-      );
+    if (activeFilter !== "all") {
+      result = result.filter((survey) => survey.status === activeFilter);
     }
     // 2. filter by search
     result = result.filter((survey) =>

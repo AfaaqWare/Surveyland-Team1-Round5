@@ -18,7 +18,7 @@ export default function SectionHow({ namespace, data }: SectionHowProps) {
   const t = useTranslations();
 
   return (
-    <div className="py-28 ds-container">
+    <div id="how-it-works" className="py-28 ds-container">
       <Heading
         title={t.rich(`${namespace}.heading`, {
           highlight1: (chunks) => <TextHighlight>{chunks}</TextHighlight>,

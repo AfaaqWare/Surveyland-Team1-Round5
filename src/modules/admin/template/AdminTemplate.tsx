@@ -19,18 +19,10 @@ export default function AdminTemplate({ children }: Props) {
         onSidebarToggle={() => setSidebarOpen((p) => !p)}
       />
       <div className="flex flex-1 pt-20">
-        <div className="hidden md:flex sticky self-start">
-          <AdminSidebar
-            isOpen={sidebarOpen}
-            onClose={() => setSidebarOpen(false)}
-          />
-        </div>
-        <div className="md:hidden">
-          <AdminSidebar
-            isOpen={sidebarOpen}
-            onClose={() => setSidebarOpen(false)}
-          />
-        </div>
+        <AdminSidebar
+          isOpen={sidebarOpen}
+          onClose={() => setSidebarOpen(false)}
+        />
         <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
       </div>
     </div>

@@ -56,7 +56,9 @@ export default function Pricing() {
 
       <Button
         size="md"
-        className="mt-4  transition-transform duration-300 hover:scale-[1.03]">
+        tag="link"
+        href="/pricing"
+        className="mt-4 transition-transform duration-300 hover:scale-[1.03]">
         {t("homePage.fourthSection.pricing.mainbtn")}
       </Button>
     </div>

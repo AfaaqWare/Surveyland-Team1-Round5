@@ -1,4 +1,6 @@
 "use client";
+
+import { useTranslations } from "next-intl";
 import { useGetResponseById } from "../../hooks/useGetResponseById";
 import { useSurveys } from "@/modules/surveys/hooks/useSurvey";
 import ResponseInformation from "../../components/molecules/ResponseInformation";
@@ -9,12 +11,15 @@ import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurvey
 import SurveyAnswers from "../molecules/SurveyAnswers";
 import ResponseFormActions from "../molecules/ResponseFormActions";
 import { useRouter } from "next/navigation";
+import { successAlert, errorAlert } from "@/shared/utils/sweetAlert";
+import { useUpdateResponse } from "@/modules/dashboard/responses/hooks/useUpdateResponse";
 
 interface Props {
   responseId: string;
 }
 
 export default function EditResponseForm({ responseId }: Props) {
+  const t = useTranslations("updateResponse");
   const { data, isLoading: responseLoading } = useGetResponseById(responseId);
   const response = data?.data;
   const router = useRouter();
@@ -23,6 +28,7 @@ export default function EditResponseForm({ responseId }: Props) {
   const { data: surveyData, isLoading: surveyLoading } = useGetSurveyById({
     surveyId: response?.surveyId ?? "",
   });
+  const { mutate: updateResponse, isPending } = useUpdateResponse();
 
   const [respondentName, setRespondentName] = useState(
     response?.respondentName ?? "",
@@ -40,19 +46,44 @@ export default function EditResponseForm({ responseId }: Props) {
     setAnswers((prev) => ({ ...prev, [qid]: value }));
   };
 
+  const handleSave = () => {
+    if (!response) return;
+
+    updateResponse(
+      {
+        responseId,
+        updatedData: {
+          surveyId: response.surveyId,
+          respondentName,
+          respondentEmail: response.respondentEmail,
+          answers,
+        },
+      },
+      {
+        onSuccess: () => {
+          successAlert(t("updateSucceeded"));
+          router.back();
+        },
+        onError: () => {
+          errorAlert(t("updateFailed"));
+        },
+      },
+    );
+  };
+
   if (responseLoading || surveysLoading || surveyLoading)
-    return <div>Loading...</div>;
-  if (!response) return <div>Not found</div>;
+    return <div>{t("loadingResponse")}</div>;
+  if (!response) return <div>{t("responseNotFound")}</div>;
 
   return (
     <div className="flex flex-col gap-6">
       {/* Header */}
       <div className="flex flex-col gap-1">
         <Title size="md" variant="primary">
-          Edit Survey Response
+          {t("updateResponse")}
         </Title>
         <Text size="sm" variant="secondary">
-          Update respondent information and answers
+          {t("updateInfo")}
         </Text>
       </div>
 
@@ -80,7 +111,8 @@ export default function EditResponseForm({ responseId }: Props) {
           setRespondentName(response.respondentName);
           setAnswers(response.answers);
         }}
-        onSave={() => console.log("save", { respondentName, answers })}
+        onSave={handleSave}
+        isPending={isPending}
       />
     </div>
   );

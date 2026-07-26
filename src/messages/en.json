@@ -185,8 +185,8 @@
     "heroSection1": {
       "title": "Simple Smart <highlight1>Surveys</highlight1>",
       "text": "Create surveys, share them easily, and get real feedback. Survey Land lets you build MCQs, comment boxes, and more — all in one simple platform.",
-      "btn1": "Explore",
-      "btn2": "Create"
+      "btn1": "Create",
+      "btn2": "Explore"
     },
     "secondSection": {
       "titleSection": "Trading <highlight1>Action</highlight1>",
@@ -919,7 +919,11 @@
       "oldest": "Oldest First",
       "publish": "Publish",
       "copyLink": "Copy Link",
-      "delete": "Delete"
+      "delete": "Delete",
+      "all": "All",
+      "draft": "Draft",
+      "published": "Published",
+      "closed": "Closed"
     }
   },
   "createResponse": {
@@ -976,7 +980,13 @@
     "note": "Note",
     "afterUpdate": "After updating, the response data will be permanently saved.",
     "cancel": "Cancel",
-    "updating": "Updating"
+    "updating": "Updating",
+    "responseInformation": "Response Information",
+    "survey": "Survey",
+    "respondentNamePlaceholder": "Enter respondent name",
+    "reset": "Reset",
+    "saveChanges": "Save Changes",
+    "saving": "Saving..."
   },
   "alerts": {
     "successTitle": "Success!",
@@ -988,5 +998,23 @@
     "confirmBtn": "OK",
     "yesBtn": "Yes",
     "cancelBtn": "Cancel"
+  },
+  "common": {
+    "timeAgo": {
+      "today": "Updated today",
+      "yesterday": "Updated yesterday",
+      "daysAgo": "Updated {days} {days, plural, one {day} other {days}} ago",
+      "justNow": "Just now",
+      "minutesAgo": "{minutes} {minutes, plural, one {minute} other {minutes}} ago",
+      "hoursAgo": "{hours} {hours, plural, one {hour} other {hours}} ago",
+      "yesterdayShort": "Yesterday",
+      "daysAgoShort": "{days} {days, plural, one {day} other {days}} ago"
+    }
+  },
+  "templatesPage": {
+    "header": {
+      "title": "Browse All <highlight>Templates</highlight>",
+      "subtitle": "Find the perfect survey template to get started quickly"
+    }
   }
 }

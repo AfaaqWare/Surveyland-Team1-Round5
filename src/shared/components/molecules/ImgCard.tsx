@@ -12,7 +12,7 @@ interface ImgCardProps {
   alt: string;
   titleKey: string;
   textKey: string;
-  onUseTemplate: () => void;
+  href?: string;
 }
 
 export default function ImgCard({
@@ -20,7 +20,7 @@ export default function ImgCard({
   alt,
   titleKey,
   textKey,
-  onUseTemplate,
+  href = "/about",
 }: ImgCardProps) {
   const t = useTranslations();
 
@@ -31,7 +31,7 @@ export default function ImgCard({
       </div>
       <CardLabel label={t(titleKey)} />
       <CardText text={t(textKey)} />
-      <Button variant="primary" size="md" onClick={onUseTemplate}>
+      <Button variant="primary" size="md" tag="link" href={href}>
         {t("homePage.firstSection.imgCards.btn")}
       </Button>
     </div>
