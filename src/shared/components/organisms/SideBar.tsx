@@ -35,6 +35,7 @@ export default function Sidebar({ isOpen = false, onClose }: SidebarProps) {
   useEffect(() => {
     setMounted(true);
   }, []);
+  
   const handleLogout =() =>{
     TokenService.removeToken();
     successAlert(t("loggedOutSuccessfully"));

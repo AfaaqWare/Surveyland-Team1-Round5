@@ -1,13 +1,12 @@
 "use client";
+
 import {
   Users,
-  ClockCheck,
   ClipboardList,
   SquarePen,
   Send,
   Lock,
   ChartPie,
-  ChartLine,
   User,
   LogOut,
 } from "@/assets/icons/icons";
@@ -20,6 +19,7 @@ import { useProfileContext } from "@/providers/ProfileProvider";
 import Images from "../atoms/Images";
 import { TokenService } from "@/services/tokenService";
 import { successAlert } from "@/shared/utils/sweetAlert";
+import { cn } from "@/lib/utils";
 
 interface AdminSidebarProps {
   isOpen?: boolean;
@@ -34,9 +34,9 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
   const { avatarUrl } = useProfileContext();
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
   }, []);
+
   const handleLogout = () => {
     TokenService.removeToken();
     successAlert(t("loggedOutSuccessfully"));
@@ -51,32 +51,27 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
       label: t("userMagagement"),
       children: [
         { icon: <Users />, label: t("dashboard"), route: "/admin/dashboard" },
-        {
-          icon: <ClockCheck />,
-          label: t("rolesPermission"),
-          route: "/admin/dashboard/manageUsers",
-        },
       ],
     },
     {
       label: t("surveyManagement"),
       children: [
-        {
-          icon: <ClipboardList />,
-          label: t("allSurveys"),
-          route: "/surveys",
-        },
+        { icon: <ClipboardList />, label: t("allSurveys"), route: "/surveys" },
         {
           icon: <SquarePen />,
           label: t("draftSurveys"),
-          route: "/surveys?filter=Draft"
+          route: "/surveys?filter=draft",
         },
         {
           icon: <Send />,
           label: t("publishedSurveys"),
-          route: "/surveys?filter=Published",
+          route: "/surveys?filter=published",
         },
-        { icon: <Lock />, label: t("closedSurveys"), route: "/surveys?filter=Closed" },
+        {
+          icon: <Lock />,
+          label: t("closedSurveys"),
+          route: "/surveys?filter=closed",
+        },
       ],
     },
     {
@@ -87,95 +82,107 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
           label: t("responses"),
           route: "/dashboard/responses",
         },
-        // { icon: <ChartLine />, label: t("analytics"), route: "/analytics" },
       ],
     },
   ];
+
   const content = (collapsedState: boolean, showCloseBtn: boolean) => (
     <>
-      {/* Header / Profile */}
-      <div className="p-4 flex items-center justify-between border-b border-b-md">
-        <div className="flex items-center gap-3 min-w-0">
-          {mounted && displayImage ? (
-            <Images
-              src={displayImage}
-              alt="avatar"
-              width={40}
-              height={40}
-              className="rounded-full object-cover shrink-0"
-            />
-          ) : (
-            <div className="w-10 h-10 rounded-full ds-bg-form flex items-center justify-center shrink-0">
-              <UserRound size={20} className="ds-text-secondary" />
-            </div>
-          )}
+      <div className="flex-1 min-h-0 flex flex-col">
+        <div
+          className={cn(
+            "p-4 flex ds-bg-form/40",
+            collapsedState
+              ? "flex-col items-center gap-3"
+              : "items-center justify-between",
+          )}>
+          <div
+            className={cn(
+              "flex items-center gap-3 min-w-0",
+              collapsedState && "flex-col",
+            )}>
+            {mounted && displayImage ? (
+              <Images
+                src={displayImage}
+                alt="avatar"
+                width={40}
+                height={40}
+                className="rounded-full object-cover shrink-0"
+              />
+            ) : (
+              <div className="w-10 h-10 rounded-full ds-bg-form flex items-center justify-center shrink-0">
+                <UserRound size={20} className="ds-text-secondary" />
+              </div>
+            )}
 
-          {!collapsedState && (
-            <div className="min-w-0">
-              <p className="font-semibold ds-text-primary truncate">
-                {data?.name ?? ""}
-              </p>
-              <p className="text-xs ds-text-alt capitalize truncate">
-                {data?.role ?? ""}
-              </p>
-            </div>
+            {!collapsedState && (
+              <div className="min-w-0">
+                <p className="font-semibold ds-text-primary truncate">
+                  {data?.name ?? ""}
+                </p>
+                <p className="text-xs ds-text-alt capitalize truncate">
+                  {data?.role ?? ""}
+                </p>
+              </div>
+            )}
+          </div>
+
+          {showCloseBtn ? (
+            <button
+              onClick={onClose}
+              className="ds-text-secondary shrink-0 hover:ds-text-primary transition-colors"
+              aria-label="Close sidebar">
+              <X size={20} />
+            </button>
+          ) : (
+            <button
+              onClick={() => setCollapsed(!collapsed)}
+              className="ds-text-secondary shrink-0 hover:ds-text-primary transition-colors"
+              aria-label={
+                collapsedState ? "Expand sidebar" : "Collapse sidebar"
+              }>
+              <Menu size={20} />
+            </button>
           )}
         </div>
 
-        {showCloseBtn ? (
-          <button onClick={onClose} className="ds-text-secondary shrink-0">
-            <X size={20} />
-          </button>
-        ) : (
-          <button
-            onClick={() => setCollapsed(!collapsed)}
-            className="ds-text-secondary shrink-0"
-          >
-            <Menu size={20} />
-          </button>
-        )}
+        <nav className="flex-1 min-h-0 overflow-y-auto mt-4 space-y-4 px-2">
+          {menu.map((item) => (
+            <div key={item.label} className="flex flex-col gap-1">
+              {!collapsedState && (
+                <p className="ds-text-sidebar font-semibold text-xs leading-none px-2 mb-1">
+                  {item.label}
+                </p>
+              )}
+              {item.children.map((child) => (
+                <SidebarItem
+                  key={child.route}
+                  label={child.label}
+                  href={child.route}
+                  icon={child.icon}
+                  collapsed={collapsedState}
+                />
+              ))}
+            </div>
+          ))}
+        </nav>
       </div>
 
-      {/* Menu */}
-      <nav className="p-4 space-y-1 border-b border-b-md flex flex-col gap-3 overflow-y-auto">
-        {menu.map((item) => (
-          <div key={item.label} className="flex flex-col gap-2">
-            <p className="ds-text-sidebar font-semibold text-xs leading-none">
-              {item.label}
-            </p>
-            {item.children.map((child) => (
-              <SidebarItem
-                key={child.route}
-                label={child.label}
-                href={child.route}
-                icon={child.icon}
-                collapsed={collapsedState}
-              />
-            ))}
-          </div>
-        ))}
-      </nav>
-
-      {/* Bottom */}
-      <div className="p-4 space-y-1">
-        <div className="flex flex-col gap-2">
-          <p className="ds-text-sidebar font-semibold text-xs leading-none">
-            {t("others")}
-          </p>
-          <SidebarItem
-            label={t("profile")}
-            href="/profile"
-            icon={<User />}
-            collapsed={collapsedState}
-          />
-          <SidebarItem
-            onClick={handleLogout}
-            label={t("logout")}
-            href="/"
-            icon={<LogOut />}
-            collapsed={collapsedState}
-          />
-        </div>
+      <div className="p-3 border-t ds-bg-form/40 space-y-2 shrink-0">
+        <SidebarItem
+          label={t("profile")}
+          href="/profile"
+          icon={<User />}
+          collapsed={collapsedState}
+        />
+        <SidebarItem
+          onClick={handleLogout}
+          label={t("logout")}
+          href="/"
+          icon={<LogOut color="red" />}
+          collapsed={collapsedState}
+          className="text-red-500"
+        />
       </div>
     </>
   );
@@ -184,16 +191,16 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
     <>
       {/* Desktop */}
       <aside
-        className={`hidden md:flex ds-bg flex-col justify-between transition-all h-[calc(100vh-80px)]
-        ${collapsed ? "w-20" : "w-64"}
-        `}
-      >
+        className={cn(
+          "hidden md:flex sticky top-20 ds-bg flex-col justify-between transition-all duration-200 h-[calc(100vh-5rem)]",
+          collapsed ? "w-20" : "w-60",
+        )}>
         {content(collapsed, false)}
       </aside>
 
       {/* Mobile overlay + drawer */}
       <div
-        className={`fixed inset-0 z-40 bg-black/40 transition-opacity md:hidden ${
+        className={`fixed inset-0 z-[60] bg-black/40 transition-opacity md:hidden ${
           isOpen
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none"
@@ -201,10 +208,9 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
         onClick={onClose}
       />
       <aside
-        className={`fixed top-0 left-0 z-50 w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
+        className={`fixed top-0 left-0 z-[70] w-72 h-screen ds-bg flex flex-col justify-between transition-transform duration-300 md:hidden
         ${isOpen ? "translate-x-0" : "-translate-x-full"}
-        `}
-      >
+        `}>
         {content(false, true)}
       </aside>
     </>
