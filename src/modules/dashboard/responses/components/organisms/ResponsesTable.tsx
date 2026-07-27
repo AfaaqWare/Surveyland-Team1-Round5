@@ -7,6 +7,7 @@ import { useMemo, useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
 import Pagination from "@/modules/surveys/components/molecules/Pagination";
 import { AuthService } from "@/services/authService";
+import Loading from "@/app/loading";
 
 export default function ResponsesTable() {
   const t = useTranslations("dashboard.ResponsesTable");
@@ -42,11 +43,7 @@ export default function ResponsesTable() {
   );
 
   if (PendingResponses || PendingSurveys) {
-    return (
-      <div className="flex items-center justify-center py-16 ds-text-secondary text-sm">
-        {t("loading")}
-      </div>
-    );
+    return <Loading />;
   }
 
   if (AllResponsesOfUserSurveys.length === 0) {

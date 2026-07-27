@@ -21,8 +21,6 @@ export default function AddCoverBtn() {
     if (!selectedFile) return;
 
     setFile(selectedFile);
-
-    console.log(selectedFile);
   };
   return (
     <>
@@ -30,8 +28,7 @@ export default function AddCoverBtn() {
         <Button
           className="flex gap-3 ds-border-md ds-bg"
           variant="ghost"
-          onClick={handleButtonClick}
-        >
+          onClick={handleButtonClick}>
           <Image src={addCoverIcon} alt="image icon" />{" "}
           <span>{t("dashboard.addCoverBtn")}</span>
         </Button>

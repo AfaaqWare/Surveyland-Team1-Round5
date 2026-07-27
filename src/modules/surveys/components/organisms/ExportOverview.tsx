@@ -10,6 +10,10 @@ import InfoBox from "../molecules/InfoBox";
 import { useState } from "react";
 import ExportResponsesCards from "./ExportResponsesCards";
 import { useTranslations } from "next-intl";
+import Loading from "@/app/loading";
+import Icon from "@/shared/components/atoms/Icon";
+import Text from "@/shared/components/atoms/Text";
+import { Inbox } from "lucide-react";
 interface Props {
   surveyId: string;
 }
@@ -19,14 +23,26 @@ export default function ExportOverview({ surveyId }: Props) {
   const t=useTranslations("dashboard.export");
 
   if (isPending) {
-    return <div>Loading...</div>;
+    return <Loading />;
   }
-  if (!data?.data.rows.length) {
-    return "no responses yet";
-  }
+ if (!data?.data.rows.length) {
+   return (
+     <div className="flex flex-col items-center justify-center gap-3 py-40 px-4">
+       <div className="flex h-16 w-16 items-center justify-center rounded-full ds-bg-form">
+         <Icon IconComponent={Inbox} size={28} color="secondary" />
+       </div>
+       <Title size="sm" variant="dark" className="font-semibold">
+         {t("noResponsesTitle")}
+       </Title>
+       <Text size="sm" variant="secondary" className="max-w-xs text-center">
+         {t("noResponsesText")}
+       </Text>
+     </div>
+   );
+ }
 
   return (
-    <div>
+    <>
       <HeaderDashboard
         title="dashboard.export.title"
         text="dashboard.export.description"
@@ -68,6 +84,6 @@ export default function ExportOverview({ surveyId }: Props) {
           }}
         />
       </div>
-    </div>
+    </>
   );
 }

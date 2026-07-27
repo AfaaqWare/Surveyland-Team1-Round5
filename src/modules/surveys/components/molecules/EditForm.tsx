@@ -5,36 +5,86 @@ import Image from "next/image";
 import Input from "@/shared/components/atoms/Input";
 import Button from "@/shared/components/atoms/Button";
 import { FileText, PiTelegramLogo } from "@/assets/icons/icons";
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useUpdateSurvey } from "../../hooks/useUpdateSurvey";
 import { useTranslations } from "next-intl";
 import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
 import { useAlerts } from "@/shared/hooks/useAlert";
+import Loading from "@/app/loading";
+
 interface Prop {
   surveyId: string;
 }
+
+function toDatetimeLocal(value?: string) {
+  if (!value) return "";
+  const date = new Date(value);
+  if (isNaN(date.getTime())) return "";
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(
+    date.getDate(),
+  )}T${pad(date.getHours())}:${pad(date.getMinutes())}`;
+}
+
+function nowAsDatetimeLocal() {
+  return toDatetimeLocal(new Date().toISOString());
+}
+
 export default function EditForm({ surveyId }: Prop) {
   const { successAlert, errorAlert } = useAlerts();
   const t = useTranslations();
   const { mutate, isPending } = useUpdateSurvey();
   const { data, isPending: isPendingImage } = useGetSurveyById({ surveyId });
+
   const [formInputs, setFormInputs] = useState({
     title: "",
     description: "",
     deadline: "",
     status: "draft",
   });
+  const [deadlineError, setDeadlineError] = useState("");
+
+  useEffect(() => {
+    if (data) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- syncing form state from the async survey fetch once it resolves; useState's initial value can't do this since data isn't available on first render
+      setFormInputs({
+        title: data.title ?? "",
+        description: data.description ?? "",
+        deadline: toDatetimeLocal(data.deadline),
+        status: data.status ?? "draft",
+      });
+    }
+  }, [data]);
 
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
     >,
   ) => {
-    setFormInputs({ ...formInputs, [e.target.name]: e.target.value });
+    const { name, value } = e.target;
+
+    setFormInputs((prev) => ({
+      ...prev,
+      [name]: value,
+    }));
+
+    if (name === "deadline") {
+      setDeadlineError(
+        value && new Date(value) < new Date()
+          ? t("dashboard.editSurvey.deadlinePast")
+          : "",
+      );
+    }
   };
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
+
+    if (new Date(formInputs.deadline) < new Date()) {
+      setDeadlineError(t("dashboard.editSurvey.deadlinePast"));
+      return;
+    }
+
     const payload = {
       ...formInputs,
       deadline: new Date(formInputs.deadline).toISOString(),
@@ -51,21 +101,26 @@ export default function EditForm({ surveyId }: Prop) {
       },
     );
   };
+
   const handleCancelData = () => {
-    setFormInputs({
-      title: "",
-      description: "",
-      deadline: "",
-      status: "draft",
-    });
+    if (data) {
+      setFormInputs({
+        title: data.title ?? "",
+        description: data.description ?? "",
+        deadline: toDatetimeLocal(data.deadline),
+        status: data.status ?? "draft",
+      });
+      setDeadlineError("");
+    }
   };
+
+  if (isPendingImage) return <Loading />;
+
   return (
     <form
       onSubmit={handleSubmit}
       className="ds-p-lg w-full flex flex-col gap-4">
-      {/* Form */}
       <div className="w-full flex flex-col lg:flex-row lg:items-start gap-4">
-        {/* Form Content */}
         <div className="w-full lg:w-3/5 ds-bg flex flex-col gap-6 p-4.5 rounded-md">
           {/* Title */}
           <div className="flex flex-col gap-2.5">
@@ -112,11 +167,19 @@ export default function EditForm({ surveyId }: Prop) {
             </Text>
             <Input
               type="datetime-local"
-              className="ds-border-gray p-2"
+              className={
+                deadlineError ? "border-red-500 p-2" : "ds-border-gray p-2"
+              }
               name="deadline"
+              min={nowAsDatetimeLocal()}
               value={formInputs.deadline}
               onChange={handleChange}
             />
+            {deadlineError && (
+              <Text size="xs" className="text-red-600">
+                {deadlineError}
+              </Text>
+            )}
           </div>
           {/* Status */}
           <div className="flex flex-col gap-2.5">
@@ -147,9 +210,7 @@ export default function EditForm({ surveyId }: Prop) {
               {t("dashboard.editSurvey.subimage")}
             </Text>
           </div>
-          {isPendingImage ? (
-            t("dashboard.editSurvey.loading")
-          ) : !data ? (
+          {!data ? (
             t("dashboard.editSurvey.surveynotfound")
           ) : data.cover ? (
             <Image
@@ -168,12 +229,6 @@ export default function EditForm({ surveyId }: Prop) {
       <div className="ds-bg h-22 flex flex-row justify-between items-center p-2 lg:p-4.5 rounded-md">
         <Button
           onClick={handleCancelData}
-          disabled={
-            formInputs.title === "" &&
-            formInputs.description === "" &&
-            formInputs.deadline === "" &&
-            formInputs.status === "draft"
-          }
           size="sm"
           variant="outline1"
           className="ds-border-sm w-25 lg:w-34 h-9">
@@ -184,7 +239,8 @@ export default function EditForm({ surveyId }: Prop) {
           disabled={
             formInputs.title === "" ||
             formInputs.deadline === "" ||
-            formInputs.description === ""
+            formInputs.description === "" ||
+            !!deadlineError
           }
           size="sm"
           variant="primary"
