@@ -11,7 +11,6 @@ export default function AboutCards() {
           alt={card.alt}
           titleKey={card.titleKey}
           textKey={card.textKey}
-          onUseTemplate={() => console.log(`clicked ${card.id}`)}
         />
       ))}
     </div>

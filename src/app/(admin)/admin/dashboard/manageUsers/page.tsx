@@ -24,10 +24,6 @@ export default function Page() {
 
   const totalPages = Math.ceil(usersData.length / usersPerPage);
 
-  console.log("users", users);
-  console.log("length", users?.length);
-  console.log("currentPage", currentPage);
-  console.log("paginatedUsers", paginatedUsers);
 
   if (isLoading) {
     return <div>{t("loading")}</div>;

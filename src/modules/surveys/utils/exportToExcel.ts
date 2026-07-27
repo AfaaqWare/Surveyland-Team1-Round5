@@ -21,12 +21,7 @@ export const exportToExcel = (
 
     return item;
   });
-
-  // 👇 حطه هنا
-  console.log(headers);
-  console.log(rows);
-  console.log(excelData);
-  console.log(excelData[0]);
+  
   const worksheet = XLSX.utils.json_to_sheet(excelData);
 
   const workbook = XLSX.utils.book_new();

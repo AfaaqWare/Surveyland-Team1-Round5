@@ -47,7 +47,6 @@ export default function ForgotPasswordForm() {
             // Store the OTP from the response
             if (response.data?.otp) {
               sessionStorage.setItem("actual_otp", response.data.otp);
-              console.log("OTP stored:", response.data.otp);
             }
 
             successAlert(response.message || t("auth.forget.success"));

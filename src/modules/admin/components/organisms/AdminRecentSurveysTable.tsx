@@ -31,7 +31,6 @@ export default function AdminRecentSurveysTable() {
         </div>
       </div>
     );
-  console.log(data?.data);
   const recent = [...(data?.data ?? [])].reverse().slice(0, 4);
   const RecentSurveysًWithResponsesCount = recent.map((survey) => ({
     surveyId: survey.id,
