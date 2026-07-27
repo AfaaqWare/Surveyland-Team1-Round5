@@ -34,7 +34,7 @@ export default function DashboardTemplate({ children }: Props) {
             />
           )}
         </div>
-        <main className="flex-1 pt-20 p-3">{children}</main>
+        <main className="flex-1 min-w-0 pt-20 p-3">{children}</main>{" "}
       </div>
     </div>
   );
