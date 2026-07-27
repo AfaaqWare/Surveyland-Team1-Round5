@@ -5,7 +5,7 @@ import Text from "@/shared/components/atoms/Text";
 import { useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import Pagination from "@/modules/surveys/components/molecules/Pagination";
 import { AuthService } from "@/services/authService";
 import Loading from "@/app/loading";
 
@@ -104,36 +104,11 @@ export default function ResponsesTable() {
           })}
         </Text>
 
-        <div className="flex items-center gap-1.5 px-4">
-          <button
-            disabled={currentPage === 1}
-            onClick={() => setCurrentPage((prev) => prev - 1)}
-            aria-label="Previous page"
-            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
-            <ChevronLeft size={16} />
-          </button>
-
-          {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-            <button
-              key={page}
-              onClick={() => setCurrentPage(page)}
-              className={`w-8 h-8 rounded-md text-sm font-medium transition-colors ${
-                page === currentPage
-                  ? "ds-bg-primary ds-text-white"
-                  : "border ds-text-secondary hover:ds-bg-secondary"
-              }`}>
-              {page}
-            </button>
-          ))}
-
-          <button
-            disabled={currentPage === totalPages}
-            onClick={() => setCurrentPage((prev) => prev + 1)}
-            aria-label="Next page"
-            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
-            <ChevronRight size={16} />
-          </button>
-        </div>
+        <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          onPageChange={setCurrentPage}
+        />
       </div>
     </div>
   );
