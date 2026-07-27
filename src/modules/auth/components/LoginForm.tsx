@@ -22,8 +22,6 @@ export default function LoginForm() {
   };
 
   const handleSubmit = (e: FormEvent) => {
-    console.log(ENV.API_URL);
-    console.log(form);
     e.preventDefault();
     mutate(form, {
       onSuccess: () => {

@@ -881,7 +881,9 @@
       "exportExcel": "Export Excel",
       "fileExported": "The file be exported in Excel format (.Xlsx)",
       "question": "Question",
-      "response": "Response"
+      "response": "Response",
+      "noResponsesTitle": "No Responses Yet",
+      "noResponsesText": "Once people start submitting this survey, their responses will show up here."
     }
   },
   "createSurvey": {

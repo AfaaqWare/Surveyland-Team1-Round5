@@ -1,5 +1,4 @@
 import CardImg from "@/shared/components/atoms/CardImg";
-import SurveyCardDropdown from "../molecules/SurveyCardDropdown";
 import { FileText } from "lucide-react";
 
 interface Props {
@@ -11,14 +10,7 @@ interface Props {
   onDelete: () => void;
 }
 
-export default function SurveyCardImage({
-  cover,
-  onPreview,
-  onEdit,
-  onPublish,
-  onCopyLink,
-  onDelete,
-}: Props) {
+export default function SurveyCardImage({ cover }: Props) {
   return (
     <div className="relative w-full">
       <div className="rounded-t-2xl overflow-hidden">
@@ -33,15 +25,6 @@ export default function SurveyCardImage({
             <FileText size={40} className="text-gray-300 dark:text-gray-600" />
           </div>
         )}
-      </div>
-      <div className="absolute top-3 right-3">
-        <SurveyCardDropdown
-          onPreview={onPreview}
-          onEdit={onEdit}
-          onPublish={onPublish}
-          onCopyLink={onCopyLink}
-          onDelete={onDelete}
-        />
       </div>
     </div>
   );

@@ -13,7 +13,6 @@ export function useSurveys(): UseSurveysReturn {
     queryKey: ["surveys"],
     queryFn: async () => {
       const result = await getAllSurveys();
-      console.log("surveys result", result);
       return result;
     },
   });

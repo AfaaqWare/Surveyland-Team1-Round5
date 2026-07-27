@@ -59,7 +59,6 @@ export default function ContactForm() {
         <Button
           type="button"
           size="md"
-          onClick={() => console.log("send message clicked")}
           className="w-full flex items-center justify-center gap-2 mt-auto">
           <Send size={18} />
           {t("submitBtn")}

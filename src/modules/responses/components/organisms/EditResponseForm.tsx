@@ -9,15 +9,12 @@ import Text from "@/shared/components/atoms/Text";
 import { useEffect, useState } from "react";
 import { useGetSurveyById } from "@/modules/dashboard/surveys/hooks/useGetSurveyById";
 import SurveyAnswers from "../molecules/SurveyAnswers";
-// import ResponseFormActions from "../molecules/ResponseFormActions";
-// import { useRouter } from "next/navigation";
-// import { successAlert, errorAlert } from "@/shared/utils/sweetAlert";
-// import { useUpdateResponse } from "@/modules/dashboard/responses/hooks/useUpdateResponse";
 import Button from "@/shared/components/atoms/Button";
 import Link from "next/link";
 import Icon from "@/shared/components/atoms/Icon";
 import { Pencil } from "@/assets/icons/icons";
 import { AuthService } from "@/services/authService";
+import Loading from "@/app/loading";
 
 interface Props {
   responseId: string;
@@ -27,13 +24,11 @@ export default function EditResponseForm({ responseId }: Props) {
   const t = useTranslations("updateResponse");
   const { data, isLoading: responseLoading } = useGetResponseById(responseId);
   const response = data?.data;
-  // const router = useRouter();
 
   const { surveys, isLoading: surveysLoading } = useSurveys();
   const { data: surveyData, isLoading: surveyLoading } = useGetSurveyById({
     surveyId: response?.surveyId ?? "",
   });
-  // const { mutate: updateResponse } = useUpdateResponse();
 
   const respondentName = response?.respondentName ?? "";
 
@@ -55,33 +50,8 @@ export default function EditResponseForm({ responseId }: Props) {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  // const handleSave = () => {
-  //   if (!response) return;
-
-  //   updateResponse(
-  //     {
-  //       responseId,
-  //       updatedData: {
-  //         surveyId: response.surveyId,
-  //         respondentName,
-  //         respondentEmail: response.respondentEmail,
-  //         answers,
-  //       },
-  //     },
-  //     {
-  //       onSuccess: () => {
-  //         successAlert(t("updateSucceeded"));
-  //         router.back();
-  //       },
-  //       onError: () => {
-  //         errorAlert(t("updateFailed"));
-  //       },
-  //     },
-  //   );
-  // };
-
   if (responseLoading || surveysLoading || surveyLoading)
-    return <div>{t("loadingResponse")}</div>;
+    return <Loading />;
   if (!response) return <div>{t("responseNotFound")}</div>;
 
   return (
@@ -102,13 +72,11 @@ export default function EditResponseForm({ responseId }: Props) {
           {AuthService.getRole() === "ADMIN" ? (
             <Link
               href={`/admin/dashboard/responses/${responseId}/updateResponse`}
-              className="block"
-            >
+              className="block">
               <Button
                 size="sm"
                 className="h-10 gap-2 w-full mt-3 ds-text-white"
-                variant="primary"
-              >
+                variant="primary">
                 <Icon IconComponent={Pencil} size={20} color="white" />
                 {t("edit")}
               </Button>
@@ -123,8 +91,7 @@ export default function EditResponseForm({ responseId }: Props) {
         <div
           style={{
             width: isLg ? "45%" : "100%",
-          }}
-        >
+          }}>
           <ResponseInformation
             response={response}
             surveyTitle={surveyTitle}
@@ -135,16 +102,6 @@ export default function EditResponseForm({ responseId }: Props) {
           <SurveyAnswers questions={questions} answers={answers} />
         </div>
       </div>
-
-      {/* <ResponseFormActions
-        onCancel={() => router.back()}
-        onReset={() => {
-          setRespondentName(response.respondentName);
-          setAnswers(response.answers);
-        }}
-        onSave={handleSave}
-        isPending={isPending}
-      /> */}
     </div>
   );
 }

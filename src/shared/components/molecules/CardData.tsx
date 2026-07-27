@@ -12,7 +12,6 @@ interface CardDataProps {
   alt?: string;
   titleKey: string;
   textKey: string;
-  onUseTemplate?: () => void;
 }
 
 export default function CardData({
@@ -20,7 +19,6 @@ export default function CardData({
   alt = "",
   titleKey,
   textKey,
-  onUseTemplate,
 }: CardDataProps) {
   const t = useTranslations();
 
@@ -33,7 +31,7 @@ export default function CardData({
       <CardLabel label={t(titleKey)} />
       <CardText text={t(textKey)} />
 
-      <Button variant="primary" size="md" onClick={onUseTemplate}>
+      <Button variant="primary" size="md">
         {t("aboutPage.CardsSection.btn")}
       </Button>
     </div>

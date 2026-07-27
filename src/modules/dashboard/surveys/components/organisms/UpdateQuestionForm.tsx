@@ -6,8 +6,8 @@ import Title from "@/shared/components/atoms/Title";
 import { FaPlus, RiDeleteBinFill } from "@/assets/icons/icons";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import useUpdateQuestion from "../../hooks/useUpdateQuestion";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
+import { useUpdateQuestion } from "../../hooks/useUpdateQuestion";
 
 interface Props {
   surveyId: string;

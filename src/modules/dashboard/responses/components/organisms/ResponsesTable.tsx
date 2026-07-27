@@ -7,6 +7,7 @@ import { useMemo, useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { AuthService } from "@/services/authService";
+import Loading from "@/app/loading";
 
 export default function ResponsesTable() {
   const t = useTranslations("dashboard.ResponsesTable");
@@ -42,11 +43,7 @@ export default function ResponsesTable() {
   );
 
   if (PendingResponses || PendingSurveys) {
-    return (
-      <div className="flex items-center justify-center py-16 ds-text-secondary text-sm">
-        {t("loading")}
-      </div>
-    );
+    return <Loading />;
   }
 
   if (AllResponsesOfUserSurveys.length === 0) {
@@ -112,8 +109,7 @@ export default function ResponsesTable() {
             disabled={currentPage === 1}
             onClick={() => setCurrentPage((prev) => prev - 1)}
             aria-label="Previous page"
-            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
-          >
+            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
             <ChevronLeft size={16} />
           </button>
 
@@ -125,8 +121,7 @@ export default function ResponsesTable() {
                 page === currentPage
                   ? "ds-bg-primary ds-text-white"
                   : "border ds-text-secondary hover:ds-bg-secondary"
-              }`}
-            >
+              }`}>
               {page}
             </button>
           ))}
@@ -135,8 +130,7 @@ export default function ResponsesTable() {
             disabled={currentPage === totalPages}
             onClick={() => setCurrentPage((prev) => prev + 1)}
             aria-label="Next page"
-            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
-          >
+            className="flex items-center justify-center w-8 h-8 rounded-md border ds-text-secondary transition-colors hover:ds-bg-secondary disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent">
             <ChevronRight size={16} />
           </button>
         </div>

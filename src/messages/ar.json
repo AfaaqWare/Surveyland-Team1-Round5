@@ -25,6 +25,30 @@
       "title3": "تحليل الردود",
       "description3": "احصل على رؤى فورية من خلال مخططات واضحة وتقارير قابلة للتنزيل"
     },
+    "secondSection": {
+      "header": {
+        "title": "٢. أبحاث <highlight>السوق</highlight>",
+        "text": "عرض الكل ←"
+      },
+      "sec2Cards": {
+        "card1": {
+          "title": "استبيان الوعي بالعلامة التجارية",
+          "text": "يقيس مدى معرفة الناس بعلامتك التجارية"
+        },
+        "card2": {
+          "title": "استبيان تسعير المنتج",
+          "text": "يجمع آراء العملاء حول مدى تقبل الأسعار"
+        },
+        "card3": {
+          "title": "استبيان تفضيلات المستهلك",
+          "text": "يحدد احتياجات ورغبات العملاء"
+        },
+        "card4": {
+          "title": "استبيان تحليل المنافسين",
+          "text": "يقارن علامتك التجارية بالمنافسين"
+        }
+      }
+    },
     "firstSection": {
       "header": {
         "title1": "الأكثر <highlight>شيوعاً</highlight>",
@@ -90,36 +114,6 @@
         "mainbtn": "غير متأكد؟ اطلع على جميع خطط الأسعار"
       }
     },
-    "sixthSection": {
-      "header": {
-        "title2": "٣. التعليم <highlight>والتدريب</highlight>",
-        "text": "عرض الكل ←"
-      }
-    },
-    "secondSection": {
-      "header": {
-        "title": "٢. أبحاث <highlight>السوق</highlight>",
-        "text": "عرض الكل ←"
-      },
-      "sec2Cards": {
-        "card1": {
-          "title": "استبيان الوعي بالعلامة التجارية",
-          "text": "يقيس مدى معرفة الناس بعلامتك التجارية"
-        },
-        "card2": {
-          "title": "استبيان تسعير المنتج",
-          "text": "يجمع آراء العملاء حول مدى تقبل الأسعار"
-        },
-        "card3": {
-          "title": "استبيان تفضيلات المستهلك",
-          "text": "يحدد احتياجات ورغبات العملاء"
-        },
-        "card4": {
-          "title": "استبيان تحليل المنافسين",
-          "text": "يقارن علامتك التجارية بالمنافسين"
-        }
-      }
-    },
     "fifthSection": {
       "header": {
         "title": "٤. الفعاليات <highlight>تقييم</highlight>",
@@ -142,6 +136,27 @@
           "title": "استبيان الفعاليات الافتراضية",
           "text": "يجمع آراء المستخدمين حول الفعاليات الأونلاين"
         }
+      }
+    },
+    "sixthSection": {
+      "header": {
+        "title2": "٣. التعليم <highlight>والتدريب</highlight>",
+        "text": "عرض الكل ←"
+      },
+      "imgCards": {
+        "card6": {
+          "title": "استطلاع تقييم الدورة",
+          "text": "يقيّم محتوى الدورة وطريقة تقديمها"
+        },
+        "card7": {
+          "title": "استطلاع مخرجات التعلم",
+          "text": "يقيس المعرفة أو المهارات المكتسبة"
+        },
+        "card8": {
+          "title": "استطلاع رضا الطلاب",
+          "text": "يقيس التجربة التعليمية الشاملة"
+        },
+        "btn": "استخدم القالب"
       }
     },
     "footer": {
@@ -170,14 +185,14 @@
     "heroSection1": {
       "title": "استبيانات ذكية<highlight1> وبسيطة</highlight1>",
       "text": "أنشئ استبيانات، وشاركها بسهولة، واحصل على آراء حقيقية. يتيح لك Survey Land إنشاء أسئلة اختيار من متعدد، وصناديق تعليقات، والمزيد — كل ذلك في منصة واحدة بسيطة.",
-      "btn1": "استكشف",
-      "btn2": "إنشاء"
+      "btn1": "إنشاء",
+      "btn2": "استكشف"
     },
     "secondSection": {
-      "titleSection": "Trading Action",
-      "smallBox1": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
-      "smallBox2": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" },
-      "smallBox3": { "title": "$45,345,654", "text": "ALL TIME TRADE VALUE" }
+      "titleSection": "إجراءات <highlight1>التداول</highlight1>",
+      "smallBox1": { "title": "$45,345,654", "text": "إجمالي قيمة التداول" },
+      "smallBox2": { "title": "$45,345,654", "text": "إجمالي قيمة التداول" },
+      "smallBox3": { "title": "$45,345,654", "text": "إجمالي قيمة التداول" }
     },
     "heroSection2": {
       "title": "مهمتنا",
@@ -248,6 +263,7 @@
         }
       }
     },
+    "btn": "انضم إلى الفريق",
     "heroSection3": {
       "heading": "قائد <highlight>الفريق</highlight>",
       "title": "انضم إلى الفريق",
@@ -592,23 +608,6 @@
       "DeletingSucceeded": "تم حذف السؤال بنجاح",
       "DeletingFailed": "فشل حذف السؤال"
     },
-    "surveyPreview": {
-      "title": "معاينة الاستبيان",
-      "text": "هكذا سيظهر استبيانك للمستجيبين.",
-      "deadline": "الموعد النهائي:",
-      "createdAt": "تاريخ الإنشاء:",
-      "writeAnswer": "اكتب إجابتك هنا...",
-      "surveyOverview": "نظرة عامة على الاستبيان",
-      "total": "إجمالي الأسئلة",
-      "requiredQuestions": "الأسئلة الإلزامية",
-      "textArea": "إجابة نصية",
-      "mcq": "اختيار من متعدد",
-      "lastUpdated": "آخر تحديث"
-    },
-    "responses": {
-      "title": "الردود",
-      "view": "عرض وإدارة جميع الردود على الاستبيانات"
-    },
     "header": {
       "title": "لوحة التحكم",
       "welcome": "مرحبًا بعودتك، {name}. إليك آخر المستجدات حول استبياناتك.",
@@ -655,81 +654,29 @@
       "deletedSurvey": "استبيان محذوف",
       "noSurveys": "لا توجد استبيانات حتي الان"
     },
-    "GetAllUsers": {
-      "title": "جميع المستخدمين",
-      "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land",
-      "user": "المستخدم",
-      "emailverify": "التحقق من البريد الإلكتروني",
-      "role": "الدور",
-      "createdAt": "تاريخ الإنشاء",
-      "actions": "الإجراءات",
-      "verified": "تم التحقق",
-      "notVerified": "غير مُتحقق",
-      "delete": "حذف",
+    "addCoverBtn": "إضافة غلاف",
+    "titleEditor": {
+      "untitled": "بدون عنوان",
       "edit": "تعديل",
-      "showing": "عرض {from} إلى {to} من أصل {total} مستخدم",
-      "loading": "جار التحميل..."
-    },
-    "editQuestion": {
-      "title": "تعديل السؤال",
-      "editingQuestion": "تعديل السؤال #{number}",
-      "questionType": "نوع السؤال",
-      "mcq": "اختيار من متعدد",
-      "textQuestion": "سؤال نصي",
-      "questionText": "نص السؤال",
-      "questionTextPlaceholder": "ما هي لغتك المفضلة؟",
-      "choices": "الخيارات",
-      "choicePlaceholder": "خيار {number}",
-      "removeChoice": "حذف الخيار {number}",
-      "addChoice": "إضافة خيار",
-      "required": "مطلوب",
-      "updateQuestion": "تحديث السؤال",
-      "updating": "جارٍ التحديث...",
-      "updatedSuccessfully": "تم تحديث السؤال بنجاح",
-      "failedToUpdate": "حدث خطأ ما",
-      "editQuestion": "تعديل السؤال",
-      "updateSucceeded": "تم تحديث السؤال بنجاح",
-      "updateFailed": "فشل تحديث السؤال",
-      "questionId": "معرّف السؤال",
-      "cancel": "إلغاء"
-    },
-    "editRole": {
-      "title": "تعديل دور المستخدم",
-      "description": "حدّث دور المستخدم والصلاحيات الخاصة به.",
-      "loading": "جارٍ التحميل...",
-      "noUser": "لا يوجد مستخدم",
-      "userInfo": "معلومات المستخدم",
-      "name": "الاسم الكامل",
-      "email": "البريد الإلكتروني",
-      "emailStatus": "حالة البريد الإلكتروني",
-      "joinDate": "تاريخ الانضمام",
-      "verified": "تم التحقق",
-      "notVerified": "غير مُتحقق",
-      "roleManagement": "إدارة الأدوار",
-      "currentRole": "الدور الحالي",
-      "user": "مستخدم",
-      "editor": "محرر",
-      "admin": "مدير",
-      "cancel": "إلغاء",
       "save": "حفظ"
     },
-    "ResponsesTable": {
-      "respondent": "المجيب",
-      "email": "البريد الإلكتروني",
-      "surveyId": "معرّف الاستبيان",
-      "answers": "الإجابات",
-      "submittedAt": "تاريخ الإرسال",
-      "actions": "الإجراءات",
-      "showing": "عرض {from} إلى {to} من أصل {total} استجابة",
-      "loading": "جار التحميل..."
+    "question": {
+      "q": "س",
+      "placeholder": "أدخل سؤالك",
+      "multi": "اختيار متعدد",
+      "comment": "مربع تعليق"
     },
-    "noSurveys": {
-      "loading": "جارٍ التحميل...",
-      "title": "مرحبًا، {name}",
-      "description": "مرحبًا بعودتك {name}، إليك آخر المستجدات حول استبياناتك.",
-      "createSurvey": "إنشاء استبيان",
-      "noSurveys": "لم يتم إنشاء أي استبيانات بعد. لإنشاء استبيان، اضغط على إنشاء استبيان.",
-      "noSurveysImg": "لا توجد استبيانات"
+    "CommentQuestionsPreview": {
+      "preview": "معاينة السؤال",
+      "view": "عرض الخطط",
+      "create": "إنشاء استبيان",
+      "addLogo": "إضافة شعار",
+      "explain": "شرح مفاهيم الفيزياء",
+      "edit": "تعديل",
+      "done": "تم",
+      "send": "إرسال الاستبيان",
+      "publishSucceeded": "تم نشر الاستبيان بنجاح",
+      "publishFailed": "فشل نشر الاستبيان، حاول مرة أخرى"
     },
     "editSurvey": {
       "edit": "تعديل الاستبيان",
@@ -753,6 +700,21 @@
       "failed": "فشل تحديث الاستبيان، حاول مرة أخرى",
       "surveynotfound": "لم يتم العثور على الاستبيان",
       "surveyimage": "صورة الاستبيان"
+    },
+    "GetAllUsers": {
+      "title": "جميع المستخدمين",
+      "subtitle": "عرض جميع المستخدمين المسجلين في Survey Land",
+      "user": "المستخدم",
+      "emailverify": "التحقق من البريد الإلكتروني",
+      "role": "الدور",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات",
+      "verified": "تم التحقق",
+      "notVerified": "غير مُتحقق",
+      "delete": "حذف",
+      "edit": "تعديل",
+      "showing": "عرض {from} إلى {to} من أصل {total} مستخدم",
+      "loading": "جار التحميل..."
     },
     "addQuestion": {
       "publishedSuccessfully": "تم نشر الرابط بنجاح",
@@ -797,10 +759,89 @@
       "requiredQuestion": "سؤال إجباري",
       "saveQuestion": "حفظ السؤال"
     },
+    "surveyPreview": {
+      "title": "معاينة الاستبيان",
+      "text": "هكذا سيظهر استبيانك للمستجيبين.",
+      "deadline": "الموعد النهائي:",
+      "createdAt": "تاريخ الإنشاء:",
+      "writeAnswer": "اكتب إجابتك هنا...",
+      "surveyOverview": "نظرة عامة على الاستبيان",
+      "total": "إجمالي الأسئلة",
+      "requiredQuestions": "الأسئلة الإلزامية",
+      "textArea": "إجابة نصية",
+      "mcq": "اختيار من متعدد",
+      "lastUpdated": "آخر تحديث"
+    },
+    "editQuestion": {
+      "title": "تعديل السؤال",
+      "editingQuestion": "تعديل السؤال #{number}",
+      "questionType": "نوع السؤال",
+      "mcq": "اختيار من متعدد",
+      "textQuestion": "سؤال نصي",
+      "questionText": "نص السؤال",
+      "questionTextPlaceholder": "ما هي لغتك المفضلة؟",
+      "choices": "الخيارات",
+      "choicePlaceholder": "خيار {number}",
+      "removeChoice": "حذف الخيار {number}",
+      "addChoice": "إضافة خيار",
+      "required": "مطلوب",
+      "updateQuestion": "تحديث السؤال",
+      "updating": "جارٍ التحديث...",
+      "updatedSuccessfully": "تم تحديث السؤال بنجاح",
+      "failedToUpdate": "حدث خطأ ما",
+      "editQuestion": "تعديل السؤال",
+      "updateSucceeded": "تم تحديث السؤال بنجاح",
+      "updateFailed": "فشل تحديث السؤال",
+      "questionId": "معرّف السؤال",
+      "cancel": "إلغاء"
+    },
+    "responses": {
+      "title": "الردود",
+      "view": "عرض وإدارة جميع الردود على الاستبيانات"
+    },
+    "editRole": {
+      "title": "تعديل دور المستخدم",
+      "description": "حدّث دور المستخدم والصلاحيات الخاصة به.",
+      "loading": "جارٍ التحميل...",
+      "noUser": "لا يوجد مستخدم",
+      "userInfo": "معلومات المستخدم",
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "emailStatus": "حالة البريد الإلكتروني",
+      "joinDate": "تاريخ الانضمام",
+      "verified": "تم التحقق",
+      "notVerified": "غير مُتحقق",
+      "roleManagement": "إدارة الأدوار",
+      "currentRole": "الدور الحالي",
+      "user": "مستخدم",
+      "editor": "محرر",
+      "admin": "مدير",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "ResponsesTable": {
+      "respondent": "المجيب",
+      "email": "البريد الإلكتروني",
+      "surveyId": "معرّف الاستبيان",
+      "answers": "الإجابات",
+      "submittedAt": "تاريخ الإرسال",
+      "actions": "الإجراءات",
+      "showing": "عرض {from} إلى {to} من أصل {total} استجابة",
+      "loading": "جار التحميل..."
+    },
+    "noSurveys": {
+      "loading": "جارٍ التحميل...",
+      "title": "مرحبًا، {name}",
+      "description": "مرحبًا بعودتك {name}، إليك آخر المستجدات حول استبياناتك.",
+      "createSurvey": "إنشاء استبيان",
+      "noSurveys": "لم يتم إنشاء أي استبيانات بعد. لإنشاء استبيان، اضغط على إنشاء استبيان.",
+      "noSurveysImg": "لا توجد استبيانات"
+    },
     "getSurvey": {
       "publish": "نشر الاستبيان",
       "createdAt": "تاريخ الإنشاء:",
       "questions": "الأسئلة:",
+      "Export": "تصدير",
       "deadline": "الموعد النهائي:",
       "overview": "نظرة عامة",
       "surveyId": "معرّف الاستبيان",
@@ -815,7 +856,6 @@
       "edit": "تعديل",
       "preview": "معاينة",
       "delete": "حذف",
-      "Export": "تصدير",
       "notPublishedYet": "لم يُنشر بعد"
     },
     "export": {
@@ -842,7 +882,9 @@
       "exportExcel": "تصدير إلى Excel",
       "fileExported": "سيتم تصدير الملف بصيغة Excel (.Xlsx)",
       "question": "السؤال",
-      "response": "الإجاية"
+      "response": "الإجاية",
+      "noResponsesTitle": "لا توجد ردود بعد",
+      "noResponsesText": "بمجرد أن يبدأ الأشخاص في إرسال هذا الاستبيان، ستظهر ردودهم هنا."
     }
   },
   "createSurvey": {
