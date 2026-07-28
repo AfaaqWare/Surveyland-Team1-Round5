@@ -42,6 +42,7 @@ import {
   BadgeCheck,
   Trash2,
   CircleX,
+  MessageCircleReply,
 } from "lucide-react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineEmail, MdPersonOutline } from "react-icons/md";
@@ -120,4 +121,5 @@ export {
   BadgeCheck,
   Trash2,
   CircleX,
+  MessageCircleReply,
 };

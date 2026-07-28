@@ -174,7 +174,7 @@ SurveyLand has three roles with distinct permission levels — admins have eleva
 **Admin**
 - Has all User permissions
 - View all users
-- View and edit all survey responses
+- Manage all survey responses (view, edit, and delete)
 
 **Guest**
 - Access public surveys via a shared survey link

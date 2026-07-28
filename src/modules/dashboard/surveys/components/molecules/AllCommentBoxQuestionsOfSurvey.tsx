@@ -31,7 +31,7 @@ export default function AllCommentBoxQuestionsOfSurvey({ surveyId }: Prop) {
     mutate(
       { surveyId },
       {
-        onSuccess: (res) => {
+        onSuccess: () => {
           successAlert(t("dashboard.CommentQuestionsPreview.publishSucceeded"));
           setPublished(true);
         },
