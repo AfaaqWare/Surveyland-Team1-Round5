@@ -162,7 +162,7 @@ The app will be available at `http://localhost:3000`.
 
 ## User Roles
 
-SurveyLand has two roles with distinct permission levels — admins have elevated, platform-wide access that regular users do not.
+SurveyLand has three roles with distinct permission levels — admins have elevated, platform-wide access that regular users do not.
 
 **User**
 - Create and manage surveys
@@ -172,7 +172,14 @@ SurveyLand has two roles with distinct permission levels — admins have elevate
 - Update personal profile
 
 **Admin**
-// ADD 
+- Has all User permissions
+- View all users
+- View and edit all survey responses
+
+**Guest**
+- Access public surveys via a shared survey link
+- Submit survey responses without creating an account
+
 ## Survey Lifecycle
 
 ```
