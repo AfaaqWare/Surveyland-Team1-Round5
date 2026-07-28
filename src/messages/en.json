@@ -204,6 +204,7 @@
       "texthighlight": "team",
       "box": {
         "title": "leader <highlight>ship</highlight>",
+        "subtitle": "team",
         "text": "View all "
       },
       "cards": {
@@ -565,7 +566,8 @@
       "others": "Others",
       "mySurveys": "My Surveys",
       "createSurvey": "Create Survey",
-      "loggedOutSuccessfully": "Logged Out Successfully"
+      "loggedOutSuccessfully": "Logged Out Successfully",
+      "allResponses": "All Responses"
     },
     "profile": {
       "title": "Account Information",
@@ -998,7 +1000,11 @@
     "saving": "Saving...",
     "title": "Response Details",
     "description": "View the complete details of this response",
-    "edit": "View And Edit"
+    "edit": "View And Edit",
+    "deleteResponse": "Delete Response",
+    "deleting": "Deleting...",
+    "deleteSucceeded": "Response Is Deleted Successfully",
+    "deleteFailed": "Response Is Failed To Delete, Try Again"
   },
   "alerts": {
     "successTitle": "Success!",

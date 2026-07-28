@@ -6,7 +6,6 @@ import { useTranslations } from "next-intl";
 import { useMemo, useState } from "react";
 import ResponsesRow from "../molecules/ResponsesRow";
 import Pagination from "@/modules/surveys/components/molecules/Pagination";
-import { AuthService } from "@/services/authService";
 import Loading from "@/app/loading";
 
 export default function ResponsesTable() {
@@ -21,11 +20,9 @@ export default function ResponsesTable() {
       AllSurveysOfUser?.data.map((survey) => survey.id) ?? [];
 
     const responses =
-      AuthService.getRole() === "ADMIN"
-        ? (AllResponses?.data ?? [])
-        : (AllResponses?.data.filter((response) =>
-            AllSurveysId.includes(response.surveyId),
-          ) ?? []);
+      AllResponses?.data.filter((response) =>
+        AllSurveysId.includes(response.surveyId),
+      ) ?? [];
 
     return [...responses].reverse();
   }, [AllResponses, AllSurveysOfUser]);

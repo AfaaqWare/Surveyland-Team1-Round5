@@ -3,14 +3,18 @@ import Title from "@/shared/components/atoms/Title";
 import Text from "@/shared/components/atoms/Text";
 import Button from "@/shared/components/atoms/Button";
 import InputForm from "@/shared/components/atoms/Input";
-import { MdOutlineEmail,TbLockPassword,FaGithub,FcGoogle} from "@/assets/icons/icons";
+import {
+  MdOutlineEmail,
+  TbLockPassword,
+  FaGithub,
+  FcGoogle,
+} from "@/assets/icons/icons";
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useLogin } from "../hooks/useLogin";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
-import { ENV } from "@/config/env";
 export default function LoginForm() {
   const { mutate, isPending } = useLogin();
   const t = useTranslations();
