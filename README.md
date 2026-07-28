@@ -1,302 +1,188 @@
-📝 SurveyLand Frontend
+# SurveyLand
 
-A modern and scalable frontend application for SurveyLand, a platform that enables users to create surveys, manage questions, publish survey links, collect responses, and analyze results efficiently.
+A full-featured, bilingual survey management platform built with Next.js and TypeScript — enabling users to create, publish, and analyze surveys through a polished, accessible, dark/light, RTL/LTR-ready interface.
 
-Built with Next.js, TypeScript, and a modular feature-based architecture, the application focuses on performance, maintainability, accessibility, and a smooth user experience
+**Live demo:** [surveyland-team1-round5.vercel.app](https://surveyland-team1-round5.vercel.app)
 
----------
-
-## Installation
-
-1. Clone the repository:
-   ```sh
-   https://github.com/AfaaqWare/Surveyland-Team1-Round5
-   cd Surveyland-Team1-Round5
-   ```
-2. Install dependencies:
-   ```sh
-   npm install
-   # or
-   yarn install
-   ```
-3. Configure environment variables:
-   - Copy `.env.example` to `.env` and update values as needed.
-
-### Running the App
-- Development mode (with hot reload):
-  ```sh
-  npm run dev
-  ```
-- Production build:
-  ```sh
-  npm run build
-  npm start
-  ```
----
-
-## ✨ Features
-- Authentication
-- Login & Registration
-- Email Verification (OTP)
-- Forgot Password
-- Reset Password
-- JWT Authentication
-- Role-Based Access Control
-
-## Survey Management
-- Create Surveys
-- Update Surveys
-- Delete Surveys
-- Publish Surveys
-- Manage Survey Status
-- Generate Shareable Survey Links
-
-
-## Question Management
-- Add Questions
-- Edit Questions
-- Delete Questions
-- Support Multiple Question Typesveys
-
-##  Response Management
-- Submit Survey Responses
-- View Survey Responses
-- Track Survey Participation
-
-##  Response Management
-- Submit Survey Responses
-- View Survey Responses
-- Track Survey Participation
-
-## User Profile
-- Update Profile Information
-- Change Password
-- Upload Profile Image
-
-## User Experience
-- Multi-language Support (i18n)
-- Responsive Design
-- Dark / Light Theme
-- Form Validation
-- Loading, Error, and Empty States
-
-## Architecture
-- Feature-Based Modular Structure
-- Reusable UI Components
-- React Query Data Fetching
-- Axios API Layer
-- Centralized Authentication Management
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
 
 ---
 
-## 🧩 Tech Stack
+## Table of Contents
+
+- [Overview](#overview)
+- [Testing the Admin Dashboard](#testing-the-admin-dashboard)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Architecture](#architecture)
+- [Folder Structure](#folder-structure)
+- [Getting Started](#getting-started)
+- [User Roles](#user-roles)
+- [Survey Lifecycle](#survey-lifecycle)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
+
+## Overview
+
+SurveyLand is a bilingual (Arabic/English, RTL/LTR) survey management platform that lets users build surveys from scratch, manage question banks, publish shareable links, and track responses — all through a role-aware dashboard.
+
+The platform supports **two distinct roles — User and Admin** — each with its own dashboard and permission set. Regular users manage their own surveys, questions, and responses, while admins have elevated, platform-wide permissions (user management, role assignment, and activity monitoring) that regular users don't have access to.
+
+This project was built by a team of five as a capstone-style engineering exercise, using a feature-based modular architecture (Atomic Design for components, domain-driven modules for business logic) with a strong emphasis on internationalization, accessibility, and code review practices. See the [Contributors](https://github.com/AfaaqWare/Surveyland-Team1-Round5/graphs/contributors) for everyone who worked on this.
+
+## Testing the Admin Dashboard
+
+To explore the admin experience without creating your own account, use the seeded admin credentials on the **Sign In** page:
+
+```
+Email:    admin@survey.com
+Password: admin12345
+```
+
+Signing in with this account gives access to the admin dashboard — user management, role assignment, and platform-wide activity monitoring — in addition to everything available to a regular user.
+
+## Features
+
+### Authentication
+- Login & registration with email verification (OTP)
+- Forgot password / reset password flow
+- JWT-based authentication
+
+### Survey Management
+- Create, update, and delete surveys
+- Publish surveys and generate shareable links
+- Manage survey status (Draft → Published → Closed)
+
+### Question Management
+- Add, edit, and delete questions
+- Support for multiple question types (multiple choice, text area)
+
+### Response Management
+- Submit survey responses
+- View and track survey responses per survey
+- Response pagination, sorting, and search
+
+### User Profile
+- Update profile information
+- Change password
+- Upload profile image
+
+### User Experience
+- Multi-language support (i18n) — full Arabic (RTL) and English (LTR) localization
+- Fully responsive design across mobile, tablet, and desktop
+- Dark / light theme, persisted across sessions
+- Form validation with clear inline feedback
+- Loading, error, empty, and not-found states throughout
+
+## Tech Stack
 
 | Category | Technologies |
-|-----------|---------------|
-| Framework | **Next.js (App Router)** |
-| Language | **TypeScript** |
-| Styling | **Tailwind CSS**, **class-variance-authority**, **clsx** |
-| Animations | **GSAP** |
-| API & State | **React Query**, **Axios**, **Zustand** |
-| Forms | **React Hook Form**, **Zod** |
-| Icons | **Lucide React**, **iconify**, **Tabler Icons** |
-| i18n | **next-intl** , **LanguageDetector** |
-| Auth | **Custom Auth API (JWT tokens)** |
-| Utilities | **js-cookie**, **tailwind-merge** |
+|---|---|
+| Framework | Next.js (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS, class-variance-authority, clsx, tailwind-merge |
+| Animations | GSAP |
+| Data & State | React Query, Axios, Zustand |
+| Forms & Validation | React Hook Form, Zod |
+| Icons | Lucide React, Iconify, Tabler Icons |
+| Internationalization | next-intl, i18n language detection |
+| Auth | Custom JWT-based auth API |
+| Utilities | js-cookie |
 
----
+## Architecture
 
-## 🎯 Project Goals
-SurveyLand aims to simplify the process of:
+- **Feature-based modular structure** — each domain (`auth`, `dashboard`, landing) owns its API layer, components, hooks, and types
+- **Atomic Design** for shared UI (`atoms` → `molecules` → `organisms` → `templates`)
+- **React Query** for all server-state data fetching, caching, and mutation handling
+- **Centralized Axios API layer** with a single `ApiClient` wrapper and token service for auth
+- **next-intl** for scoped, per-namespace translations across every page and locale
 
-- Creating surveys
-- Publishing surveys
-- Collecting responses
-- Managing participants
-- Analyzing survey data
+## Folder Structure
 
-through an intuitive and scalable user interface.
+```
+src/
+├─ assets/                    # Static assets — images, Lottie animations, icons (centralized exports)
+├─ animations/                # Reusable GSAP animation presets
+├─ app/
+│  └─ [locale]/               # Locale-scoped routing: (auth), (client), (guest), (protected)
+├─ config/                    # Environment & API configuration
+├─ core/
+│  ├─ ui-state/               # Empty, Error, Loading, Network, NotFound states
+│  └─ seo/                    # SEO config and hooks
+├─ guard/                     # Route protection (AuthInitializer, ProtectedRoute)
+├─ shared/
+│  ├─ components/             # Atomic Design UI: atoms, molecules, organisms, templates
+│  ├─ hooks/                  # Shared hooks (useApiQuery, useApiMutation, useAlerts, etc.)
+│  ├─ types/                  # Global TypeScript types
+│  └─ utils/                  # Constants, route definitions, shared utilities
+├─ i18n/                      # next-intl configuration
+├─ lib/                       # cn() utility (clsx + tailwind-merge)
+├─ styles/                    # Design tokens synced from Figma
+├─ modules/                   # Feature-based domains
+│  ├─ auth/                   # api/, components/, hooks/, guards/, utils/, types/
+│  └─ dashboard/               # Dashboard & survey management feature module
+└─ services/                  # Axios config, API client, token service
+```
 
----
+## Getting Started
 
-# 👥 Roles
-## User
+### Prerequisites
+- Node.js 18+
+- npm or yarn
 
-Can:
+### Installation
 
-- Create surveys
+```bash
+git clone https://github.com/AfaaqWare/Surveyland-Team1-Round5
+cd Surveyland-Team1-Round5
+npm install
+```
+
+### Environment Setup
+
+Copy `.env.example` to `.env` and configure the required variables (API base URL, auth config).
+
+### Running Locally
+
+```bash
+# Development (hot reload)
+npm run dev
+
+# Production build
+npm run build
+npm start
+```
+
+The app will be available at `http://localhost:3000`.
+
+## User Roles
+
+SurveyLand has two roles with distinct permission levels — admins have elevated, platform-wide access that regular users do not.
+
+**User**
+- Create and manage surveys
 - Manage questions
 - Share survey links
 - View survey responses
 - Update personal profile
 
-## Admin
+**Admin**
+// ADD 
+## Survey Lifecycle
 
-Can:
-
-- Manage all users
-- Update user roles
-- Remove users
-- Monitor platform activity
-
----
-## 📌 Survey Lifecycle
-
-Draft → Published → Closed
-
-- Draft: Survey is being prepared.
-- Published: Survey is available for responses.
-- Closed: Survey no longer accepts responses.
-
-## 🤝 Contributing
-
-- Pull requests are welcome!
-- Before submitting, ensure:
-- Code passes linting and build checks.
-- Follows project structure and naming conventions.
-- Uses existing design system components when possible.
-- For major changes, open an issue first to discuss the update.
----
-
-## 🧱 Folder Structure
-
-  ```sh
-
-src/
-├─assets /                                 # Static assets
-│  ├─ images/
-│  │  └─ images.tsx                        # import and export all images in this file
-│  ├─ Lottie/                              # all images lottie files 
-│  │  └─ loading.json
-│  │  └─ No-Data.json
-│  │  └─ network.json
-│  │  └─ error.json
-│  └─ icons/
-│     └─ icons.tsx                          # import and export all icons in this file
-
-├─animations/
-│ ├─ Reveal.ts
-│ ├─ Floating.ts
-
-├─app/
-│ ├─ [locale]        ├─ (auth)
-│ ├─ not-found.tsx   ├─ (client)
-│                    ├─ (guest)
-│                    ├─ (protected)
-│ ├─ globals.css                    # Global styles take design system and convert to utilites                  
-               
-├─ config/                                   
-│  ├─ env.ts                        # PROJECT INFO ,  API CONFIG , AUTH CONFIG
-│  └─ .env                           # some env.ts but for esay imports
-
-├─ core/
-│  ├─ ui-state ├─ EmptyState.tsx
-│              ├─ ErrorState.tsx
-│              ├─ LoadingState.tsx
-│              ├─ NetworkState.tsx
-│              ├─ NotFoundState.tsx
-│            
-├─ seo         ├─ seo.config.ts
-│              ├─ Seo.tsx
-│              ├─ seo.types.ts
-│              ├─ useSeo.ts
-
-├─ guard/
-│  ├─ AuthInitializer.tsx
-│  ├─ ProtectedRoute.tsx
-
-├─ shared/
-├─ components/                             # Reusable UI Components (Atomic Design)
-│           ├─ atoms/                               # Smallest elements
-│                 ├─ navbar/
-│                 ├─ NavIconButton.tsx
-│                 ├─ NavLink.tsx
-│                 ├─ NavLogo.tsx
-│                 ├─ Button.tsx
-│                 ├─ CopyRight.tsx
-│                 ├─ HighLightWord.tsx
-│                 ├─ Images.tsx
-│                 ├─ Input.tsx
-│                 ├─ LangToggle.tsx
-│                 ├─ Link.tsx
-│                 ├─ Logo.tsx
-│                 ├─ SeperatorLink.tsx
-│                 ├─ SoicalIcon.tsx
-│                 ├─ Text.tsx
-│                 ├─ ThemeToggle.tsx
-│                 └─ Title.tsx
-│           ├─ molecules/                           # Combination of atoms
-│                 ├─ Navbar/
-│                 ├─ DesktopNavActions.tsx
-│                 ├─ DesktopNavLinks.tsx
-│                 ├─ MobileNavHeader.tsx
-│                 ├─ MobileNavLinks.tsx
-│                 └─ NavDropdown.tsx
-│           ├─ organisms/                           # Larger sections
-│                 ├─ Navbar.tsx
-│                 ├─ Sidebar.tsx
-│                 └─ Footer.tsx
-│           ├─ templates/                           # Page-level structures
-│                 ├─ AuthLayout.tsx
-│                 └─ DashboardLayout.tsx
-│                 └─ LandingLayout.tsx
-│  ├─ hooks/ 
-│        ├─ useApiQuery.ts           # hook Query
-│        ├─ useApiMutation.ts        # hook Mutation
-|        ├─ index.ts
-│  ├─ types/
-│        ├─ api.d.ts        # global types in project 
-│        ├─ global.d.ts
-│
-│  ├─ utils/                                   # Global utilities
-│        ├─ constants.ts
-│        ├─ index.tx
-│        ├─ routes.tsx                         # routes in navbar
-
-├─ i18n/
-│  ├─ index.ts
-
-├─ lib/
-│   ├─ cn.ts  # incude tailwind-merge ,  clsx, type ClassValue
-
-├─ styles/                               
-│  └─ variables.css                         # file for design system form figma
-
-│                         
-├─ modules/                               # Feature-based modules (MCV)
-│  ├─ auth/
-│  │  ├─ api/           # EndPoint
-│  │  │  ├─ loginApi.ts
-│  │  │  └─ registerApi.ts
-│  │  ├─ components/    # JSX
-│  │  │  ├─ LoginForm.tsx
-│  │  │  └─ RegisterForm.tsx
-│  │  ├─ hooks/                 # Hook React Query ( useApiMutation.ts , useApiQuery.ts )
-│  │  │  └─ uselogin.tsx              
-│  │  │  └─ useRegister.tsx                
-│  │  │ 
-│  │  ├─ guards/
-│  │  │  ├─ DoneGuard.tsx   
-│  │  │  ├─ OTPGuard.tsx
-│  │  │  ├─ ResetGuard.tsx
-│  │  │  ├─ useResetFlow.ts
-│  │  │
-│  │  ├─ utils/
-│  │  │  └─ authValidators.ts
-│  │  ├─ types/            # types for features 
-│  │
-│  ├─ Landing/              # landing pages
-│  └─ Dashboard/            # dashboard pages 
-
-├─ services/                                # API clients layer
-│  ├─ axiosConfig.ts                        # inculde axios , tokens
-│  ├─ apiClient.ts                          # inculde method ( get , post ) and Errors Handling 
-│  ├─ tokenService.ts                       # inculde tokens
-
-├─ stories/
-                       
 ```
----
-## 📄 License
+Draft → Published → Closed
+```
+
+- **Draft** — survey is being prepared and is not yet visible to respondents
+- **Published** — survey is live and accepting responses
+- **Closed** — survey no longer accepts responses
+
+## License
 
 This project is licensed under the ISC License.
