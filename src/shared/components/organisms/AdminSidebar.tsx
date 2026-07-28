@@ -8,6 +8,7 @@ import {
   User,
   LogOut,
   PlusSquare,
+  MessageCircleReply,
 } from "@/assets/icons/icons";
 import { Menu, X, UserRound } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -92,6 +93,11 @@ export default function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
           icon: <ChartPie />,
           label: t("responses"),
           route: "/dashboard/responses",
+        },
+        {
+          icon: <MessageCircleReply />,
+          label: t("allResponses"),
+          route: "/admin/dashboard/allResponses",
         },
       ],
     },

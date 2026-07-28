@@ -566,7 +566,8 @@
       "others": "خيارات أخري",
       "mySurveys": "استبياناتي",
       "createSurvey": "إنشاء استبيان",
-      "loggedOutSuccessfully": "تم تسجيل الخروج بنجاح"
+      "loggedOutSuccessfully": "تم تسجيل الخروج بنجاح",
+      "allResponses": "جميع الردود"
     },
     "profile": {
       "title": "معلومات الحساب",
@@ -999,7 +1000,11 @@
     "saving": "جارٍ الحفظ...",
     "title": "تفاصيل الرد",
     "description": "اعرض التفاصيل الكاملة لهذا الرد",
-    "edit": "عرض و تعديل"
+    "edit": "عرض و تعديل",
+    "deleteResponse": "حذف الرد",
+    "deleting": "جاري الحذف...",
+    "deleteSucceeded": "تم حذف الرد بنجاح",
+    "deleteFailed": "فشل حذف الرد, حاول مرة أخري"
   },
   "alerts": {
     "successTitle": "تم بنجاح!",

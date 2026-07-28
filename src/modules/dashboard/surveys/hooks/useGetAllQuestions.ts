@@ -8,7 +8,7 @@ interface Prop {
 }
 export function useGetAllQuestions({ surveyId }: Prop) {
   return useApiQuery({
-    queryKey: ["questions"],
+    queryKey: ["questions", surveyId],
     queryFn: () => GetAllQuestions({ surveyId }),
     options: { retry: 1, enabled: !!surveyId },
   });

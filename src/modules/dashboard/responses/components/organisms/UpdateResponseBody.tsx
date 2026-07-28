@@ -45,9 +45,23 @@ export default function UpdateResponseBody({ responseId }: Prop) {
         .replace(",", " -")
     : "";
   const answersCount = ResponseData?.data.answers
-    ? Object.values(ResponseData?.data.answers).filter((val) => val !== "")
-        .length
+    ? Object.entries(ResponseData.data.answers).filter(([key, value]) => {
+        if (!value) return false;
+
+        const question = QuestionsData?.data.find(
+          (question) => question.qid === key,
+        );
+
+        if (!question) return false;
+
+        if (question.type === "mcq") {
+          return question.choices?.includes(value) ?? false;
+        }
+
+        return true;
+      }).length
     : 0;
+
   const requiredCount = QuestionsData?.data
     ? QuestionsData?.data.filter((question) => question.isRequired === true)
         .length
