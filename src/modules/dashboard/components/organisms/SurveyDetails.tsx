@@ -122,7 +122,8 @@ export default function SurveyDetails({ surveyId }: Props) {
             <Button
               loading={isPending}
               onClick={() => mutate(surveyId)}
-              size="sm">
+              size="sm"
+            >
               {t("publish")}
             </Button>
           </div>
@@ -209,7 +210,8 @@ export default function SurveyDetails({ surveyId }: Props) {
             {recentQuestions.map((q, i) => (
               <div
                 key={q.qid}
-                className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg ds-bg-form">
+                className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg ds-bg-form"
+              >
                 <div className="flex items-center gap-2 min-w-0">
                   <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md ds-bg-primary text-white text-xs font-medium">
                     {i + 1}

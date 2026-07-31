@@ -6,11 +6,13 @@ import { useTranslations } from "next-intl";
 import { useCreatePublishLink } from "../../hooks/useCreatePublishLink";
 import { errorAlert, successAlert } from "@/shared/utils/sweetAlert";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 interface Prop {
   surveyId: string;
 }
 export default function SurveyQuestionsHeader({ surveyId }: Prop) {
+  const router = useRouter();
   const t = useTranslations();
   const { mutate, isPending } = useCreatePublishLink();
   const handlePublish = () => {
@@ -21,6 +23,7 @@ export default function SurveyQuestionsHeader({ surveyId }: Prop) {
           successAlert(
             `${t("dashboard.addQuestion.publishedSuccessfully")}  ${res.link}`,
           );
+          router.push(`/${res.link}`);
         },
         onError: () => {
           errorAlert(t("dashboard.addQuestion.publishedFailed"));

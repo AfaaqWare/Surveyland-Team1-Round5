@@ -6,12 +6,12 @@ interface Props {
 }
 
 export default function ExportResponsesTable({ rows }: Props) {
-  const t= useTranslations("dashboard.export");
+  const t = useTranslations("dashboard.export");
   return (
     <div className="overflow-x-auto rounded-xl border ds-border">
       <table className="min-w-[900px] w-full">
         <thead>
-          <tr className="bg-gray-200 text-black">
+          <tr className="ds-bg">
             <th className="text-center align-top px-5 py-4 font-semibold text-xs whitespace-nowrap ">
               ID
             </th>
@@ -41,8 +41,10 @@ export default function ExportResponsesTable({ rows }: Props) {
             const answers = Object.values(row.answers);
 
             return (
-              <tr key={row.id} className="bg-gray-100 text-black">
-                <td className="align-top px-5 py-4 text-xs text-center">{index + 1}</td>
+              <tr key={row.id} className="ds-bg-alt ">
+                <td className="align-top px-5 py-4 text-xs text-center">
+                  {index + 1}
+                </td>
                 <td className="align-top px-5 py-4 text-xs text-center">
                   {row.respondentName}
                 </td>

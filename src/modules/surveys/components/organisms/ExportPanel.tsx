@@ -21,10 +21,12 @@ interface Props {
 }
 
 export default function ExportSettingsPanel(props: Props) {
-  const t=useTranslations("dashboard.export");
+  const t = useTranslations("dashboard.export");
   return (
     <div className="rounded-2xl border ds-border p-5 ds-bg">
-      <Title className="font-semibold text-lg mb-4">{t("exportSettings")}</Title>
+      <Title className="font-semibold text-lg mb-4">
+        {t("exportSettings")}
+      </Title>
       <Text size="md">{t("exportDesc")} </Text>
       <ExportSettingsItem
         title={t("includeName")}

@@ -20,26 +20,26 @@ interface Props {
 export default function ExportOverview({ surveyId }: Props) {
   const { data, isPending } = useExportSurvey(surveyId);
   const [fileName, setFileName] = useState(data?.data.surveyTitle ?? "Survey");
-  const t=useTranslations("dashboard.export");
+  const t = useTranslations("dashboard.export");
 
   if (isPending) {
     return <Loading />;
   }
- if (!data?.data.rows.length) {
-   return (
-     <div className="flex flex-col items-center justify-center gap-3 py-40 px-4">
-       <div className="flex h-16 w-16 items-center justify-center rounded-full ds-bg-form">
-         <Icon IconComponent={Inbox} size={28} color="secondary" />
-       </div>
-       <Title size="sm" variant="dark" className="font-semibold">
-         {t("noResponsesTitle")}
-       </Title>
-       <Text size="sm" variant="secondary" className="max-w-xs text-center">
-         {t("noResponsesText")}
-       </Text>
-     </div>
-   );
- }
+  if (!data?.data.rows.length) {
+    return (
+      <div className="flex flex-col items-center justify-center gap-3 py-40 px-4">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full ds-bg-form">
+          <Icon IconComponent={Inbox} size={28} color="secondary" />
+        </div>
+        <Title size="sm" variant="dark" className="font-semibold">
+          {t("noResponsesTitle")}
+        </Title>
+        <Text size="sm" variant="secondary" className="max-w-xs text-center">
+          {t("noResponsesText")}
+        </Text>
+      </div>
+    );
+  }
 
   return (
     <>
